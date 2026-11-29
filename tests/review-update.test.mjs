@@ -6,6 +6,7 @@ import {supportProgramme,supportProgrammeHtml,initializeBuilderSelection} from '
 
 test('programme details resolve by stable ID and render source images and useful information safely',async()=>{
   assert.equal(supportProgramme('missing'),undefined);
+  const landing=await readFile(new URL('../src/sections/career-04-support.html',import.meta.url),'utf8');
   const seen=new Set();
   for(const programme of programmes){
     assert.ok(!seen.has(programme.id));seen.add(programme.id);
@@ -14,6 +15,8 @@ test('programme details resolve by stable ID and render source images and useful
     assert.ok(html.includes('id="support-dialog-title"'));
     assert.ok(programme.details.length>0);
     assert.ok(programme.source);
+    const card=landing.match(new RegExp(`data-support-program="${programme.id}"[\\s\\S]*?<\\/article>`))?.[0];
+    assert.ok(card?.includes(programme.summary),'landing summary must match the sourced programme details');
     for(const photo of programme.photos||[]){await access(new URL(`../public${photo.src}`,import.meta.url));assert.ok(photo.alt);}
   }
   const html=supportProgrammeHtml({...programmes[0],title:'<script>bad</script>',note:'<img onerror="bad">'});
@@ -42,9 +45,11 @@ test('builder View more card reveals remaining stories once and continues withou
 test('sticker version carries live text, a static motion fallback and no unconfirmed company target',async()=>{
   const source=await readFile(new URL('../src/sections/career-02-ambition.html',import.meta.url),'utf8');
   assert.match(source,/data-sticker-cards/);
-  assert.equal((source.match(/class="sticker-silhouette"/g)||[]).length,5);
+  assert.equal((source.match(/class="ambition-sticker-art"/g)||[]).length,5);
+  assert.doesNotMatch(source,/class="sticker-silhouette"/);
   assert.doesNotMatch(source,/100bn|300bn/);
-  assert.match(source,/founder identity is not a hiring requirement/);
+  assert.match(source,/<h3 class="conviction-heading">Opportunity is Not a Prerequisite<\/h3>/);
+  assert.doesNotMatch(source,/10×|10yrs|100 founders/);
   const css=await readFile(new URL('../src/styles/feedback-nov13.css',import.meta.url),'utf8');
   assert.match(css,/prefers-reduced-motion:reduce/);
   assert.match(css,/data-art-paused="true"/);

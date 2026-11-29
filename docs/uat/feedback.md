@@ -164,3 +164,147 @@ User correction: “Remove the stickers, fix the cards, the layout, everything e
 ### 15 November 2026 — Letter handwriting trial
 
 User requests a different, more natural handwritten letter-body font while keeping it very legible and maintaining text contrast. Trial Caveat Medium (500), self-hosted with its OFL license, for both animated paper and HTML fallback. Keep the approved wording, signature and dark ink. Acceptance requires complete paragraphs and signature fitting the paper, comfortable line spacing and readable mobile fallback. This is a local font exploration; no new publication requested.
+
+## 25 November 2026 · builder identity and engineering-first Careers
+
+**User feedback:** Cars24 should read as an ambitious builders company, with the ambition of a global consumer AI company built from India. The hero must be short and affirmative, with no defensive reputation or imperfect-company framing. Keep Flatland and its brand continuity; soften transactional-looking stickers. Move AI up and values to the bottom. Use the five anchors: Think Bigger; Learn by Building; Make it Count; Opportunity is Not a Prerequisite; Build Here, Take it Everywhere.
+
+**Acceptance rules:** Lead the hero with purpose, followed by the explicit consumer AI ambition. Put existing, sourced AI builder stories immediately after the hero. Keep company context concise. End the editorial sequence with working principles and the five Flatland convictions. Retain approved palette, accessible live wording, safe text insets, and reduced-motion behavior. Use Engineering, Design, Product, Data Science/AI, then Others consistently across landing and listings; retain every operational opening, original job data, application rules and detail links. Correct same-page anchor positioning against the actual fixed header, preserving native mobile scrolling and keyboard focus. Show existing Mission Elevate and Founders’ Awards photographs in a manually controlled, touch-scrollable carousel, with complete source images.
+
+**Dependencies:** Gaurav owns Darwinbox description/source restructuring; website categorization is editorial and does not edit Darwinbox. Yuvika’s Frontier demo collection (33 mentioned in feedback) is pending; do not present the count as published demos or invent demo entries. Confirm public names, destinations and positioning for BICI/TPHP before adding brand claims. The About Us repository needs its own implementation/review; this change updates the company overview inside Careers only. The founder’s 11-year/90% narrative is source material pending the full approved wording, not a quotation to reconstruct. Sharing to Vikram and production publication are separate actions.
+
+**Evidence:** Source changes and validation notes: `docs/review-2026-11-25.md`. This feedback supersedes the 15 November hero wording and earlier ambition-first section order. Rendered browser review remains pending: the browser origin gate denied access, and a new local server was blocked by `listen EPERM`.
+
+## 25 November 2026 · section-by-section spacing and transitions
+
+**User request:** “check paddings, spacing, overall asthetics section by section and also how two sections are connecting”.
+
+**Acceptance rule:** Review each section and every adjacent boundary in the current order, including hero-to-AI, company-to-roles, support-to-photos, photos-to-letter, letter-to-FAQ, working-principles-to-values and closing-to-footer. Use the shared section insets, aligned heading/body columns and one introduction/content/control rhythm; remove compounded paragraph or toolbar margins. Preserve Flatland, complete photos, card insets and the existing animated letter/footer behavior. Source inspection is not a rendered aesthetics pass.
+
+**Verified source issues addressed:** The builder retained a small inset from its former position; company/life/values did not all share the section-space rule; company paragraphs combined explicit margins with flex gaps; support/role toolbar bottom margins added extra section-end space; hero inner padding stacked on top of its navigation reservation. `src/styles/section-rhythm.css` addresses these with scoped rules using existing tokens. Static letter entrance/exit spacing is unified without rewriting the animated scene.
+
+**Evidence and limits:** `docs/spacing-review-2026-11-25.md`. Browser origin permission was declined again during this request, so desktop/phone screenshots, computed dimensions and aesthetic/transition acceptance remain blocked. Do not describe source-level changes as rendered visual verification.
+
+## 26 November 2026 · five anchors as the primary value headings
+
+**Stakeholder follow-through:** The five exact anchors now serve as the five h3 headings, replacing the competing “10yrs” and “100 founders” headlines and duplicate small captions. This supersedes the earlier requirement to retain those old headings and numerical claims. Keep heading → existing Flatland illustration → body in reading order. Preserve the organic silhouettes, palette, intrinsic card height and reduced-motion behavior. Long headings must wrap naturally inside the existing safe insets.
+
+**Role navigation:** Specialist Product Designer and Product Manager titles must map to Design and Product even under a broad Technology department. Plain Data maps to Data Science/AI; operational departments retain Others. Categorization is editorial and must not mutate the source jobs or application payloads.
+
+**Company context:** The concise overview names Cars24 Financial Services, CarInfo, Vehicle Info and Team-BHP, supported by the official Cars24 press-kit boilerplate and acquisition release linked in the review notes. Do not substitute guessed BICI/TPHP expansions or attach unapproved metrics.
+
+**Evidence and limits:** `docs/review-2026-11-26.md` records final copy, source verification and the remaining content dependencies. Local server creation failed with `listen EPERM`; browser setup also required unavailable approval. Rendered acceptance is still pending, including long value headings and section transitions.
+
+## 26 November 2026 · sliders continue through section gutters
+
+**Latest user correction:** “dont clip anything inside section. When a slider is showed. It should never look like the content is being cut because of paddings”. This supersedes any earlier guidance interpreted as permission to crop a carousel at an inset section/container boundary. Only the browser viewport edge should hide offscreen slides. First and last resting positions retain the shared content gutter; that gutter must remain part of the scrolling surface rather than a mask over moving slides.
+
+**Implementation:** Life photos now scroll in a full-width sibling of the heading/control containers, with border-box internal padding and matching scroll padding. Slide percentages continue to resolve against the content area, preserving their existing proportions. Complete photos retain `object-fit: contain`, hidden scrollbars, native touch scrolling and existing keyboard/arrows/reduced-motion behavior. Builder, roles and support already place their viewports outside the inset copy containers; values already extend their scrolling list through the container gutter. The values list now reserves 24px above and below for its organic outlines, offset shadows and subtle hover movement, with equal negative block margins preserving section rhythm. No carousel logic changed.
+
+**Acceptance:** Inspect every slider at its start, mid-scroll and end on phone/tablet/desktop. Moving cards must remain visible through the section gutters, with no blank inset strip cutting into a card. Card copy, full photo content, outlines/shadows and focus rings must retain their intended clearance. Heading and arrow rows stay aligned to the content gutter. Browser verification remains pending because browser access is denied; source/build checks do not establish a rendered pass.
+
+## 26 November 2026 · remove Careers section dividers
+
+**User request:** “Career: Remove section dividers”.
+
+**Acceptance rule:** Remove horizontal rules between the landing-page sections, including the builder, company overview and life carousel. Preserve section spacing and borders within cards, FAQs, navigation and role details.
+
+**Evidence:** Removed the general adjacent-section border and the three section-specific divider declarations. Build and existing test checks verify compilation and regressions; rendered review is not claimed.
+
+## 26 November 2026 · hide Life at Cars24 scrollbar
+
+**User request:** Hide the slider scrollbar and overflowing content at `#life-track`.
+
+**Acceptance rule:** Clip content to the carousel viewport and hide native scrollbars across browsers while retaining native horizontal touch scrolling, arrow controls, keyboard navigation and the visible focus outline.
+
+**Evidence:** Scoped track overflow and scrollbar CSS in `src/styles/feedback-nov25.css`; carousel runtime and slide sizing are unchanged.
+
+## 26 November 2026 · no border below FAQ
+
+**User request:** Remove the bottom border at the FAQ section.
+
+**Acceptance rule:** No divider between `#enterprise-faq` and `#working-principles`. Preserve spacing and the accordion row separators.
+
+**Evidence:** Removed the remaining `.working-principles` top border in `src/styles/feedback-nov13.css`, which drew the line below the preceding FAQ.
+
+
+## 26 November 2026 · inset grey company overview
+
+User annotation on `section#company`: “put this inside a box. the box should be grey bg”. Place the complete existing heading, company copy and About link inside one grey panel within the standard page container. Keep white section space outside the panel, responsive inner padding and the existing desktop/touch column behavior. Preserve the current copy.
+
+## 27 November 2026 · identical About Us iceberg section on Careers
+
+**User request:** Bring the entire About Us “Look below the surface” Flatland section, including the same animation and everything, to Careers.
+
+**Implementation:** Replace the previous four working-principle cards at the existing `#working-principles` anchor with the complete current About Us `v2` section: approved heading/introduction/four steps, SVG iceberg/layer labels, numbered Flatland badges, pinned desktop/compact reveal choreography, Keep scrolling sticker, next-section cover, reduced-motion and short-layout static fallback. Source: `about-us-page/v2/app.js`, `content.json`, `iceberg.js`, `iceberg-scene.css` and section-specific rules from `v2.css`/`story-refinement.css`. The About Us repository is unchanged. Careers reuses its existing GSAP/ScrollTrigger module and initializes the scene after the existing Lenis controller; it does not load a second animation library. Scoped About palette/layout prevents changes to the rest of Careers. Preserve the current navigation anchor and the five distinct Careers convictions after this section.
+
+**Acceptance:** Compare rendered desktop and compact scenes to About Us, including forward/reverse phase progress, scroll cue, final scene cover, resize, short viewport and reduced motion. Automated coverage checks pinned desktop/compact phases, idempotent initialization, disposal and complete static fallback. Browser review was blocked by an automatic approval-review failure, so animated visual parity remains unverified; source/build/test success is not rendered acceptance. This supersedes the old four-card working-principle layout requirement for this section.
+
+## 27 November 2026 · Vite public-asset import overlay
+
+User screenshot reports `Failed to load url /_astro/live-dither.56UUjvFN.js` and Vite's prohibition on importing public files from source. Corrected the iceberg integration to use a native module-script bridge and the same shared runtime exports. Acceptance: source loader must pass Vite's development transform without an injected public-asset import query, bridge must exist unchanged in the production output, runtime must not duplicate GSAP, failed loads must remain recoverable. Build passed; 200 tests passed; Vite development transform verified. See `docs/iceberg-port-2026-11-27.md`.
+
+## 28 November 2026 · close the remaining local content gaps
+
+User authorized content closure and clearer copy with philosophical impact. The local version adopts “The next CARS24 is yours to build.” with explicit AI work, an early India/global ambition and a direct builder-stories action. Programme summaries use their existing sourced data; public names align to LOANS24/VehicleInfo; the shared iceberg text matches the current About thinking object exactly. The founder wrapper becomes “A note from Vikram / On ambition, discipline and care.” without changing the attributed excerpt or signature. Remove the stale 100-founders FAQ explanation and the implied learning-tools training promise. Close with “Build something you can stand behind.” and a direct open-roles action.
+
+Preserve all five exact Careers ambition headings and the later About-only corporate values; these are different editorial frameworks. This content pass does not change section order, visual treatment, animation or recruitment behavior. Applied wording and remaining external dependencies are recorded in `docs/content-closure-careers-2026-11-28.md`. Implementation is a reviewable local editorial choice, not stakeholder sign-off or a production release.
+
+## 28 November 2026 · brand-name casing
+
+User correction: write the brand as “Cars24” wherever it appears in page text, metadata and accessibility labels. Replace the all-capital spelling in authored copy; retain supplied logo artwork and other brand names. Current text occurrences were updated.
+
+## 28 November 2026 · matching headers and responsive verification
+
+User requests consistent About/Careers header sizing and padding, and asks that responsiveness work on both pages. Careers remains the existing baseline: 80px inner desktop height, 64px through 767px, shared 1728px bound/gutter, and existing desktop/mobile logo sizes. A source/actual-font geometry review across 320/375/414/600/601/767/768/834/1024/1440/1920px found no verified new Careers defect requiring a style change; the narrowest 320px case needs first priority in the rendered follow-up. Existing hero action stacking, full-width slider rails, long-heading wrapping, anchor focus and short-layout scene fallbacks were retained.
+
+Evidence: `docs/responsive-review-2026-11-28.md`. Fresh build and 200 automated tests pass. The current browser attempt still requires unavailable approval, so these are source/geometry checks rather than screenshots or a device/browser pass. No speculative breakpoint, logo or header-dimension change was made on Careers; About alignment is handled in its own repository.
+
+
+## 29 November 2026 · shared About/Careers direction and delegated refinements
+
+Careers is the source of truth for shared typography and padding/gutter rhythm. About follows those roles while retaining its 100dvh frames, natural-height closing CTA and review snapshot. Careers receives the current blue iceberg treatment and the five-value presentation (artwork above title/body, no surrounding silhouette, smaller shadowed illustrations and bounded manual navigation). Preserve Careers' five exact conviction labels/copy/art identities as the existing distinct editorial framework.
+
+Implemented in four delegated implementation groups with independent source review. Current evidence and remaining limits: `docs/careers-about-integration-2026-11-29.md`. Local live-job browsing uses the published public list/detail read fallback because existing Vercel credentials could not be accessed; local applications remain disabled and no candidate write is forwarded. No deployment or rendered acceptance is claimed.
+
+
+### 2026-11-29 — FAQ position
+
+Move Careers FAQ to third-last visible page section. Final order: five convictions → FAQ → closing CTA → site footer. Consent and transition overlays are not page sections. Preserve all other section ordering and interactions. Source order regression and build verify implementation; rendered acceptance remains open.
+
+
+### 2026-11-29 — Content grows from the center
+
+User approves the supplied five-conviction composition as the alignment reference for Careers and About. Regular editorial sections center the complete heading/content/control group vertically inside a minimum 100dvh frame, retaining each layout's horizontal alignment and typography. Content taller than the frame expands naturally instead of centering into inaccessible negative overflow. About's fixed tab frames retain internal scrolling and header/tab clearance. Hero media, animated letter/iceberg, closing scene and footer keep their distinct media/pin layouts. Screenshot supplied by the user is the target evidence, not live verification of the new CSS.
+
+
+### 2026-11-29 — Bring About builder values into Careers
+
+Add “How builders move forward” as its own Careers section after the five convictions and before FAQ. Preserve the existing ambition section; FAQ remains third-last before closing/footer. Use the current About heading, introduction, five titles/descriptions and exact local SVG artwork. Reuse Careers' compact 22–24px value title scale, spacing, center-positioned group and manual bounded carousel with keyboard/reduced-motion support. No autoplay or version controls added. New track/control IDs are independent of the convictions carousel.
+
+
+### 2026-11-30 — Restore Careers heading alignment
+
+User reiterates heading alignment was not reverted in Careers. Removed the explicit centered/staked introduction override from both the five-conviction and newly added builder-values sections. Restore Careers' editorial header: left-aligned heading in the first column, left-aligned supporting introduction in the second, collapsing to a left-aligned stack at 900px and below. Preserve the compact card titles, card artwork/copy alignment and whole-section vertical positioning. About is not changed. Source tests/build verification does not establish rendered acceptance.
+
+
+### 2026-11-30 — Revert broad Careers section positioning
+
+User reports no change after the heading alignment correction. The prior edit only changed the two values headers; the newer global main-section flex-centering/min-height:100dvh override was still present and continued moving headings throughout Careers. Removed that whole override (including its child flex-shrink/min-width rule), restoring the preceding section layouts and natural heights. Keep the existing editorial header rules, compact value titles, builder-values section and FAQ order. This supersedes the previous instruction implementation that forced all regular Careers sections into centered full-height frames. About unchanged. Rendered acceptance remains pending.
+
+
+### 2026-11-30 — Four annotated Careers corrections
+
+1. “AI is what we build with”: remove the specific one-column override on #builder #how-we-work. Heading and introduction are separate left/right columns above 900px; stack below that width.
+2. Company overview: outer #company padding-block is zero. Keep the grey panel's own inset and page gutters.
+3. Remove “The ambition behind the work” from the active section manifest and fragment imports. Retain its editable source/assets as unmounted history; remove its unused runtime startup.
+4. “How builders move forward” uses About's semantic value-card markup, centered heading/introduction, exact artwork/copy, full viewport frame, compact titles and finite manual carousel. Both projects now load byte-identical builder-values.css so layout does not diverge through separate values/convictions CSS. The Careers carousel is About's implementation with only export/unique IDs renamed. FAQ stays third-last before closing/footer.
+
+The supplied annotated screenshots establish the defects; tests/build/served assets verify source implementation. Live rendered acceptance remains pending. No deployment.
+
+
+### 2026-11-30 — Replace company overview with About hero
+
+User selects #company and asks for the full About hero visual/layout at viewport height; follow-up explicitly keeps the existing Careers heading and copy. Replaced the grey inset panel with a scoped middle-page About-hero instance: same desktop split / tablet stack / mobile image-first arrangement, canonical typography, exact original About poster/video and cloud/car-glint layers. Keep original company h2, both paragraphs and About Cars24 destination. Use semantic h2 and unique company-hero-video ID so the existing Careers hero remains intact. Frame is 100dvh including internal fixed-header clearance, with no negative margin overlapping the preceding builder section. Tall content stays reachable via overflow. Video controller is copied from About and retains poster until a decoded playing frame, reduced-motion stills, offscreen pause and buffering/error fallback.
+
+This supersedes the previous #company grey-panel/padding request for this section. The new scoped stylesheet loads last. No deployment; rendered acceptance remains pending.

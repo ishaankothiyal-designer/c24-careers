@@ -90,11 +90,16 @@ export function initializeAmbitionCarousel(root,{motion}={}) {
     const target=direction>0
       ? positions.find(position=>position>list.scrollLeft+2)??list.scrollWidth
       : positions.filter(position=>position<list.scrollLeft-2).at(-1)??0;
-    list.scrollTo({left:target,behavior:motion.matches?'instant':'smooth'});
+    const maximum=Math.max(0,list.scrollWidth-list.clientWidth);
+    list.scrollTo({left:Math.max(0,Math.min(maximum,target)),behavior:motion.matches?'instant':'smooth'});
   };
   const back=()=>move(-1),forward=()=>move(1);
   const keyboard=event=>{
-    if(event.key==='ArrowLeft'||event.key==='ArrowRight'){
+    if(event.target!==list)return;
+    if(event.key==='Home'||event.key==='End'){
+      event.preventDefault();
+      list.scrollTo({left:event.key==='Home'?0:Math.max(0,list.scrollWidth-list.clientWidth),behavior:motion.matches?'instant':'smooth'});
+    }else if(event.key==='ArrowLeft'||event.key==='ArrowRight'){
       event.preventDefault();move(event.key==='ArrowLeft'?-1:1);
     }
   };

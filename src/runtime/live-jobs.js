@@ -1,3 +1,4 @@
+import { ROLE_CATEGORIES, roleCategory, orderRoles } from '../role-categories.js';
 import { roleProblem, roleSummary } from '../role-problems.js';
 import { initializeProblemCarousel } from './problem-filters.js';
 import { initializeCraftButtons } from './craft-buttons.js';
@@ -100,7 +101,7 @@ export function initializeLiveJobs() {
     let all = [], selected = 'All', carousel;
     const render = (updateUrl = false) => {
       const query = search?.value.trim().toLowerCase() || '', city = location?.value || '';
-      const visible = all.filter(job => (selected === 'All' || job.department === selected) && (!city || job.cities.includes(city)) && (!query || `${job.title} ${job.department} ${job.cities.join(' ')}`.toLowerCase().includes(query)));
+      const visible = all.filter(job => (selected === 'All' || roleCategory(job) === selected) && (!city || job.cities.includes(city)) && (!query || `${job.title} ${job.department} ${roleCategory(job)} ${job.cities.join(' ')}`.toLowerCase().includes(query)));
       [...results.children].forEach(card => { card.hidden = !visible.some(job => job.id === card.dataset.jobId); });
       status.textContent = visible.length ? `${visible.length} ${visible.length === 1 ? 'open role' : 'open roles'} · ${selected === 'All' ? 'All departments' : selected}` : all.length ? 'No open roles match these filters.' : 'There are no public openings right now. Please check back soon.';
       results.hidden = visible.length === 0;
@@ -124,17 +125,19 @@ export function initializeLiveJobs() {
       root.dataset.jobState='loading';
       empty.hidden = true; status.textContent = 'Loading open roles…'; retry.hidden = true; results.setAttribute('aria-busy', 'true');
       try {
-        all = await jobs();
+        all = orderRoles(await jobs());
         root.dataset.jobState='ready';
         filters.hidden = false;
-        const departments = [...new Set(all.map(job => job.department).filter(Boolean))].sort();
+        const departments = ROLE_CATEGORIES;
         filters.innerHTML = ['All', ...departments].map(department => `<button type="button" class="careers-filter" data-job-department="${escape(department)}" aria-pressed="${department === 'All'}">${escape(department)}</button>`).join('');
         results.innerHTML = all.map(job => liveJobCard(job, listing)).join('');
         initializeCraftButtons(results);
         if (location) {
           location.innerHTML = '<option value="">All locations</option>' + [...new Set(all.flatMap(job => job.cities))].sort().map(city => `<option value="${escape(city)}">${escape(city)}</option>`).join('');
           const params = new URLSearchParams(window.location.search);
-          selected = departments.includes(params.get('department')) ? params.get('department') : 'All';
+          const requested = params.get('department');
+          const legacyRole = all.find(job => job.department === requested);
+          selected = departments.includes(requested) ? requested : legacyRole ? roleCategory(legacyRole) : 'All';
           search.value = params.get('q') || ''; location.value = params.get('location') || '';
         }
         if (!listing && !carousel) carousel = initializeProblemCarousel(root, [...results.children]);

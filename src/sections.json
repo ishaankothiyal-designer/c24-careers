@@ -18,15 +18,11 @@
     "main": true
   },
   {
-    "file": "career-02-ambition.html",
-    "main": true
-  },
-  {
-    "file": "career-03-how-we-work.html",
-    "main": true
-  },
-  {
     "file": "career-01-invitation.html",
+    "main": true
+  },
+  {
+    "file": "career-00-company.html",
     "main": true
   },
   {
@@ -38,7 +34,19 @@
     "main": true
   },
   {
+    "file": "career-05-life.html",
+    "main": true
+  },
+  {
     "file": "career-06-letter.html",
+    "main": true
+  },
+  {
+    "file": "career-03-how-we-work.html",
+    "main": true
+  },
+  {
+    "file": "career-11-builder-values.html",
     "main": true
   },
   {

@@ -26,6 +26,11 @@ import "./styles/feedback-nov13.css";
 import "./styles/role-carousel.css";
 import "./styles/preproduction-polish.css";
 
+import "./styles/feedback-nov25.css";
+import "./styles/section-rhythm.css";
+import "./styles/about-iceberg.css";
+import "./styles/builder-values.css";
+
 initializeContextMenuBlock();
 
 createRoot(document.getElementById("root")).render(
@@ -33,3 +38,5 @@ createRoot(document.getElementById("root")).render(
     <App />
   </React.StrictMode>,
 );
+
+import "./styles/about-company-hero.css";

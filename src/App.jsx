@@ -1,5 +1,7 @@
+import { initializeCompanyHero } from './runtime/company-hero.js';
+import { initializeBuilderValues } from './runtime/builder-values.js';
+import { initializeCareersIceberg } from './runtime/careers-iceberg.js';
 import {initializeSupportDialog, initializeBuilderSelection} from './runtime/support-dialog.js';
-import { initializeAmbitionStack } from './runtime/ambition-stack.js';
 import { careersPage } from './careers-page.js';
 import { initializeLiveJobs } from './runtime/live-jobs.js';
 import { roleDetailPage } from './role-detail.js';
@@ -18,6 +20,7 @@ import { initializeCraftField } from './runtime/craft-field.js';
 import { initializeCraftButtons } from './runtime/craft-buttons.js';
 import { initializeSocietyFooter } from './runtime/society-footer.js';
 import { initializeExchangeDither } from './runtime/exchange-dither.js';
+import { initializeLifeCarousel } from './runtime/life-carousel.js';
 import { configureSmoothScrolling } from './runtime/smooth-scroll.js';
 import { initializeProjectDrawer } from './runtime/project-drawer.js';
 import { routePath, siteLinks } from './site-routing.js';
@@ -57,8 +60,8 @@ export function App() {
       document.querySelector('meta[name="description"]')?.setAttribute('content', pathname.startsWith('/careers') ? 'Explore Cars24 roles by department and find a problem to own.' : 'Meet the Cars24 builders and explore the workflows, tools and automation they built.');
     }
     initializeRoleDialog({ base, initialPath: initialRole ? pathname : null });
-    for (const initialize of [initializeSupportDialog, initializeBuilderSelection, initializeAmbitionStack, initializeProjectDrawer, initializeLiveJobs, initializePaperLetter,
-      initializeClosingPixels, initializeCraftField, initializeCraftButtons,
+    for (const initialize of [initializeSupportDialog, initializeBuilderSelection, initializeBuilderValues, initializeCompanyHero, initializeProjectDrawer, initializeLiveJobs, initializePaperLetter,
+      initializeClosingPixels, initializeLifeCarousel, initializeCraftField, initializeCraftButtons,
       initializeCraftWork, initializeBuilderPixels,
       initializeExchangeDither, initializeSocietyFooter,
       initializeConsent, initializeFaq]) {
@@ -77,7 +80,10 @@ export function App() {
       const script = document.createElement('script');
       script.type = 'module';
       script.src = src;
-      script.addEventListener('load',configureSmoothScrolling,{once:true});
+      script.addEventListener('load', () => {
+        configureSmoothScrolling();
+        initializeCareersIceberg().catch(error => console.warn('Iceberg animation unavailable; keeping the complete static section.', error));
+      }, {once:true});
       script.addEventListener('error',dismissTransition,{once:true});
       document.body.appendChild(script);
     }

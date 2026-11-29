@@ -55,8 +55,8 @@ function phoneField(phone, country, roleCountry) {
 export function liveRoleHtml(job, headingId = 'role-dialog-title') {
   const schema = job.application;
   // Optional, unmapped location must not disable an otherwise supported application.
-  const canSubmit = schema.supported;
-  const showForm = schema.supported || Boolean(schema.locationPreference);
+  const canSubmit = schema.supported && !schema.readOnly;
+  const showForm = !schema.readOnly && (schema.supported || Boolean(schema.locationPreference));
   const visibleFields = [...schema.fields];
   if (!schema.supported && schema.locationPreference && !schema.locationPreference.mappedKey) visibleFields.push({
     key: 'local-location-preference', label: 'Applied for Location', displayLabel: 'Application location',
@@ -83,7 +83,7 @@ export function liveRoleHtml(job, headingId = 'role-dialog-title') {
     ['Experience', experience], ['Country', job.country],
     ...(job.remote ? [['Work arrangement', 'Remote']] : []), ['Job reference', job.code],
   ].filter(([, value]) => value);
-  const unavailableCta = '<button class="craft-button btn-bubble-arrow btn-bubble-arrow--black role-detail__apply" data-craft-static type="button" disabled><span class="craft-button-label">Apply for this role ↗</span></button>';
+  const unavailableCta = `${schema.readOnly ? `<p class="application-availability" role="status">${escape(schema.unavailableMessage || 'Applications are disabled in this local preview.')}</p>` : ''}<button class="craft-button btn-bubble-arrow btn-bubble-arrow--black role-detail__apply" data-craft-static type="button" disabled><span class="craft-button-label">Apply for this role ↗</span></button>`;
   const workplaces = (job.locations || []).filter(location => !cities.includes(location));
   const workplaceDetails = workplaces.length ? `<details class="role-detail__workplaces"><summary>View workplace details</summary><ul>${workplaces.map(location => `<li>${escape(location)}</li>`).join('')}</ul></details>` : '';
   const locations = cities.length ? `<section class="role-detail__locations" aria-labelledby="role-locations-title"><h2 id="role-locations-title" data-no-roll>${cities.length === 1 ? 'Location' : 'Locations'}</h2>${cities.length > 6 ? `<details><summary>View all ${cities.length} cities</summary><ul>${cities.map(city => `<li>${escape(city)}</li>`).join('')}</ul></details>` : `<ul>${cities.map(city => `<li>${escape(city)}</li>`).join('')}</ul>`}${workplaceDetails}</section>` : workplaceDetails;

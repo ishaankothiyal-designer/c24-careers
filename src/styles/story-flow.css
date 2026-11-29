@@ -3,9 +3,8 @@
 html{overflow-x:clip}body{overflow-x:clip}
 :root{--card-stroke:1px solid var(--story-rule)}
 .problem-card,.policy-card,#builder .craft-work__card{border:var(--card-stroke)}
-/* Shared section separators: 1px tall, within the 24px maximum. */
+/* Shared rules for content within role details. */
 :root{--section-divider-height:1px;--section-divider-color:color-mix(in srgb,var(--ink) 18%,var(--white))}
-.page-root>main>section+section{border-block-start:var(--section-divider-height) solid var(--section-divider-color)}
 .ambition,.builder-stories,.problem-section,.policy-section{padding-block:var(--sp-6)}
 .story-section-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--sp-5);align-items:start;margin-bottom:var(--sp-5)}
 .story-section-head h2,.ambition h2{font-size:var(--h3);line-height:var(--story-tight);letter-spacing:var(--story-letter);margin:0}
@@ -220,7 +219,8 @@ html{overflow-x:clip}body{overflow-x:clip}
 
 /* Full-width role viewport matches the builder/support reels; copy keeps its gutter. */
 #problems>.problem-grid{padding-inline:max(var(--pad-x),calc((100% - var(--max-w))/2 + var(--pad-x)));scroll-padding-inline:max(var(--pad-x),calc((100% - var(--max-w))/2 + var(--pad-x)))}
-#builder #how-we-work{grid-template-columns:minmax(0,1fr);gap:var(--sp-3)}
+#builder #how-we-work{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--layout-column-gap);align-items:start}
+@media(max-width:900px){#builder #how-we-work{grid-template-columns:minmax(0,1fr);gap:var(--sp-3)}}
 
 /* Let the filter viewport reach the screen edge, matching the role carousel. */
 #problems>.problem-filters{box-sizing:border-box;padding-inline:max(var(--pad-x),calc((100% - var(--max-w))/2 + var(--pad-x)));scroll-padding-inline:max(var(--pad-x),calc((100% - var(--max-w))/2 + var(--pad-x)))}

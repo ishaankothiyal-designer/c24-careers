@@ -1,0 +1,144 @@
+/* About Us iceberg: scoped palette and base layout, followed by its scene CSS. */
+.thinking-section {
+  --color-white:#fff;--color-ink:#191a20;--color-muted:#64645f;
+  --color-blue:#4736fe;--color-blue-dark:#2b2098;--color-lilac:#e9e5fc;
+  --color-cream:#f5f3eb;--color-ice-mid:#9486ef;
+  --color-sticker-cream:#ece9e6;--color-sticker-violet:#442cfc;
+  --color-sticker-lilac:#dbd7fc;--color-sticker-green:#95f75f;--color-sticker-edge:#201c36;
+  --text-body:clamp(1rem,1.3vw,1.125rem);
+  color:var(--color-ink);font-size:var(--type-body);line-height:var(--type-body-line);
+}
+.page-root > main > #working-principles.thinking-section {padding-block:clamp(64px,7vw,104px)}
+.thinking-section .wrap {width:min(1280px,calc(100% - 96px));margin-inline:auto}
+.thinking-section :is(h2,h3,p,figure) {margin:0}
+.thinking-section :is(h2,h3) {font-weight:550;letter-spacing:-.05em;line-height:1.06;text-wrap:balance;word-break:normal;overflow-wrap:normal}
+.thinking-section h2 {font-size:clamp(36px,4.2vw,60px)}
+.thinking-section .section-heading {display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:80px;align-items:start;margin-bottom:48px}
+.thinking-section .section-heading p {color:var(--color-muted);max-width:45ch;padding-top:6px;font-size:var(--text-body);line-height:1.65}
+.thinking-section .iceberg-drawing {max-width:100%}
+.thinking-section{background:var(--color-cream)}
+.thinking-section .thinking-heading{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end}
+.thinking-section .thinking-heading h2{max-width:14ch}
+.thinking-section .thinking-composition{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:64px;align-items:center}
+.thinking-section .iceberg-figure{min-width:0;text-align:center}
+.thinking-section .iceberg-drawing{display:block;width:100%;height:auto;overflow:visible}
+.thinking-section .iceberg-edge{fill:none;stroke:var(--color-sticker-edge);stroke-width:1.8;stroke-linejoin:round}
+.thinking-section .waterline{fill:none;stroke:var(--color-sticker-edge);stroke-width:1.3}
+.thinking-section .iceberg-label path{fill:none;stroke:var(--color-blue-dark);stroke-width:1.2}
+.thinking-section .iceberg-label circle{fill:var(--color-blue-dark)}
+.thinking-section .iceberg-label text{font-family:var(--font-body);font-size:18px;font-weight:500;fill:var(--color-blue-dark)}
+.thinking-section .iceberg-figure figcaption{font-size:13px;color:var(--color-muted);margin-top:12px}
+.thinking-section .thinking-steps{list-style:none;padding:0;margin:0;display:grid;gap:32px}
+.thinking-section .thinking-steps li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:20px}
+.thinking-section .step-num{padding-top:3px;font-size:12px;color:var(--color-blue)}
+.thinking-section .thinking-steps h3{font-size:24px;margin-bottom:10px}
+.thinking-section .thinking-steps p{color:var(--color-muted);max-width:43ch}
+
+@media(max-width:1100px){.thinking-section .wrap{width:calc(100% - 64px)}.thinking-section .section-heading{gap:48px}.thinking-section .thinking-composition{gap:40px}}
+@media(max-width:900px){.thinking-section .section-heading{grid-template-columns:minmax(0,1fr);gap:24px}.thinking-section .section-heading p{max-width:58ch;padding:0}.thinking-section .thinking-composition{grid-template-columns:minmax(0,1fr)}.thinking-section .iceberg-figure{max-width:640px;margin:auto;width:100%}.thinking-section .thinking-steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}.thinking-section .thinking-steps li{gap:12px}}
+@media(max-width:600px){.thinking-section .wrap{width:calc(100% - 40px)}.thinking-section .section-heading{margin-bottom:32px}.thinking-section .section-heading h2{font-size:clamp(26px,8.2vw,42px)}.thinking-section .thinking-steps{grid-template-columns:minmax(0,1fr);gap:28px}.thinking-section .thinking-steps h3{font-size:23px}.thinking-section .iceberg-label text{font-size:31px}}
+.thinking-section :is(.iceberg-edge,.waterline,.iceberg-label path){vector-effect:non-scaling-stroke}
+
+
+/* One centred reading scene: scroll reveals the iceberg and its matching copy. */
+.thinking-section .step-num{position:relative;isolation:isolate;display:grid;place-items:center;width:48px;height:48px;padding:0;color:var(--color-sticker-edge);font-size:18px;font-weight:720;line-height:1;transform:rotate(-6deg)}
+.thinking-section .step-num svg{position:absolute;inset:0;display:block;width:100%;height:100%;overflow:visible;pointer-events:none}
+.thinking-section .step-num>span{position:relative;z-index:1}
+.step-sticker-shadow{fill:var(--color-sticker-edge)}
+.step-sticker-paper{fill:var(--color-sticker-lilac);stroke:var(--color-sticker-edge);stroke-width:1.6;stroke-linejoin:round}
+.thinking-steps li:nth-child(2) .step-num{transform:rotate(5deg)}
+.thinking-steps li:nth-child(2) .step-sticker-paper{fill:var(--color-sticker-green)}
+.thinking-steps li:nth-child(3) .step-num{transform:rotate(-4deg)}
+.thinking-steps li:nth-child(3) .step-sticker-paper{fill:var(--color-sticker-cream)}
+.thinking-steps li:nth-child(4) .step-num{transform:rotate(5deg);color:var(--color-white)}
+.thinking-steps li:nth-child(4) .step-sticker-paper{fill:var(--color-blue)}
+
+#working-principles{--paper-cue-mouse-width:36px;--paper-cue-duration:2s;--paper-cue-fade:350ms;--paper-cue-outline:color-mix(in srgb,var(--color-ink) 28%,var(--color-white))}
+#working-principles>.paper-letter__scroll-cue{display:flex;align-items:center;opacity:0;visibility:hidden;transition:opacity var(--paper-cue-fade) ease,visibility 0s linear var(--paper-cue-fade);position:fixed;left:clamp(20px,2.9vw,50px);bottom:max(24px,env(safe-area-inset-bottom));z-index:5;margin:0;padding:8px 16px;gap:16px;justify-items:center;color:var(--color-sticker-edge);background:var(--color-sticker-cream);pointer-events:none;border:2px solid var(--color-sticker-edge);border-radius:16px;box-shadow:3px 4px 0 rgb(32 28 54 / .16);transform:rotate(-3deg)}
+#working-principles[data-iceberg-pinned="true"]>.paper-letter__scroll-cue{opacity:1;visibility:visible;transition-delay:0s}
+#working-principles .paper-letter__scroll-mouse{display:block;width:30px;height:50px;flex:none;overflow:visible}
+#working-principles .paper-letter__mouse-outline{fill:var(--color-white);stroke:var(--color-sticker-edge)}
+#working-principles .paper-letter__mouse-base{stroke:var(--color-sticker-violet)}
+#working-principles .paper-letter__mouse-dot{fill:var(--color-sticker-violet);animation:none}
+#working-principles .paper-letter__scroll-label{font-family:var(--font-body);font-size:14px;font-weight:600;letter-spacing:0;max-width:8ch;line-height:1.25}
+#working-principles[data-iceberg-pinned="true"] .paper-letter__mouse-dot{animation:paper-letter-mouse-scroll 1.6s ease-in-out 3}
+@keyframes paper-letter-mouse-scroll{0%,100%{transform:translateY(0);opacity:.35}40%{opacity:1}70%{transform:translateY(14px);opacity:0}}
+@media(prefers-reduced-motion:reduce){#working-principles>.paper-letter__scroll-cue{transition:none}#working-principles[data-iceberg-pinned="true"] .paper-letter__mouse-dot{animation:none;transform:none;opacity:1}}
+
+
+/* Figma 130:6329. Geometry only: type continues to come from iceberg-scene.css
+   and the site's responsive typography. Browser scaffold is not page content. */
+#working-principles.thinking-section{background:var(--color-white);padding:calc(var(--iceberg-header-space,194px) + 0px) 0 16px;min-height:100dvh;isolation:isolate}
+#working-principles.thinking-section .thinking-scene{width:100%;max-width:none;margin:0;background:var(--color-white);padding:0;gap:0;min-height:0;display:grid;grid-template-columns:minmax(0,47.1fr) minmax(0,52.9fr);grid-template-rows:auto minmax(0,1fr);height:calc(100dvh - var(--iceberg-header-space,194px) - 16px)}
+#working-principles.thinking-section .thinking-scene::before{background:var(--color-white)}
+#working-principles.thinking-section .thinking-heading{grid-column:2;grid-row:1;display:flex;flex-direction:column;align-items:flex-start;gap:24px;text-align:left;padding:16px var(--pad-x) 32px;margin:0;width:100%}
+#working-principles.thinking-section .thinking-heading h2{max-width:none;margin:0}
+#working-principles.thinking-section .thinking-heading p{max-width:none;margin:0;padding:0}
+#working-principles.thinking-section .thinking-composition{display:contents}
+#working-principles.thinking-section .iceberg-figure{grid-column:1;grid-row:1/3;align-self:stretch;width:100%;max-width:none;min-height:0;margin:0;overflow:hidden}
+#working-principles.thinking-section .iceberg-drawing{width:100%;height:100%;max-height:none;overflow:hidden}
+#working-principles.thinking-section .thinking-steps{grid-column:2;grid-row:2;display:grid;grid-template-columns:minmax(0,1fr);align-content:start;gap:clamp(16px,3dvh,32px);width:100%;max-width:none;margin:0;padding:0 var(--pad-x) 24px}
+#working-principles.thinking-section .thinking-steps li{grid-area:auto;grid-template-columns:56px minmax(0,1fr);gap:16px;align-items:start;pointer-events:auto;min-width:0}
+#working-principles.thinking-section .step-num{display:grid;place-items:center;width:56px;height:56px;padding:0;transform:rotate(-6deg);background:none;box-shadow:none;border:0}
+#working-principles.thinking-section .thinking-steps li:nth-child(2) .step-num{transform:rotate(5deg)}
+#working-principles.thinking-section .thinking-steps li:nth-child(3) .step-num{transform:rotate(-4deg)}
+#working-principles.thinking-section .thinking-steps li:nth-child(4) .step-num{transform:rotate(5deg)}
+#working-principles.thinking-section .thinking-steps p{max-width:none}
+/* Static / reduced-motion fallback shows the entire iceberg and every step. */
+#working-principles.thinking-section:is([data-iceberg-scene="static"],[data-iceberg-scene="reduced"]) .thinking-scene{height:auto;min-height:calc(100dvh - var(--iceberg-header-space,194px) - 16px)}
+#working-principles.thinking-section:is([data-iceberg-scene="static"],[data-iceberg-scene="reduced"]) .iceberg-drawing{aspect-ratio:814/1828}
+#working-principles.thinking-section:is([data-iceberg-scene="static"],[data-iceberg-scene="reduced"]) :is(.iceberg-depth-fade,.iceberg-surface-fade){display:none}
+#working-principles.thinking-section:is([data-iceberg-scene="static"],[data-iceberg-scene="reduced"]) .thinking-steps li{opacity:1}
+@media(min-width:601px) and (max-width:900px){
+ #working-principles.thinking-section .thinking-scene{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(160px,1fr) auto}
+ #working-principles.thinking-section .thinking-heading{grid-column:1;grid-row:1;padding:16px var(--pad-x) var(--sp-3);gap:24px;text-align:left}
+ #working-principles.thinking-section .iceberg-figure{grid-column:1;grid-row:2;width:min(100%,428px);justify-self:center}
+ #working-principles.thinking-section .thinking-steps{grid-column:1;grid-row:3;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 32px;padding:var(--sp-3) var(--pad-x) 16px}
+ #working-principles.thinking-section .thinking-steps li{grid-template-columns:32px minmax(0,1fr);gap:20px}
+ #working-principles.thinking-section .step-num{width:32px;height:32px}
+ #working-principles.thinking-section:is([data-iceberg-scene="static"],[data-iceberg-scene="reduced"]) .thinking-scene{grid-template-rows:auto auto auto}
+ #working-principles.thinking-section:is([data-iceberg-scene="static"],[data-iceberg-scene="reduced"]) .iceberg-figure{height:auto;max-width:300px}
+}
+@media(max-width:600px){
+ /* Reference 131:4097: 16px gutter, 32px badge, 20px copy gap and a
+    107px illustration rail. Narrow phones shrink the rail, never the copy. */
+ #working-principles.thinking-section{--iceberg-mobile-rail:clamp(76px,calc(100vw - 286px),107px);--iceberg-mobile-top:max(var(--layout-section-space),var(--iceberg-header-space,96px));display:flex;flex-direction:column;padding-top:var(--iceberg-mobile-top);padding-bottom:24px;overflow:clip;overflow-clip-margin:0}
+ #working-principles.thinking-section .thinking-scene,
+ #working-principles.thinking-section:is([data-iceberg-scene="static"],[data-iceberg-scene="reduced"]) .thinking-scene{display:flex;flex-direction:column;flex:1;height:auto;min-height:0}
+ #working-principles.thinking-section .thinking-heading{position:relative;display:flex;gap:20px;flex:none;min-height:0;padding:0 var(--pad-x) 16px;margin:0;isolation:isolate;overflow:hidden}
+ #working-principles.thinking-section .thinking-heading h2{font-size:var(--type-h2);font-weight:var(--type-weight-heading);line-height:var(--type-heading-line);letter-spacing:var(--type-heading-tracking);text-wrap:initial}
+ #working-principles.thinking-section .thinking-heading p{width:min(307px,100%);max-width:307px;font-size:var(--type-body);line-height:var(--type-body-line);color:var(--color-ink);text-wrap:balance}
+ #working-principles.thinking-section .thinking-heading::after{content:"";position:absolute;left:calc(100% - var(--iceberg-mobile-rail) + 6.21px);bottom:0;width:228.018px;height:181.838px;background:url('/img/iceberg/mobile-top.svg') left bottom/contain no-repeat;z-index:-1}
+ #working-principles.thinking-section .iceberg-figure{display:none}
+ #working-principles.thinking-section .thinking-steps{position:relative;display:grid;flex:none;grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(4,auto);align-content:start;gap:0;padding:0 calc(var(--iceberg-mobile-rail) - 4px) 0 var(--pad-x);overflow:hidden;isolation:isolate}
+ #working-principles.thinking-section .thinking-steps::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:url('/img/iceberg/iceberg-waterline.svg') center/100% 100% no-repeat;pointer-events:none}
+ #working-principles.thinking-section .thinking-steps::after{content:"";position:absolute;left:calc(100% - var(--iceberg-mobile-rail) + 6.21px);right:0;top:0;bottom:0;background:url('/img/iceberg/mobile-base.svg') left top/auto 100% no-repeat;z-index:-1;pointer-events:none}
+ #working-principles.thinking-section .thinking-steps li{grid-template-columns:32px minmax(0,1fr);align-items:center;gap:20px;min-height:109px;padding-block:16px;opacity:1}
+ #working-principles.thinking-section .thinking-steps li>div{min-width:0;max-width:222px}
+ #working-principles.thinking-section .step-num{width:32px;height:32px}
+ #working-principles.thinking-section .thinking-steps h3{font-size:var(--type-subtext);font-weight:600;line-height:1.4;letter-spacing:var(--type-heading-tracking);margin-bottom:0}
+ #working-principles.thinking-section .thinking-steps p{font-size:var(--type-caption);line-height:var(--type-body-line)}
+}
+
+/* The current Careers typography and layout tokens are canonical. */
+#working-principles.thinking-section .thinking-heading h2{font-size:var(--type-h2);font-weight:var(--type-weight-heading);line-height:var(--type-heading-line);letter-spacing:var(--type-heading-tracking)}
+#working-principles.thinking-section .thinking-heading p{font-size:var(--type-body);line-height:var(--type-body-line)}
+#working-principles.thinking-section .thinking-steps h3{font-size:var(--type-h3);font-weight:var(--type-weight-heading);line-height:1.15;margin:0 0 6px}
+#working-principles.thinking-section .thinking-steps p{font-size:var(--type-subtext);line-height:var(--type-body-line)}
+#working-principles.thinking-section .thinking-scene{position:relative;isolation:isolate}
+#working-principles.thinking-section .thinking-scene::before{content:"";position:absolute;inset:0 calc((100% - 100vw)/2);background:var(--white);z-index:-1;pointer-events:none}
+.page-root>main>#working-principles.thinking-section{box-sizing:border-box;height:100dvh;min-height:100dvh;max-height:100dvh;overflow-x:clip;overflow-y:auto;padding-top:var(--iceberg-header-space,112px);padding-bottom:16px}
+.page-root>main>#working-principles.thinking-section:is([data-iceberg-scene="desktop"],[data-iceberg-scene="compact"]){overflow:visible}
+.iceberg-scroll-runway{display:block;width:100%;flex:none;pointer-events:none;overflow-anchor:none}
+#working-principles.thinking-section:is([data-iceberg-scene="static"],[data-iceberg-scene="reduced"]) .thinking-scene{height:auto;min-height:0}
+#working-principles.thinking-section:is([data-iceberg-scene="static"],[data-iceberg-scene="reduced"]) .iceberg-drawing{height:auto}
+@media(max-width:900px){
+ #working-principles.thinking-section .thinking-steps h3{font-size:var(--type-subtext);font-weight:600;line-height:1.4}
+ #working-principles.thinking-section .thinking-steps p{font-size:var(--type-caption)}
+}
+@media(max-width:600px){
+ .page-root>main>#working-principles.thinking-section{padding-top:var(--iceberg-mobile-top);padding-bottom:24px}
+ #working-principles.thinking-section .thinking-heading h2{max-width:none;text-wrap:initial}
+ #working-principles.thinking-section .thinking-heading p{max-width:307px}
+ #working-principles.thinking-section .thinking-steps h3{margin-bottom:0}
+}
