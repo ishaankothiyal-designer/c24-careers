@@ -18,3 +18,8 @@ User reports uneven top/bottom spacing and jitter on About and Careers.
 ## Verification
 
 Behavioral tests cover frozen touch geometry, scrub setting and phase synchronization, reverse scrolling, redundant phase writes, font readiness, resize/orientation, mobile/reduced-motion fallback and runway cleanup. Build/test results are recorded in the PR update. Live rendered scroll/spacing acceptance remains pending; do not claim visual completion from these mocks and source checks.
+
+
+## Supplied desktop screenshot: final-state composition
+
+The user supplies a rendered screenshot of the deepest reveal with all four steps. Checked Figma reference frame 131:2307 and its iceberg instance 131:2311: the iceberg's upper region is intentionally out of frame, and its final body segment ends at y≈592 inside an 882px illustration viewport. Preserve this supplied artwork/crop behavior; do not reduce the final translation to artificially fill the frame. The actual composition defect is the right column: an expanding second grid row leaves its heading and all steps packed at the top. Desktop animated scenes now center the heading/intro/list as one natural-height grid group. The figure occupies the full scene as an independently positioned left visual, so centering copy does not shrink or recrop the illustration. Restore a 32px introduction-to-list gap; leave compact/mobile structure, scene/runway duration, fades and smoothing unchanged. The screenshot is rendered evidence of the pre-fix state; post-fix visual acceptance remains pending.

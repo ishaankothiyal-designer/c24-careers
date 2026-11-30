@@ -20,3 +20,17 @@
 @media(max-width:600px){
  :is(#main,.page-root) :is(#thinking,#working-principles).thinking-section .thinking-heading{padding-bottom:16px}
 }
+
+/* Desktop: center the copy as one composition instead of stretching the list's
+   grid row and leaving all spare space beneath its last item. Artwork keeps
+   its full scene viewport and the supplied scroll/crop positions. */
+@media(min-width:901px){
+ :is(#main,.page-root) :is(#thinking,#working-principles).thinking-section[data-iceberg-scene="desktop"] .thinking-scene{
+  grid-template-rows:auto auto;align-content:center;align-content:safe center;
+ }
+ :is(#main,.page-root) :is(#thinking,#working-principles).thinking-section[data-iceberg-scene="desktop"] .iceberg-figure{
+  position:absolute;grid-area:auto;inset:0 auto 0 0;width:47.1%;height:100%;
+ }
+ :is(#main,.page-root) :is(#thinking,#working-principles).thinking-section[data-iceberg-scene="desktop"] .thinking-heading{padding-bottom:32px}
+ :is(#main,.page-root) :is(#thinking,#working-principles).thinking-section[data-iceberg-scene="desktop"] .thinking-steps{gap:clamp(16px,3dvh,32px)}
+}
