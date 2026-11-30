@@ -43,7 +43,7 @@ export function initializeIceberg(gsap, ScrollTrigger) {
   const depthFade = figure.querySelector('.iceberg-depth-fade');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const touch = matchMedia('(hover: none) and (pointer: coarse)');
-  let scene = null, runway = null, resizeFrame = null, disposed = false, layout = null;
+  let scene = null, runway = null, resizeFrame = null, disposed = false, layout = null, lastPhase = null;
   gsap.registerPlugin(ScrollTrigger);
   stage.classList.add('thinking-scene');
   numbers.forEach((number, index) => {
@@ -54,14 +54,17 @@ export function initializeIceberg(gsap, ScrollTrigger) {
 
   const headerHeight = () => Math.ceil(document.querySelector('#Navbar-V2')?.getBoundingClientRect().height || 80);
   // Careers has no story tabs: clear only its existing site header.
-  const pinClearance = () => headerHeight() + 16;
+  const pinClearance = () => headerHeight() + 24;
   const phaseIndex = progress => progress < .14 ? 0 : progress < .36 ? 1 : progress < .58 ? 2 : 3;
   const syncPhase = progress => {
     const index = phaseIndex(progress);
+    if (index === lastPhase) return;
+    lastPhase = index;
     section.dataset.activeIceStep = String(index);
     figure.dataset.revealPhase = ['events', 'patterns', 'structures', 'assumptions'][index];
   };
   const resetAttributes = () => {
+    lastPhase = null;
     delete section.dataset.icebergScene;
     delete section.dataset.activeIceStep;
     delete section.dataset.icebergScroll;
@@ -79,8 +82,12 @@ export function initializeIceberg(gsap, ScrollTrigger) {
     const viewportHeight = innerHeight;
     const pinTop = pinClearance();
     layout = { width: innerWidth, height: viewportHeight, pinTop };
-    const available = Math.max(0, viewportHeight - pinTop - 16);
-    section.style.setProperty('--iceberg-header-space', `${pinTop + 16}px`);
+    const available = Math.max(0, viewportHeight - pinTop - 24);
+    // A pin uses one measured viewport, not a CSS dvh value that can mutate
+    // independently while touch browser chrome expands/collapses.
+    section.style.setProperty('--iceberg-viewport-height', `${viewportHeight}px`);
+    section.style.setProperty('--iceberg-scene-height', `${available}px`);
+    section.style.setProperty('--iceberg-header-space', `${pinTop}px`);
     // Apply the candidate layout before measuring. A scene that grows beyond
     // the usable viewport falls back to the complete normal-flow document.
     const candidate = innerWidth >= 901 ? 'desktop' : 'compact';
@@ -120,16 +127,19 @@ export function initializeIceberg(gsap, ScrollTrigger) {
       runway.style.height = `${scrollDistance}px`;
       section.after(runway);
       const timeline = gsap.timeline({
+        // Phase labels follow the rendered (smoothed) playhead, including
+        // its final catch-up frames after wheel/touch input has stopped.
+        onUpdate() { syncPhase(this.time()); },
         scrollTrigger: {
           trigger: stage,
           start: () => `top top+=${pinTop}`,
           end: () => `+=${scrollDistance}`,
           pin: stage,
           pinSpacing: false,
-          scrub: true,
+          scrub: .35,
           anticipatePin: 1,
           invalidateOnRefresh: true,
-          onUpdate: self => { syncPhase(Math.min(1, self.progress * timelineDuration)); section.dataset.icebergPinned = String(self.isActive && self.progress < .7); },
+          onUpdate: self => { section.dataset.icebergPinned = String(self.isActive && self.progress < .7); },
           onToggle: self => { section.dataset.icebergPinned = String(self.isActive && self.progress < .7); },
         },
       });
@@ -148,6 +158,7 @@ export function initializeIceberg(gsap, ScrollTrigger) {
       // Desktop gets a brief reading pause rather than another full scene of scrolling.
       timeline.to({}, { duration: timelineDuration - .76 }, .76);
     }, section);
+    layout.contentHeight = stage.scrollHeight;
   };
   const resize = () => {
     if (disposed) return;
@@ -165,7 +176,7 @@ export function initializeIceberg(gsap, ScrollTrigger) {
   reduced.addEventListener('change', preference);
   addEventListener('resize', resize, { passive: true });
   build();
-  document.fonts?.ready?.then(() => { if (!disposed) { build(); ScrollTrigger.refresh(); globalThis.window?.lenis?.resize?.(); } });
+  document.fonts?.ready?.then(() => { if (!disposed && stage.scrollHeight !== layout?.contentHeight) { build(); ScrollTrigger.refresh(); globalThis.window?.lenis?.resize?.(); } });
   const dispose = () => {
     disposed = true;
     cancelAnimationFrame(resizeFrame);
@@ -176,6 +187,8 @@ export function initializeIceberg(gsap, ScrollTrigger) {
     resetAttributes();
     drawing?.setAttribute('viewBox', '0 0 814 882');
     section.style.removeProperty('--iceberg-header-space');
+    section.style.removeProperty('--iceberg-scene-height');
+    section.style.removeProperty('--iceberg-viewport-height');
     if (!hadSceneClass) stage.classList.remove('thinking-scene');
     steps.forEach(step => { delete step.dataset.iceStep; });
     numbers.forEach((number, index) => { if (number) number.innerHTML = originalNumbers[index]; });

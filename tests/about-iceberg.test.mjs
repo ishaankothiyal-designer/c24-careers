@@ -22,15 +22,16 @@ function environment(t, { reduced = false, touch = false, width = 1280, height =
   const figure = { dataset: {}, closest: () => section, querySelector: selector => parts[selector] };
   const listeners = new Map(), settings = [], timelines = [], frames = new Map();
   const media = { matches: reduced, addEventListener(type,fn) {listeners.set('preference',fn);}, removeEventListener() {listeners.delete('preference');} };
-  let refreshes = 0, reversions = 0, id=0;
+  let refreshes = 0, reversions = 0, id=0, fontsReady;
   const gsap = { registerPlugin() {}, set(targets, values) { settings.push({ targets, values }); }, context(fn) { fn(); return { revert() { reversions++; } }; }, timeline(options) { const timeline = { options, tweens: [], to(...args) { this.tweens.push(args); return this; } }; timelines.push(timeline); return timeline; } };
   const ScrollTrigger = { refresh() { refreshes++; } };
   globals({ innerWidth: width, innerHeight: height, matchMedia: query => query.includes('prefers-reduced-motion') ? media : {matches:touch},
-    document: { querySelector: selector => selector === '#Navbar-V2' ? { getBoundingClientRect: () => ({ height: 80 }) } : figure,
+    document: { fonts: { ready: { then(fn) { fontsReady = fn; } } }, querySelector: selector => selector === '#Navbar-V2' ? { getBoundingClientRect: () => ({ height: 80 }) } : figure,
       createElement: () => ({style:{},setAttribute(){},remove(){this.removed=true;}}) },
     addEventListener: (type, callback) => listeners.set(type, callback), removeEventListener: type => listeners.delete(type),
     cancelAnimationFrame: key => frames.delete(key), requestAnimationFrame: callback => {frames.set(++id,callback);return id;} });
   return { gsap, ScrollTrigger, figure, section, stage, settings, timelines, numbers, steps, listeners, media, track, depthFade, surfaceFade, runways, attributes,
+    finishFonts(){fontsReady?.();},
     flush(){const pending=[...frames.values()];frames.clear();pending.forEach(fn=>fn());},get reversions() { return reversions; },get refreshes(){return refreshes;} };
 }
 
@@ -48,14 +49,16 @@ for (const width of [1280, 768]) test(`refined choreography pins below the Caree
   const dispose = initializeIceberg(env.gsap, env.ScrollTrigger);
   assert.equal(env.section.dataset.icebergScene, width >= 901 ? 'desktop' : 'compact');
   const trigger = env.timelines[0].options.scrollTrigger;
-  assert.equal(trigger.pin, env.stage); assert.equal(trigger.scrub, true); assert.equal(trigger.pinSpacing, false);
-  assert.equal(trigger.start(), 'top top+=96');
+  assert.equal(trigger.pin, env.stage); assert.equal(trigger.scrub, .35); assert.equal(trigger.pinSpacing, false);
+  assert.equal(trigger.start(), 'top top+=104');
   assert.equal(env.runways.length,1);
   assert.equal(env.runways[0].style.height,width>=901?'1125px':'1500px');
   assert.equal(env.figure.dataset.revealPhase, 'events');
   trigger.onUpdate({ progress: width>=901?.4:.25, isActive: true });
+  env.timelines[0].options.onUpdate.call({time:()=>width>=901?.4:.45});
   assert.equal(env.figure.dataset.revealPhase, 'structures'); assert.equal(env.section.dataset.activeIceStep, '2');
   trigger.onUpdate({ progress: .8, isActive: true });
+  env.timelines[0].options.onUpdate.call({time:()=>.8});
   assert.equal(env.figure.dataset.revealPhase, 'assumptions'); assert.equal(env.section.dataset.icebergPinned, 'false');
   assert.equal(initializeIceberg(env.gsap, env.ScrollTrigger), dispose);
   const movements=env.timelines[0].tweens.filter(tween=>tween[0]===env.track);
@@ -85,6 +88,7 @@ test('touch toolbar height changes preserve the live phase; genuine width change
  const env=environment(t,{touch:true,width:768});
  const dispose=initializeIceberg(env.gsap,env.ScrollTrigger);
  env.timelines[0].options.scrollTrigger.onUpdate({progress:.25,isActive:true});
+ env.timelines[0].options.onUpdate.call({time:()=>.45});
  globalThis.innerHeight=980;env.listeners.get('resize')();env.flush();
  assert.equal(env.timelines.length,1);assert.equal(env.reversions,0);assert.equal(env.figure.dataset.revealPhase,'structures');
  globalThis.innerWidth=1024;env.listeners.get('resize')();env.listeners.get('resize')();env.flush();
@@ -97,4 +101,36 @@ test('preference changes remove the scroll runway and reveal the complete scene'
  env.media.matches=true;env.listeners.get('preference')();
  assert.equal(env.runways[0].removed,true);assert.equal(env.figure.dataset.revealPhase,'all');
  assert.equal(env.section.dataset.icebergScene,'reduced');dispose();
+});
+
+
+test('Careers smooth scrub keeps phase labels on the rendered playhead and freezes pin geometry',t=>{
+ const env=environment(t,{touch:true,width:768});
+ const dispose=initializeIceberg(env.gsap,env.ScrollTrigger);
+ const timeline=env.timelines[0],trigger=timeline.options.scrollTrigger;
+ assert.equal(trigger.scrub,.35);
+ assert.equal(env.section.style.values.get('--iceberg-header-space'),'104px');
+ assert.equal(env.section.style.values.get('--iceberg-scene-height'),'772px');
+ trigger.onUpdate({progress:.8,isActive:true});
+ assert.equal(env.figure.dataset.revealPhase,'events');
+ timeline.options.onUpdate.call({time:()=>.2});
+ assert.equal(env.figure.dataset.revealPhase,'patterns');
+ timeline.options.onUpdate.call({time:()=>.7});
+ assert.equal(env.figure.dataset.revealPhase,'assumptions');
+ timeline.options.onUpdate.call({time:()=>.1});
+ assert.equal(env.figure.dataset.revealPhase,'events');
+ globalThis.innerHeight=980;env.listeners.get('resize')();env.flush();
+ assert.equal(env.section.style.values.get('--iceberg-viewport-height'),'900px');
+ assert.equal(env.section.style.values.get('--iceberg-scene-height'),'772px');
+ dispose();
+ assert.equal(env.section.style.values.has('--iceberg-viewport-height'),false);
+ assert.equal(env.section.style.values.has('--iceberg-scene-height'),false);
+});
+
+
+test('already-settled Careers fonts do not tear down an active iceberg pin',t=>{
+ const env=environment(t);const dispose=initializeIceberg(env.gsap,env.ScrollTrigger);
+ env.finishFonts();assert.equal(env.reversions,0);assert.equal(env.refreshes,0);
+ env.stage.scrollHeight=610;env.finishFonts();assert.equal(env.reversions,1);assert.equal(env.refreshes,1);
+ dispose();
 });

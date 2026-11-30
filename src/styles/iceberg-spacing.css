@@ -1,0 +1,22 @@
+/* Shared About/Careers iceberg frame. Header/tab clearance is measured once;
+   no additional top inset inside the scene and one 24px section bottom gap. */
+:is(#main,.page-root) :is(#thinking,#working-principles).thinking-section{
+ padding-top:var(--iceberg-header-space,112px);padding-bottom:24px;
+}
+:is(#main,.page-root) :is(#thinking,#working-principles).thinking-section:is([data-iceberg-scene="desktop"],[data-iceberg-scene="compact"]){
+ height:var(--iceberg-viewport-height,100dvh);min-height:var(--iceberg-viewport-height,100dvh);max-height:var(--iceberg-viewport-height,100dvh);overflow:visible;
+}
+:is(#main,.page-root) :is(#thinking,#working-principles).thinking-section:is([data-iceberg-scene="desktop"],[data-iceberg-scene="compact"]) .thinking-scene{
+ height:var(--iceberg-scene-height,calc(100dvh - var(--iceberg-header-space,112px) - 24px));min-height:0;padding-block:0;
+}
+:is(#main,.page-root) :is(#thinking,#working-principles).thinking-section .thinking-heading{padding-top:0;padding-bottom:24px}
+:is(#main,.page-root) :is(#thinking,#working-principles).thinking-section .thinking-steps{padding-bottom:0}
+:is(#main,.page-root) :is(#thinking,#working-principles).thinking-section:is([data-iceberg-scene="desktop"],[data-iceberg-scene="compact"]) [data-ice-track]{will-change:transform}
+@media(min-width:601px) and (max-width:900px){
+ :is(#main,.page-root) :is(#thinking,#working-principles).thinking-section .thinking-scene{row-gap:24px}
+ :is(#main,.page-root) :is(#thinking,#working-principles).thinking-section .thinking-heading{padding-bottom:0}
+ :is(#main,.page-root) :is(#thinking,#working-principles).thinking-section .thinking-steps{padding-top:0}
+}
+@media(max-width:600px){
+ :is(#main,.page-root) :is(#thinking,#working-principles).thinking-section .thinking-heading{padding-bottom:16px}
+}

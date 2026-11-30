@@ -40,3 +40,5 @@ createRoot(document.getElementById("root")).render(
 );
 
 import "./styles/about-company-hero.css";
+
+import "./styles/iceberg-spacing.css";
