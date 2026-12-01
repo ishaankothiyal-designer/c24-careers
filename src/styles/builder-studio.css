@@ -1,0 +1,193 @@
+/* CARS24 studio builder cards · Ramp composition reference, own portraits/type.
+ * Component-scope: retaining page structure and existing CARS24 tokens.
+ * Hallmark · pre-emit critique: P5 H5 E4 S5 R5 V4 */
+html[data-careers-foundation] #builder.forward-builders .dc {
+  --builder-width:clamp(380px,41vw,560px);
+  position:relative;
+}
+html[data-careers-foundation] #builder.forward-builders .dc-stage {
+  box-sizing:border-box;display:flex;gap:var(--cf-space-240);height:auto;
+  padding:var(--cf-space-240) calc((100% - var(--builder-width))/2);
+  scroll-padding-inline:calc((100% - var(--builder-width))/2);
+  align-items:center;cursor:grab;
+}
+html[data-careers-foundation] #builder.forward-builders .dc-card {
+  position:relative;flex:0 0 var(--builder-width);width:var(--builder-width);
+  aspect-ratio:2/3;padding:0;gap:0;border:0;box-shadow:none;
+  scroll-snap-align:center;isolation:isolate;background:#f3f3f2;
+  filter:blur(1.6px);opacity:.72;
+}
+html[data-careers-foundation] #builder.forward-builders .dc-card:is(:hover,:focus-visible) {filter:blur(1.6px)!important;}
+html[data-careers-foundation] #builder.forward-builders .dc-card.is-active,
+html[data-careers-foundation] #builder.forward-builders .dc-card.is-active:is(:hover,:focus-visible) {filter:none!important;opacity:1;}
+html[data-careers-foundation] #builder.forward-builders .dc-card .ph {
+  position:absolute;inset:0;margin:0;width:100%;height:100%;aspect-ratio:auto;
+  border-radius:0!important;clip-path:none;background:#f3f3f2;
+}
+html[data-careers-foundation] #builder.forward-builders .dc-card .ph img {
+  position:static;display:block;width:100%;height:100%;object-fit:contain;object-position:center;filter:none;
+}
+html[data-careers-foundation] #builder .builder-caption {
+  position:relative;z-index:1;padding:var(--cf-space-320);pointer-events:none;
+  background:linear-gradient(#f3f3f2 70%,transparent);
+}
+html[data-careers-foundation] #builder.forward-builders .dc-card .who {
+  font:var(--card-weight-copy) var(--card-type-meta)/1.4 var(--font-body);
+  color:var(--cf-brand);margin:var(--cf-space-160) 0 0;
+}
+html[data-careers-foundation] #builder .builder-summary {
+  font:var(--card-weight-copy) var(--card-type-body)/1.4 var(--font-body);
+  color:var(--cf-ink);letter-spacing:normal;margin:0;max-width:30ch;
+}
+/* Buttons overlap each rail; their wrapper never catches swipes or card clicks. */
+.carousel-shell {position:relative;min-width:0;}
+html[data-careers-foundation] .carousel-side-controls,
+html[data-careers-foundation] #builder.forward-builders .forward-builders__controls {
+  position:absolute;inset:0;z-index:12;display:flex!important;
+  justify-content:space-between;align-items:center;pointer-events:none;
+  margin:0;padding:0 var(--cf-gutter);
+}
+html[data-careers-foundation] :is(.carousel-side-controls,.forward-builders__controls)>button {
+  position:relative;inset:auto;transform:none;pointer-events:auto;
+  flex:0 0 var(--cf-space-480);box-shadow:0 2px 12px #00000012;
+}
+html[data-careers-foundation] .carousel-side-controls>button[hidden] {display:none!important;}
+html[data-careers-foundation] .role-carousel__navigation {z-index:12;}
+@media(max-width:600px){
+  html[data-careers-foundation] #builder.forward-builders .dc {--builder-width:84vw;}
+  html[data-careers-foundation] #builder .builder-caption {padding:var(--cf-space-160);}
+  html[data-careers-foundation] .carousel-side-controls,
+  html[data-careers-foundation] #builder.forward-builders .forward-builders__controls {padding-inline:var(--cf-space-80);}
+}
+
+/* GSAP paints continuous depth from the rail's actual scroll position.
+   This scoped motion exception supersedes the earlier static foundation. */
+html[data-careers-foundation] #builder.forward-builders .dc-stage {
+  gap:clamp(var(--cf-space-320),4vw,var(--cf-space-640));padding-block:var(--cf-space-800);
+  scroll-snap-type:none;isolation:isolate;touch-action:pan-x pan-y pinch-zoom;
+}
+html[data-careers-foundation] #builder.forward-builders .dc-card,
+html[data-careers-foundation] #builder.forward-builders .dc-card:is(:hover,:focus-visible),
+html[data-careers-foundation] #builder.forward-builders .dc-card.is-active,
+html[data-careers-foundation] #builder.forward-builders .dc-card.is-active:is(:hover,:focus-visible) {
+  aspect-ratio:1 / 1.08;margin:0;transform-origin:center;
+  transform:translate3d(var(--builder-shift,0px),0,0) scale(var(--builder-scale,1))!important;
+  filter:blur(var(--builder-blur,0px))!important;
+  opacity:var(--builder-opacity,1);
+  box-shadow:0 18px 36px -12px rgb(10 10 10 / calc(var(--builder-elevation,1) * .27)),0 5px 12px -5px rgb(10 10 10 / calc(var(--builder-elevation,1) * .13));
+}
+html[data-careers-foundation] #builder .builder-summary {font-size:clamp(16px,1.45vw,20px);max-width:34ch;}
+html[data-careers-foundation] #builder.forward-builders .forward-builders__controls {z-index:120;}
+@media(max-width:600px){
+  html[data-careers-foundation] #builder.forward-builders .dc-stage {gap:var(--cf-space-240);padding-block:var(--cf-space-480);}
+  html[data-careers-foundation] #builder .builder-caption {padding:var(--cf-space-240);}
+}
+/* Roles: centered heading and category group, with the destination below the rail. */
+html[data-careers-foundation] #problems .problem-section__head {
+  display:flex;justify-content:center;align-items:center;text-align:center;
+}
+html[data-careers-foundation] #problems .problem-section__head>.challenge__title {
+  width:100%;max-width:28ch;margin-inline:auto;text-align:center;
+}
+html[data-careers-foundation] #problems>.problem-filters {
+  justify-content:center;flex-wrap:wrap;overflow:visible;
+  margin-inline:auto;padding-inline:var(--cf-gutter);gap:var(--cf-space-80);
+}
+html[data-careers-foundation] #problems .problem-section__footer {
+  display:flex;justify-content:center;margin-top:var(--cf-space-240);
+}
+@media(max-width:600px){html[data-careers-foundation] #problems>.problem-filters {gap:4px;padding-inline:12px;}}
+/* Blend the extended studio sides into each portrait's sampled neutral backdrop. */
+html[data-careers-foundation] #builder.forward-builders .dc-card,
+html[data-careers-foundation] #builder.forward-builders .dc-card .ph {background:var(--builder-backdrop,#f3f3f2);}
+html[data-careers-foundation] #builder .builder-caption {background:linear-gradient(var(--builder-backdrop,#f3f3f2) 68%,transparent);}
+html[data-careers-foundation] #builder .ph img {mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);}
+/* Problem cards share the portrait rail's continuous GSAP depth properties. */
+html[data-careers-foundation] #problems {--problem-width:clamp(360px,38vw,500px);}
+html[data-careers-foundation] #problems #problem-track {
+  display:flex;align-items:stretch;position:relative;isolation:isolate;
+  gap:clamp(18px,2.5vw,36px);width:100%;box-sizing:border-box;
+  padding:48px calc((100% - var(--problem-width))/2);
+  overflow-x:auto;overflow-y:hidden;scroll-snap-type:none;
+  touch-action:pan-x pan-y pinch-zoom;overscroll-behavior-x:contain;scrollbar-width:none;
+}
+#problem-track::-webkit-scrollbar {display:none;}
+html[data-careers-foundation] #problems #problem-track .role-card,
+html[data-careers-foundation] #problems #problem-track .role-card:is(:hover,:focus-visible) {
+  flex:0 0 var(--problem-width);width:var(--problem-width);min-width:0;
+  min-height:360px;margin:0;transform-origin:center;
+  transform:translate3d(var(--builder-shift,0px),0,0) scale(var(--builder-scale,1))!important;
+  filter:blur(var(--builder-blur,0px))!important;opacity:var(--builder-opacity,1);
+  box-shadow:0 18px 36px -12px rgb(10 10 10 / calc(var(--builder-elevation,1) * .22));
+}
+html[data-careers-foundation] #problems #problem-track .role-card[hidden] {display:none!important;}
+html[data-careers-foundation] #problems .carousel-side-controls {z-index:120;}
+html[data-careers-foundation] #company .company-section__controls {justify-content:center;}
+.carousel-a11y-status {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;}
+@media(max-width:600px){
+  html[data-careers-foundation] #problems {--problem-width:84vw;}
+  html[data-careers-foundation] #problems #problem-track {gap:20px;padding-block:36px;}
+}
+html[data-careers-foundation] #problems #problem-track[hidden],
+html[data-careers-foundation] #problems .carousel-side-controls[hidden] {display:none!important;}
+/* Life: a compact near-square photo card, with three to five desktop previews. */
+html[data-careers-foundation] #life #life-track {--life-image-height:clamp(160px,17.5vw,240px);}
+html[data-careers-foundation] #life #life-track {
+  position:relative;isolation:isolate;display:flex;align-items:center;box-sizing:border-box;
+  width:100%;gap:24px;padding:40px calc((100% - var(--depth-last-width,336px))/2) 40px calc((100% - var(--depth-first-width,336px))/2);
+  overflow-x:auto;overflow-y:hidden;scroll-snap-type:none;touch-action:pan-x pan-y pinch-zoom;
+}
+html[data-careers-foundation] #life #life-track::after {display:none;}
+html[data-careers-foundation] #life #life-track>figure,
+html[data-careers-foundation] #life #life-track>figure:is(:hover,:focus-visible) {
+  position:relative;display:flex;flex-direction:column;flex:0 0 calc(var(--life-image-height) * var(--life-image-ratio));
+  width:calc(var(--life-image-height) * var(--life-image-ratio));height:auto;aspect-ratio:auto;align-self:center;margin:0;min-width:0;
+  border-radius:var(--forward-card-radius)!important;overflow:hidden;background:var(--cf-quiet);
+  transform-origin:center;transform:translate3d(var(--builder-shift,0px),0,0) scale(var(--builder-scale,1))!important;
+  filter:blur(var(--builder-blur,0px))!important;opacity:var(--builder-opacity,1);
+  box-shadow:0 18px 36px -12px rgb(10 10 10 / calc(var(--builder-elevation,1) * .22));
+}
+html[data-careers-foundation] #life #life-track img {
+  display:block;width:100%;height:var(--life-image-height);min-height:0;flex:none;object-fit:contain;aspect-ratio:var(--life-image-ratio);background:var(--cf-quiet);
+}
+html[data-careers-foundation] #life #life-track figcaption {
+  flex:none;width:100%;min-width:0;padding:20px;font-size:var(--card-type-meta);background:var(--cf-paper);
+}
+html[data-careers-foundation] #life #life-track figcaption strong {font-size:var(--card-type-body);line-height:1.4;}
+html[data-careers-foundation] #life .carousel-side-controls {z-index:120;}
+@media(max-width:600px){
+  html[data-careers-foundation] #life #life-track {--life-image-height:clamp(150px,50.67vw,220px);}
+  html[data-careers-foundation] #life #life-track {gap:20px;padding-block:32px;}
+  html[data-careers-foundation] #life #life-track figcaption {padding:16px;font-size:12px;}
+  html[data-careers-foundation] #life #life-track figcaption strong {font-size:14px;}
+}
+/* Latest builder correction: taller portraits and centered content in a stack. */
+html[data-careers-foundation] #builder.forward-builders .dc {--builder-width:clamp(380px,38vw,500px);}
+html[data-careers-foundation] #builder.forward-builders .dc-card,
+html[data-careers-foundation] #builder.forward-builders .dc-card:is(:hover,:focus-visible),
+html[data-careers-foundation] #builder.forward-builders .dc-card.is-active,
+html[data-careers-foundation] #builder.forward-builders .dc-card.is-active:is(:hover,:focus-visible) {aspect-ratio:2 / 3;}
+html[data-careers-foundation] #builder .builder-caption {text-align:center;}
+html[data-careers-foundation] #builder .builder-summary {margin-inline:auto;}
+html[data-careers-foundation] #builder .ph img {mask-image:none;}
+@media(max-width:600px){html[data-careers-foundation] #builder.forward-builders .dc {--builder-width:84vw;}}
+
+/* Builder portrait correction · 30 November: upper torso and monochrome reveal.
+   Keep image color effects independent of the rail's GSAP depth blur. */
+html[data-careers-foundation] #builder.forward-builders .dc-card,
+html[data-careers-foundation] #builder.forward-builders .dc-card .ph {
+  background:linear-gradient(to bottom,#f8fafc,#eff5fa 50%,#e3edf6);
+}
+html[data-careers-foundation] #builder.forward-builders .dc-card .ph {overflow:hidden;}
+html[data-careers-foundation] #builder.forward-builders .dc-card .ph img {
+  position:absolute;max-width:none;width:200%;height:200%;left:-50%;top:-30%;
+  object-fit:contain;object-position:center;filter:grayscale(1);
+  transition:filter 360ms ease;
+}
+html[data-careers-foundation] #builder .builder-caption {background:transparent;}
+html[data-careers-foundation] #builder.forward-builders .dc-card:is(.is-active,:hover,:focus-visible) .ph img {
+  filter:grayscale(0);
+}
+@media(prefers-reduced-motion:reduce){
+  html[data-careers-foundation] #builder.forward-builders .dc-card .ph img {transition:none;}
+}

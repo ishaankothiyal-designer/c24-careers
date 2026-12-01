@@ -26,6 +26,12 @@ The existing Vercel project's Preview and Production environments require:
 
 Use `npm ci` and `npm run dev`. Vite's development middleware serves the same API handlers locally. A static `npm run preview` server does not run the Vercel functions; use development mode or a Vercel preview for end-to-end review. If a managed local certificate authority is required, use Node's `NODE_USE_SYSTEM_CA=1`; TLS verification remains enabled.
 
+### Local review without credentials
+
+When any of the five `DARWINBOX_*` values is missing, **Vite development mode only** reads public jobs and role details from the existing published `c24-careers-chi.vercel.app` API. It uses a fixed origin and only GET `/api/jobs` and GET `/api/jobs/:id`; request headers, cookies and query parameters are not forwarded. Responses identify this source with `X-Careers-Source: published-read-only`. These are the real published roles, not fixtures or a copied job list.
+
+This mode does not retrieve credentials or forward candidate writes. Local role details are explicitly read-only and do not display applicant data fields; POST `/api/applications` returns an availability error before reading a body. Supplying all five server credentials restores the normal direct list/detail/submission handlers. Production API functions do not import this development fallback and are unchanged.
+
 Build with `npm run build` and test with `npm test`. Do not run the GitHub Pages postprocessor. The existing Sites worker is compatibility packaging and does not implement the Darwinbox routes.
 
 Node 22 is explicit in `package.json`. The sanitizer stays on its patched 2.18.1 release, with its HTML parser pinned to the CommonJS-compatible 10.0.0 export because Vercel's function loader rejects the parser's newer ESM-only release when required by the sanitizer. A subprocess test disables `require(ESM)` to reproduce this runtime constraint. Recheck the override when upgrading either package or Vercel's loader.

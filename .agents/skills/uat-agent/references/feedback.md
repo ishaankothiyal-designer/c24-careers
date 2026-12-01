@@ -62,3 +62,10 @@ User correction: “Remove the stickers, fix the cards, the layout, everything e
 ### 15 November 2026 — Letter handwriting trial
 
 User requests a different, more natural handwritten letter-body font while keeping it very legible and maintaining text contrast. Trial Caveat Medium (500), self-hosted with its OFL license, for both animated paper and HTML fallback. Keep the approved wording, signature and dark ink. Acceptance requires complete paragraphs and signature fitting the paper, comfortable line spacing and readable mobile fallback. This is a local font exploration; no new publication requested.
+
+
+### 1 December 2026 · Hover geometry and decorative field boundaries
+
+A scoped hover selector can override a later resting-state inset because its specificity is higher. For card hover fixes, compare computed padding and text line counts as well as the outer rectangle: a constant card box can hide title reflow. Verify resting, hover and keyboard focus on first/middle/last cards. Keep shared geometry in one rest/hover/focus rule where possible.
+
+For a decoration requested to end at a card fraction, measure the actual rendered card boundary or a verified equivalent centered rail, not the enclosing section bottom. Verify the cutoff after responsive resizing, keep the fallback and animated layer on the same extent, and record which later correction supersedes prior direction. Evidence: Careers `docs/uat/2026-12-01-hover-pattern/`.

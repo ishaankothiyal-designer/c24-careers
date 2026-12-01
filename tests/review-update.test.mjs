@@ -42,9 +42,11 @@ test('builder View more card reveals remaining stories once and continues withou
 test('sticker version carries live text, a static motion fallback and no unconfirmed company target',async()=>{
   const source=await readFile(new URL('../src/sections/career-02-ambition.html',import.meta.url),'utf8');
   assert.match(source,/data-sticker-cards/);
-  assert.equal((source.match(/class="sticker-silhouette"/g)||[]).length,5);
+  assert.equal((source.match(/class="ambition-sticker-art"/g)||[]).length,5);
+  assert.doesNotMatch(source,/class="sticker-silhouette"/);
   assert.doesNotMatch(source,/100bn|300bn/);
-  assert.match(source,/founder identity is not a hiring requirement/);
+  assert.match(source,/<h3 class="conviction-heading">Opportunity is Not a Prerequisite<\/h3>/);
+  assert.doesNotMatch(source,/10×|10yrs|100 founders/);
   const css=await readFile(new URL('../src/styles/feedback-nov13.css',import.meta.url),'utf8');
   assert.match(css,/prefers-reduced-motion:reduce/);
   assert.match(css,/data-art-paused="true"/);

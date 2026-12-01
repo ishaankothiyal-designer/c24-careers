@@ -16,6 +16,19 @@ export async function createPaperLetterScene(root) {
   let data;
   try { data = await loadVATData('/paper-crumple/vat/'); }
   catch (error) { renderer.dispose(); throw error; }
+  // Adapt the retained crumple choreography to a landscape sheet, including
+  // inverse scaling of normals so the folded surface keeps correct lighting.
+  const stretch = 1.5 * data.flat.depth / data.flat.width;
+  for (let i=0;i<data.positions.length;i+=3) {
+    data.positions[i] *= stretch;
+    const nx=data.normals[i]/stretch,ny=data.normals[i+1],nz=data.normals[i+2];
+    const length=Math.hypot(nx,ny,nz)||1;
+    data.normals[i]=nx/length;data.normals[i+1]=ny/length;data.normals[i+2]=nz/length;
+  }
+  data.flat.width *= stretch;
+  let paperGrain;
+  try { paperGrain=await new THREE.ImageLoader().loadAsync('/img/letter/ivory-paper-higgsfield.webp'); }
+  catch { /* The warm plain sheet remains usable if the decorative image fails. */ }
   const geometry = new THREE.BufferGeometry();
   const position = new THREE.BufferAttribute(new Float32Array(data.vertexCount*3),3).setUsage(THREE.DynamicDrawUsage);
   const normal = new THREE.BufferAttribute(new Float32Array(data.vertexCount*3),3).setUsage(THREE.DynamicDrawUsage);
@@ -26,7 +39,13 @@ export async function createPaperLetterScene(root) {
   const texture = new THREE.CanvasTexture(textureCanvas);
   texture.colorSpace = THREE.SRGBColorSpace;
   texture.rotation = Math.PI;texture.center.set(.5,.5);texture.repeat.set(1,-1);
-  const material = new THREE.MeshStandardMaterial({map:texture,roughness:.9,metalness:0,side:THREE.DoubleSide});
+  // Keep the same warm texture as the HTML sheet; a diffuse-only surface turns
+  // gray on folds facing away from the key light. Retain gentle fold shading.
+  const material = new THREE.MeshStandardMaterial({
+    map:texture,color:new THREE.Color().setScalar(.35),
+    emissive:0xffffff,emissiveMap:texture,emissiveIntensity:.8,
+    roughness:.9,metalness:0,side:THREE.DoubleSide
+  });
   const paper = new THREE.Mesh(geometry,material);paper.frustumCulled = false;paper.castShadow=true;paper.receiveShadow=true;
   const scene = new THREE.Scene();scene.add(paper);
   // Use the reference's actual directional/PCF floor shadow. The transparent
@@ -59,12 +78,7 @@ export async function createPaperLetterScene(root) {
     const rect=sheet.getBoundingClientRect();const factor=1440/rect.width;
     textureCanvas.width=1440;textureCanvas.height=Math.round(rect.height*factor);
     const ctx=textureCanvas.getContext('2d');ctx.scale(factor,factor);ctx.fillStyle=getComputedStyle(sheet).backgroundColor;ctx.fillRect(0,0,rect.width,rect.height);
-    // Source graph-paper proportions: 64px cells/2px strokes at1024px.
-    // The lighter review surface is shared with the readable DOM fallback.
-    const cell=rect.width/16;ctx.strokeStyle='rgba(130,150,135,.3)';ctx.lineWidth=rect.width/512;ctx.beginPath();
-    for(let x=cell/2;x<=rect.width;x+=cell){ctx.moveTo(x,0);ctx.lineTo(x,rect.height);}
-    for(let y=cell/2;y<=rect.height;y+=cell){ctx.moveTo(0,y);ctx.lineTo(rect.width,y);}
-    ctx.stroke();
+    if(paperGrain)ctx.drawImage(paperGrain,0,0,rect.width,rect.height);
     const style=getComputedStyle(sheet),pad=parseFloat(style.paddingLeft);
     const layoutKey=[rect.width,rect.height,style.fontSize,style.lineHeight,style.paddingTop,style.paddingBottom,pad,sheet.textContent].join('|');
     if(!inkLayout || inkLayoutKey!==layoutKey){
@@ -78,6 +92,11 @@ export async function createPaperLetterScene(root) {
       inkLayout=fitPaperText(blocks,{width:rect.width,height:rect.height,paddingInline:pad,paddingTop:parseFloat(style.paddingTop),paddingBottom:parseFloat(style.paddingBottom)},(text,metrics)=>{
         ctx.font=metrics.font;ctx.letterSpacing=metrics.spacing;return ctx.measureText(text).width;
       });
+      // Center the entire paragraph/signature group inside the paper, matching
+      // the HTML fallback, instead of leaving unused space below the signature.
+      const offset=Math.max(0,(rect.height-parseFloat(style.paddingBottom)-inkLayout.inkBottom)/2);
+      inkLayout.lines.forEach(line=>{line.y+=offset;});
+      inkLayout.inkBottom+=offset;
       inkLayoutKey=layoutKey;
     }
     const {lines,totalWidth,inkBottom:y}=inkLayout;
@@ -116,7 +135,7 @@ export async function createPaperLetterScene(root) {
     renderer.render(scene,camera);
   }
   function resize(){const width=stage.clientWidth,height=stage.clientHeight;if(!width||!height)return;const aspect=width/height;camera.left=-aspect;camera.right=aspect;camera.top=1;camera.bottom=-1;camera.updateProjectionMatrix();renderer.setSize(width,height);renderer.getDrawingBufferSize(shadowViewport.value);
-    scale=Math.min(2*aspect*.9/data.flat.width,2*.9/data.flat.depth);
+    scale=Math.min(2*aspect*.9/data.flat.width,2*.96/data.flat.depth,2*840/(height*data.flat.width));
     // A fixed horizon crosses 70% of the closed silhouette. Calculate it once
     // per resize, never from the animated frame, so the floor cannot drift.
     closedPose.scale.setScalar(scale);closedPose.updateMatrixWorld(true);visibleBounds.makeEmpty();

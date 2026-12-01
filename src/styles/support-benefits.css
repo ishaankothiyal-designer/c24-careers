@@ -1,0 +1,58 @@
+/* Text-only care section using the existing page type, colour and layout tokens.
+ * Hallmark · pre-emit critique: P4 H4 E4 S5 R5 V4 */
+#support .support-benefits__head {
+  margin-bottom: var(--section-intro-gap);
+}
+#support .support-benefits__head h2 {
+  max-width: none;
+  margin: 0;
+  font-size: var(--type-h2);
+  line-height: var(--type-heading-line);
+  letter-spacing: var(--type-heading-tracking);
+}
+#support .support-benefits__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-bottom: var(--card-stroke);
+}
+#support .support-benefit {
+  min-width: 0;
+  padding: var(--sp-4);
+  border-top: var(--card-stroke);
+}
+#support .support-benefit:not(:nth-child(3n)) {
+  border-right: var(--card-stroke);
+}
+#support .support-benefit h3 {
+  margin: 0 0 var(--sp-3);
+  color: var(--blue);
+  font-size: var(--type-h3);
+  line-height: var(--type-body-line);
+}
+#support .support-benefit p {
+  margin: 0;
+  color: var(--story-muted);
+  font-size: var(--type-body);
+  line-height: var(--type-body-line);
+}
+@media (max-width: 1024px) {
+  #support .support-benefits__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #support .support-benefit:not(:nth-child(3n)) { border-right: 0; }
+  #support .support-benefit:nth-child(odd) { border-right: var(--card-stroke); }
+}
+@media (max-width: 600px) {
+  #support .support-benefits__grid { grid-template-columns: minmax(0, 1fr); }
+  #support .support-benefit { padding: var(--sp-3) 0; }
+  #support .support-benefit:nth-child(odd) { border-right: 0; }
+}
+
+/* Restore the supplied six-item, image-free grid with one consistent inset.
+   Later section typography overrides must not enlarge gaps inside each item. */
+html[data-careers-foundation] #support .support-benefits__head {margin-bottom:var(--section-intro-gap);}
+html[data-careers-foundation] #support .support-benefits__grid {border-bottom:1px solid var(--cf-line);}
+html[data-careers-foundation] #support .support-benefit {padding:var(--cf-space-320);border-top:1px solid var(--cf-line);}
+html[data-careers-foundation] #support .support-benefit h3 {margin:0 0 var(--cf-space-160);color:var(--cf-brand);font-size:var(--card-type-title);line-height:1.3;}
+html[data-careers-foundation] #support .support-benefit p {margin:0;max-width:44ch;color:var(--cf-muted);font-size:var(--card-type-body);line-height:1.55;}
+@media(max-width:600px) {
+  html[data-careers-foundation] #support .support-benefit {padding:var(--cf-space-240) 0;}
+}

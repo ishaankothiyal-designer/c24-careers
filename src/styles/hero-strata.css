@@ -1,0 +1,35 @@
+/* Fine horizontal strata from the user-supplied Variant reference screenshot.
+ * Existing CARS24 Geist and brand blue; scoped to the opening only.
+ * Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V4 */
+html[data-careers-foundation] .page-root>main:not(.careers-page)>.hero.hero--centered {
+  position:relative;padding:var(--opening-header-height) 0 0!important;isolation:isolate;overflow:hidden;
+}
+html[data-careers-foundation] .page-root>main:not(.careers-page)>.hero.hero--centered .hero__stage {
+  position:relative;min-height:0!important;height:auto!important;
+  padding:clamp(40px,4vw,56px) 0 40px!important;
+  gap:0;
+}
+html[data-careers-foundation] .hero--centered .hero__stage::before {
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:url('/img/hero/strata-lines.svg') center/cover no-repeat;opacity:.13;
+  mask-image:linear-gradient(transparent,#000 14%,#000 84%,transparent);
+}
+html[data-careers-foundation] .hero--centered .hero__stage::after {
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(ellipse at 50% 45%,rgb(255 255 255 / .95),rgb(255 255 255 / .7) 35%,transparent 75%);
+}
+html[data-careers-foundation] .page-root>main:not(.careers-page)>.hero.hero--centered .hero__inner[data-astro-cid-lcdefpme] {
+  position:relative;z-index:1;padding-block:0!important;margin-block:0;gap:24px;
+  width:100%;max-width:1440px;padding-inline:clamp(20px,4vw,64px);
+}
+html[data-careers-foundation] .page-root>main:not(.careers-page)>.hero.hero--centered .hero__title[data-astro-cid-lcdefpme] {
+  max-width:19ch;margin:0;font-family:var(--font-title);
+  font-size:clamp(64px,8.4vw,112px);font-weight:850!important;
+  line-height:.98;letter-spacing:-.055em;text-wrap:balance;
+}
+html[data-careers-foundation] .hero--centered .hero__title-accent {display:block;color:var(--cf-brand);}
+@media(max-width:767px){
+  html[data-careers-foundation] .page-root>main:not(.careers-page)>.hero.hero--centered .hero__stage {padding:32px 0 28px!important;}
+  html[data-careers-foundation] .page-root>main:not(.careers-page)>.hero.hero--centered .hero__inner[data-astro-cid-lcdefpme] {gap:20px;padding-inline:16px;}
+  html[data-careers-foundation] .page-root>main:not(.careers-page)>.hero.hero--centered .hero__title[data-astro-cid-lcdefpme] {font-size:clamp(32px,10vw,64px);line-height:1.02;letter-spacing:-.05em;max-width:18ch;}
+}

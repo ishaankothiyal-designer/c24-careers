@@ -47,5 +47,5 @@
 .ambition-carousel__controls .craft-work__arrow:disabled{opacity:.3;cursor:default}
 @media(max-width:767px){.ambition-stack__list{grid-auto-columns:min(86%,var(--ambition-card-width))}}
 
-/* Split the tighter transition evenly around the section divider. */
-.page-root>main>#builder{margin-top:var(--sp-3);padding-top:var(--sp-3);border-block-start:var(--section-divider-height) solid var(--section-divider-color)}
+/* Keep the existing builder entrance spacing. */
+.page-root>main>#builder{margin-top:var(--sp-3);padding-top:var(--sp-3)}

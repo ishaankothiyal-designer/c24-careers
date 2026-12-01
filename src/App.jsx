@@ -1,27 +1,25 @@
-import {initializeSupportDialog, initializeBuilderSelection} from './runtime/support-dialog.js';
-import { initializeAmbitionStack } from './runtime/ambition-stack.js';
+import { FoundationReview } from './design-system/FoundationReview.jsx';
+import { initializeBuilderValues } from './runtime/builder-values.js';
+import { initializeForwardBuilders } from './runtime/forward-builders.js';
+import { initializeStaticCareers } from './runtime/static-careers.js';
+import { initializeHeroStrataField } from './runtime/hero-strata-field.js';
+import { initializePageScrollMotion } from './runtime/page-scroll-motion.js';
+import { initializeSocietyFooter } from './runtime/society-footer.js';
+import { initializePaperLetter } from './runtime/paper-letter.js';
+import { initializeCompanyHero } from './runtime/company-hero.js';
 import { careersPage } from './careers-page.js';
 import { initializeLiveJobs } from './runtime/live-jobs.js';
 import { roleDetailPage } from './role-detail.js';
 import { initializeRoleDialog } from './runtime/role-dialog.js';
-import { initializeClosingPixels } from './runtime/closing-pixels.js';
 import { useEffect, useRef } from 'react';
-import { initializePaperLetter } from './runtime/paper-letter.js';
 import { initializeFaq } from './runtime/faq.js';
 import { initializeConsent } from './runtime/consent.js';
 import sectionIndex from './sections.json';
 import pageSections from './page-sections.js';
-import { initializeCraftWork } from './runtime/craft-work.js';
-import { initializeBuilderPixels } from './runtime/builder-pixels.js';
 import { ACTIVE_NAVBAR } from './navbar-config.js';
-import { initializeCraftField } from './runtime/craft-field.js';
-import { initializeCraftButtons } from './runtime/craft-buttons.js';
-import { initializeSocietyFooter } from './runtime/society-footer.js';
-import { initializeExchangeDither } from './runtime/exchange-dither.js';
-import { configureSmoothScrolling } from './runtime/smooth-scroll.js';
+import { initializeLifeCarousel } from './runtime/life-carousel.js';
 import { initializeProjectDrawer } from './runtime/project-drawer.js';
 import { routePath, siteLinks } from './site-routing.js';
-import { initializePageTransition } from './runtime/page-transition.js';
 
 // Original semantic sections are kept as separate editable source files.
 // Only the fragments listed in page-sections.js are included in the client.
@@ -49,38 +47,28 @@ const html = siteLinks(detail?.html || page, base);
 export function App() {
   const started = useRef(false);
   useEffect(() => {
+    if (new URLSearchParams(location.search).has('design-system')) return;
+    return initializePageScrollMotion();
+  }, []);
+  useEffect(() => {
     if (started.current) return;
     started.current = true;
-    const dismissTransition = initializePageTransition();
+    if (new URLSearchParams(location.search).has('design-system')) return;
+    document.documentElement.dataset.careersFoundation = 'editorial';
+    initializeStaticCareers();
     if (detail) {
       document.title = detail.title || 'Open roles | Cars24 Careers';
       document.querySelector('meta[name="description"]')?.setAttribute('content', pathname.startsWith('/careers') ? 'Explore Cars24 roles by department and find a problem to own.' : 'Meet the Cars24 builders and explore the workflows, tools and automation they built.');
     }
     initializeRoleDialog({ base, initialPath: initialRole ? pathname : null });
-    for (const initialize of [initializeSupportDialog, initializeBuilderSelection, initializeAmbitionStack, initializeProjectDrawer, initializeLiveJobs, initializePaperLetter,
-      initializeClosingPixels, initializeCraftField, initializeCraftButtons,
-      initializeCraftWork, initializeBuilderPixels,
-      initializeExchangeDither, initializeSocietyFooter,
-      initializeConsent, initializeFaq]) {
+    // Editorial interactions plus the requested, lazily loaded paper opening.
+    // Legacy smooth scrolling and page transitions stay unloaded.
+    for (const initialize of [initializeHeroStrataField, initializePaperLetter, initializeBuilderValues, initializeForwardBuilders, initializeCompanyHero, initializeProjectDrawer,
+      initializeLiveJobs, initializeLifeCarousel, initializeConsent, initializeFaq, initializeSocietyFooter]) {
       try { initialize(); }
-      catch (error) {
-        dismissTransition();
-        console.warn(`${initialize.name} unavailable; continuing with the page.`, error);
-      }
-    }
-    // Source modules initialize against the restored semantic DOM. The visual
-    // runtime retains the captured GSAP, Lenis, and WebGL implementations.
-    for (const src of [
-      ...(ACTIVE_NAVBAR === 'Navbar-V1' ? ['/_astro/Nav.astro_astro_type_script_index_0_lang.BTi8Y4C0.js'] : []),
-      '/_astro/Base.astro_astro_type_script_index_0_lang.BUtqXeGZ.js?heading-roll=responsive-lines-v3',
-    ]) {
-      const script = document.createElement('script');
-      script.type = 'module';
-      script.src = src;
-      script.addEventListener('load',configureSmoothScrolling,{once:true});
-      script.addEventListener('error',dismissTransition,{once:true});
-      document.body.appendChild(script);
+      catch (error) { console.warn(`${initialize.name} unavailable; continuing with the page.`, error); }
     }
   }, []);
+  if (new URLSearchParams(location.search).has('design-system')) return <FoundationReview />;
   return <div className="page-root" dangerouslySetInnerHTML={{ __html: html }} />;
 }

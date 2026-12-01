@@ -36,7 +36,7 @@ export function initializeRoleDialog({base='/',initialPath=null,loadJobs=getLive
     application.showModal();application.querySelector('button').focus({preventScroll:true});
   };
   const updateControls=()=>{
-    previous.disabled=active<=0;next.disabled=active>=entries.length-1;
+    previous.disabled=next.disabled=entries.length<=1;
     const entry=entries[active];if(!entry)return;
     position.textContent=entry.job?.title||'Role details';
     hint.hidden=entries.length<2;
@@ -88,7 +88,7 @@ export function initializeRoleDialog({base='/',initialPath=null,loadJobs=getLive
     if(updateHistory&&dialog.open)history.replaceState({roleDialog:pushed},'',urlFor(entry.path));
     updateControls();
   };
-  const carousel=initializeRoleCarousel(track,{onChange:index=>select(index)});
+  const carousel=initializeRoleCarousel(track,{loop:true,onChange:index=>select(index)});
   const createEntry=path=>{
     if(cache.has(path))return cache.get(path);
     const page=roleDetailPage(path,'','');if(!page)return null;
@@ -172,6 +172,8 @@ export function initializeRoleDialog({base='/',initialPath=null,loadJobs=getLive
   document.addEventListener('click',event=>{
     if(event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
     const link=event.target.closest('a[href]');if(!link||link.hasAttribute('download')||(link.target&&link.target!=='_self'))return;
+    const depthTrack=link.parentElement?.closest('#problem-track');
+    if(depthTrack&&(depthTrack.dataset.depthGesture==='dragged'||!link.classList.contains('is-active')))return;
     const url=new URL(link.href,location.href);if(url.origin!==location.origin)return;
     const path=routePath(url.pathname,base);if(!roleDetailPage(path,'',''))return;
     event.preventDefault();event.stopImmediatePropagation();open(path,link);

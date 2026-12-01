@@ -1,0 +1,173 @@
+[
+  {
+    "align": [
+      [
+        "company-title",
+        "left",
+        20
+      ],
+      [
+        "life-title",
+        "left",
+        20
+      ]
+    ],
+    "field": "true",
+    "h": 900,
+    "letter": "paper-letter is-paper-readable is-paper-short",
+    "sw": 320,
+    "w": 320
+  },
+  {
+    "align": [
+      [
+        "company-title",
+        "left",
+        20
+      ],
+      [
+        "life-title",
+        "left",
+        20
+      ]
+    ],
+    "field": "true",
+    "h": 900,
+    "letter": "paper-letter is-paper-readable is-paper-short",
+    "sw": 375,
+    "w": 375
+  },
+  {
+    "align": [
+      [
+        "company-title",
+        "left",
+        20
+      ],
+      [
+        "life-title",
+        "left",
+        20
+      ]
+    ],
+    "field": "true",
+    "h": 900,
+    "letter": "paper-letter is-paper-readable is-paper-short",
+    "sw": 390,
+    "w": 390
+  },
+  {
+    "align": [
+      [
+        "company-title",
+        "left",
+        20
+      ],
+      [
+        "life-title",
+        "left",
+        20
+      ]
+    ],
+    "field": "true",
+    "h": 900,
+    "letter": "paper-letter is-paper-readable is-paper-short",
+    "sw": 414,
+    "w": 414
+  },
+  {
+    "align": [
+      [
+        "company-title",
+        "left",
+        22.265625
+      ],
+      [
+        "life-title",
+        "left",
+        22.265625
+      ]
+    ],
+    "field": "true",
+    "h": 900,
+    "letter": "paper-letter is-paper-readable is-paper-short",
+    "sw": 768,
+    "w": 768
+  },
+  {
+    "align": [
+      [
+        "company-title",
+        "left",
+        24.1796875
+      ],
+      [
+        "life-title",
+        "left",
+        24.1796875
+      ]
+    ],
+    "field": "true",
+    "h": 900,
+    "letter": "paper-letter is-paper-readable is-paper-short",
+    "sw": 834,
+    "w": 834
+  },
+  {
+    "align": [
+      [
+        "company-title",
+        "left",
+        29.6953125
+      ],
+      [
+        "life-title",
+        "left",
+        29.6953125
+      ]
+    ],
+    "field": "true",
+    "h": 900,
+    "letter": "paper-letter is-paper-readable is-paper-ready",
+    "sw": 1024,
+    "w": 1024
+  },
+  {
+    "align": [
+      [
+        "company-title",
+        "left",
+        37.1171875
+      ],
+      [
+        "life-title",
+        "left",
+        37.1171875
+      ]
+    ],
+    "field": "true",
+    "h": 900,
+    "letter": "paper-letter is-paper-readable is-paper-ready",
+    "sw": 1280,
+    "w": 1280
+  },
+  {
+    "align": [
+      [
+        "company-title",
+        "left",
+        41.7578125
+      ],
+      [
+        "life-title",
+        "left",
+        41.7578125
+      ]
+    ],
+    "field": "true",
+    "h": 900,
+    "letter": "paper-letter is-paper-readable is-paper-ready",
+    "sw": 1440,
+    "w": 1440
+  }
+]

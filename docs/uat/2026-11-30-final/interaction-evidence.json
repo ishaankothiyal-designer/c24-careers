@@ -1,0 +1,321 @@
+[
+  {
+    "case": "builder horizontal swipe",
+    "dialogs": 0,
+    "gesture": "dragged",
+    "scroll": 1391,
+    "scrollY": 251,
+    "status": "Builder 2 of 12"
+  },
+  {
+    "backgroundLocked": "hidden",
+    "case": "builder tap after swipe",
+    "dialogs": [
+      {
+        "label": "Builder projects",
+        "title": "A secure home for AI-built prototypes."
+      }
+    ]
+  },
+  {
+    "builderStatus": "Builder 2 of 12",
+    "case": "vertical reading from builder",
+    "dialogs": 0,
+    "gesture": "dragged",
+    "scrollY": 504
+  },
+  {
+    "active": "a6a477f915ac86",
+    "case": "problem swipe",
+    "center": -0.6328125,
+    "dialogs": 0,
+    "gesture": "dragged"
+  },
+  {
+    "activeTitle": "Build lasting relationships with key accounts",
+    "bodyLocked": "hidden",
+    "case": "problem tap after swipe",
+    "openDialogs": 1,
+    "path": "/careers/roles/a6a477f915ac86/"
+  },
+  {
+    "activeSlides": 1,
+    "buttonHits": [
+      {
+        "height": 44,
+        "hit": true,
+        "name": "Close role details",
+        "width": 44
+      },
+      {
+        "height": 48,
+        "hit": true,
+        "name": "Previous role",
+        "width": 48
+      },
+      {
+        "height": 48,
+        "hit": true,
+        "name": "Next role",
+        "width": 48
+      }
+    ],
+    "case": "role popup stacking and controls",
+    "reading": {
+      "height": 702,
+      "width": 326,
+      "x": 32,
+      "y": 48
+    }
+  },
+  {
+    "case": "mapped role application form (no submission)",
+    "dialogs": [
+      {
+        "close": "Close role details",
+        "label": "Explore open roles",
+        "labelledBy": "role-dialog-title-0"
+      },
+      {
+        "close": "Back to role details",
+        "label": null,
+        "labelledBy": "role-application-dialog-title"
+      }
+    ],
+    "fields": [
+      {
+        "empty": true,
+        "required": true,
+        "type": "text",
+        "valid": false
+      },
+      {
+        "empty": true,
+        "required": true,
+        "type": "text",
+        "valid": false
+      },
+      {
+        "empty": true,
+        "required": true,
+        "type": "email",
+        "valid": false
+      },
+      {
+        "empty": false,
+        "required": true,
+        "type": "select-one",
+        "valid": true
+      },
+      {
+        "empty": true,
+        "required": true,
+        "type": "tel",
+        "valid": false
+      },
+      {
+        "empty": true,
+        "required": true,
+        "type": "file",
+        "valid": false
+      },
+      {
+        "empty": false,
+        "required": true,
+        "type": "checkbox",
+        "valid": false
+      },
+      {
+        "empty": true,
+        "required": false,
+        "type": "text",
+        "valid": true
+      }
+    ],
+    "submitDisabled": false
+  },
+  {
+    "bodyOverflow": "",
+    "case": "role dismissal restoration",
+    "dialogs": 0,
+    "hash": "#problems",
+    "path": "/"
+  },
+  {
+    "case": "pinch/multitouch",
+    "dialogs": 0,
+    "focus": "<body style=\"\"><div id=\"root\"><div class=\"page-root\"><template data-preserved-navbar=\"Navbar-V1\"><nav id=\"Navbar-V1\" data-navbar-name=\"Navbar-V1\" class=\"tsnav\" data-twostep-nav=\"\" data-nav-status=\"not-active\" aria-label=",
+    "gesture": "dragged",
+    "roleId": "a6a477f915ac86",
+    "scale": 1.3571428060531616
+  },
+  {
+    "case": "cancelled touch",
+    "dialogs": 0,
+    "gesture": "dragged",
+    "roleId": "a6a477f915ac86"
+  },
+  {
+    "case": "life horizontal swipe",
+    "center": 0.38671875,
+    "dialogs": 0,
+    "status": "Life at CARS24 2 of 17"
+  },
+  {
+    "activeSlides": 1,
+    "activeTitle": "A secure home for AI-built prototypes.",
+    "case": "builder direct route",
+    "dialog": "Builder projects",
+    "path": "/builders/manvi-mehrotra/"
+  },
+  {
+    "activeTitle": "A secure home for AI-built prototypes.",
+    "case": "builder refresh",
+    "path": "/builders/manvi-mehrotra/"
+  },
+  {
+    "activeTitle": "Taking financial consolidation from a recurring task to a working tool.",
+    "case": "builder neighbor refresh",
+    "path": "/builders/nishant-arora/"
+  },
+  {
+    "case": "shared builder dismissal",
+    "dialogs": 0,
+    "hash": "#builders",
+    "overflow": "",
+    "path": "/"
+  },
+  {
+    "case": "role direct route",
+    "dialogs": 1,
+    "official": "Builder - Key Accounts",
+    "path": "/careers/roles/a6a477f915ac86/",
+    "title": "Build lasting relationships with key accounts"
+  },
+  {
+    "case": "role refresh",
+    "path": "/careers/roles/a6a477f915ac86/",
+    "title": "Build lasting relationships with key accounts"
+  },
+  {
+    "case": "role neighbor URL",
+    "path": "/careers/roles/a6a47c209bbcf9/",
+    "title": "Help people find the right car"
+  },
+  {
+    "application": "Applications unavailable",
+    "case": "role neighbor refresh / unavailable mapping",
+    "disabled": true,
+    "pageScroll": 0,
+    "path": "/careers/roles/a6a47c209bbcf9/",
+    "readingScroll": 0,
+    "title": "Help people find the right car"
+  },
+  {
+    "case": "popup vertical reading",
+    "pageScroll": 0,
+    "path": "/careers/roles/a6a47c209bbcf9/",
+    "readingScroll": 387.5
+  },
+  {
+    "active": "Make the right cars easier to discover",
+    "activeSlides": 1,
+    "case": "popup horizontal swipe",
+    "pageScroll": 0,
+    "path": "/careers/roles/a6a4cf2c585259/"
+  },
+  {
+    "bodyOverflow": "",
+    "case": "shared role dismissal",
+    "dialogs": 0,
+    "path": "/careers/"
+  },
+  {
+    "cards": 7,
+    "case": "listing direct and refresh",
+    "documentWidth": 390,
+    "heading": "Find a problem to own",
+    "jobState": "ready",
+    "path": "/careers/",
+    "width": 390
+  },
+  {
+    "case": "listing popup dismissal focus",
+    "dialogs": 0,
+    "focusRole": "a6a425523b4d48",
+    "focusTag": "A",
+    "path": "/careers/"
+  },
+  {
+    "case": "listing search empty recovery",
+    "recoveredCards": 7
+  },
+  {
+    "case": "company native touch swipe",
+    "dialogs": 0,
+    "left": 343
+  },
+  {
+    "case": "true mobile document end",
+    "footerBottom": 844.078125,
+    "overflow": false,
+    "remaining": -0.5
+  },
+  {
+    "active": "Built a financial consolidation tool for Finance.Nishant Arora",
+    "case": "reduced motion builder arrow",
+    "reduced": true,
+    "state": {
+      "lenisPreventHorizontal": ""
+    }
+  },
+  {
+    "case": "landscape true footer",
+    "footer": {
+      "bottom": 206.0625,
+      "height": 316.3125,
+      "left": 0,
+      "right": 844,
+      "top": -110.25,
+      "width": 844,
+      "x": 0,
+      "y": -110.25
+    },
+    "overflow": false,
+    "remaining": -0.5,
+    "viewport": [
+      844,
+      390
+    ]
+  },
+  {
+    "case": "desktop true footer",
+    "overflow": false,
+    "remaining": -0.5,
+    "viewport": [
+      1440,
+      1000
+    ]
+  },
+  {
+    "case": "builder touch swipe then next tap identity exact",
+    "before": {
+      "card": "/builders/saumy-omar/",
+      "dialogs": 0,
+      "label": "View Saumy Omar’s project"
+    },
+    "after": {
+      "activeHeading": "Turning invoice approvals into a working automation.",
+      "activeSlides": 1,
+      "path": "/"
+    }
+  },
+  {
+    "case": "landscape footer reserved space fixed",
+    "footerBottom": 390.0625,
+    "footerHeight": 316.3125,
+    "remaining": -0.5,
+    "viewportHeight": 390,
+    "wrapperHeight": 316.3125
+  }
+]

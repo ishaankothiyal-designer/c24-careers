@@ -1,0 +1,605 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-01",
+  "status": "Ten page answers authorised and applied locally; bot corpus remains unverified and inactive",
+  "records": [
+    {
+      "id": "flatland",
+      "surface": "page",
+      "question": "What is Flatland, and how does it work?",
+      "answerDraft": "Flatland is how we’re building Cars24 around problems, ownership and the people best placed to act. The aim is to keep context close to the work and reduce unnecessary layers between an idea and making it happen.\n\nWe still have functions, managers and reporting relationships. We’re working towards making it easier for people to contribute beyond those boundaries, with clear decisions and accountability. Some responsibilities, including safety, compliance and financial decisions, need defined controls.\n\nWe’re still making this transition. Your hiring conversations should help you understand who you’ll work with, who you’ll report to and what you’ll own.",
+      "topics": [
+        "reporting",
+        "hierarchy",
+        "decision-making",
+        "transition"
+      ],
+      "sources": [
+        {
+          "sourceId": "flatland",
+          "pdfPages": [
+            2,
+            6,
+            24,
+            32
+          ],
+          "anchorStatus": "Physical pages mapped; exact section rectangles pending"
+        },
+        {
+          "sourceId": "starter-kit",
+          "pdfPages": [
+            17
+          ],
+          "anchorStatus": "Physical pages mapped; exact section rectangles pending"
+        },
+        {
+          "sourceId": "discussion-2026-12-01",
+          "status": "User strategic direction; wording drafted for review"
+        }
+      ],
+      "reviewStatus": "authorised-for-page-copy",
+      "approvedForRuntime": false,
+      "limitations": [],
+      "pageImplementation": {
+        "status": "applied-locally",
+        "date": "2026-12-01",
+        "file": "src/sections/02-09-faq.html",
+        "deployment": "not deployed"
+      }
+    },
+    {
+      "id": "become-builder",
+      "surface": "page",
+      "question": "How do I become a builder?",
+      "answerDraft": "Start with a problem you care enough to solve. Understand who it affects, question why it exists and take a first step towards making it better. Build a prototype, test an idea, learn from what happens and keep improving it.\n\nYou can start from any function. People in hubs and ground operations see customer and operational problems firsthand, just as people in engineering, design, HR and business see opportunities in their work. AI can help you turn that context into something you can test and expand the skills you can use.\n\nOur direction is to make problem-solving more accessible across functions. Becoming a builder means developing the judgment, skills and ownership to take a problem through to an outcome.",
+      "topics": [
+        "builder",
+        "AI",
+        "prototypes",
+        "hub",
+        "operations",
+        "functions"
+      ],
+      "sources": [
+        {
+          "sourceId": "flatland",
+          "pdfPages": [
+            4,
+            7,
+            20
+          ],
+          "anchorStatus": "Physical pages mapped; exact section rectangles pending"
+        },
+        {
+          "sourceId": "value-book",
+          "pdfPages": [
+            11
+          ],
+          "anchorStatus": "Physical pages mapped; exact section rectangles pending"
+        },
+        {
+          "sourceId": "starter-kit",
+          "pdfPages": [
+            18
+          ],
+          "anchorStatus": "Physical pages mapped; exact section rectangles pending"
+        },
+        {
+          "sourceId": "discussion-2026-12-01",
+          "status": "User strategic direction; wording drafted for review"
+        }
+      ],
+      "reviewStatus": "authorised-for-page-copy",
+      "approvedForRuntime": false,
+      "limitations": [],
+      "pageImplementation": {
+        "status": "applied-locally",
+        "date": "2026-12-01",
+        "file": "src/sections/02-09-faq.html",
+        "deployment": "not deployed"
+      }
+    },
+    {
+      "id": "problems",
+      "surface": "page",
+      "question": "What kinds of problems could I work on at Cars24?",
+      "answerDraft": "We’re building for the whole vehicle ownership lifecycle: discovering a car, buying or selling it, financing it and managing ownership.\n\nThat creates marketplace problems in search, discovery, ranking, personalisation and matchmaking. A car purchase involves repeated exploration, comparisons and family decisions; there is a lot to build to make that journey clearer and more useful.\n\nBehind the experience are cataloguing, procurement, forecasting and pricing systems. On the supply side are digital operations and complex logistics. In the dealer ecosystem, the work includes building trust, enabling more dealers to transact and helping each dealer complete more dependable transactions. Lending and ownership services extend the opportunity further.\n\nThe specific problem you could own will depend on the role and team.",
+      "topics": [
+        "marketplace",
+        "search",
+        "ranking",
+        "personalisation",
+        "catalogue",
+        "logistics",
+        "dealers",
+        "lending"
+      ],
+      "sources": [
+        {
+          "sourceId": "starter-kit",
+          "pdfPages": [
+            2,
+            5,
+            6,
+            9,
+            11,
+            12
+          ],
+          "anchorStatus": "Physical pages mapped; exact section rectangles pending"
+        },
+        {
+          "sourceId": "discussion-2026-12-01",
+          "status": "User strategic direction; wording drafted for review"
+        }
+      ],
+      "reviewStatus": "authorised-for-page-copy",
+      "approvedForRuntime": false,
+      "limitations": [],
+      "pageImplementation": {
+        "status": "applied-locally",
+        "date": "2026-12-01",
+        "file": "src/sections/02-09-faq.html",
+        "deployment": "not deployed"
+      }
+    },
+    {
+      "id": "consumer-ai",
+      "surface": "page",
+      "question": "What do we mean by building consumer AI?",
+      "answerDraft": "We mean using AI to help people make decisions and move through the vehicle ownership journey with greater confidence. That includes finding relevant cars, understanding options, getting useful answers and moving to the next step.\n\nOne ambition is a sales agent factory: the ability to build and improve agents for different parts of the sales journey. Those agents need reliable access to customer context, inventory, pricing and operational systems.\n\nThe goal is to improve the customer experience and help teams drive growth and profitability. The work includes both the experience someone interacts with and the systems that make it useful.",
+      "topics": [
+        "consumer-AI",
+        "sales-agents",
+        "growth",
+        "profitability"
+      ],
+      "sources": [
+        {
+          "sourceId": "starter-kit",
+          "pdfPages": [
+            11,
+            12
+          ],
+          "anchorStatus": "Physical pages mapped; exact section rectangles pending"
+        },
+        {
+          "sourceId": "discussion-2026-12-01",
+          "status": "User strategic direction; wording drafted for review"
+        },
+        {
+          "sourceId": "frontier-2026",
+          "url": "https://frontier.deployment.inc/#consumer"
+        }
+      ],
+      "reviewStatus": "authorised-for-page-copy",
+      "approvedForRuntime": false,
+      "limitations": [],
+      "pageImplementation": {
+        "status": "applied-locally",
+        "date": "2026-12-01",
+        "file": "src/sections/02-09-faq.html",
+        "deployment": "not deployed"
+      }
+    },
+    {
+      "id": "growth",
+      "surface": "page",
+      "question": "How will I grow, and how does that help Cars24 grow?",
+      "answerDraft": "As you become capable of solving bigger problems, Cars24 becomes capable of doing more. As the company grows, it creates new problems to solve and more room for you to expand what you own.\n\nFor you, that means developing stronger skills and judgment, working through uncertainty and taking on greater scope and responsibility. Our ambition is to help people develop founder-like range and accountability. Mission Elevate also gives frontline builders opportunities to explore careers across the company.\n\nFor the business, growth comes from connecting more of the ownership journey. Cars will continue to need inspection, refurbishment, movement and delivery. Better digital systems can help that physical work happen more efficiently and make the customer experience more connected.\n\nBetter experiences can build trust and participation. More activity creates opportunities to learn and improve the systems. More useful ownership services help us serve customers beyond a transaction. That is the reinforcing cycle we want people to help build: personal growth, a stronger ecosystem and a larger, more efficient business.",
+      "topics": [
+        "career",
+        "company-growth",
+        "scope",
+        "founder",
+        "digital-ecosystem",
+        "physical",
+        "Mission-Elevate"
+      ],
+      "sources": [
+        {
+          "sourceId": "starter-kit",
+          "pdfPages": [
+            5,
+            6,
+            9,
+            11,
+            21,
+            22
+          ],
+          "anchorStatus": "Physical pages mapped; exact section rectangles pending"
+        },
+        {
+          "sourceId": "flatland",
+          "pdfPages": [
+            29,
+            30
+          ],
+          "anchorStatus": "Physical pages mapped; exact section rectangles pending"
+        },
+        {
+          "sourceId": "value-book",
+          "pdfPages": [
+            11
+          ],
+          "anchorStatus": "Physical pages mapped; exact section rectangles pending"
+        },
+        {
+          "sourceId": "discussion-2026-12-01",
+          "status": "User strategic direction; wording drafted for review"
+        }
+      ],
+      "reviewStatus": "authorised-for-page-copy",
+      "approvedForRuntime": false,
+      "limitations": [],
+      "pageImplementation": {
+        "status": "applied-locally",
+        "date": "2026-12-01",
+        "file": "src/sections/02-09-faq.html",
+        "deployment": "not deployed"
+      }
+    },
+    {
+      "id": "first-principles",
+      "surface": "page",
+      "question": "What does first-principles thinking look like in everyday work?",
+      "answerDraft": "It starts by understanding the problem before accepting the usual solution. What does the customer need? What is creating the difficulty? Which constraints are real, and which are habits we’ve stopped questioning?\n\nFor example, if customers repeatedly ask for an update, we could send more messages. We could also ask what they’re uncertain about and whether the experience itself could make the next step clear.\n\nThe approach is to question the assumption, build something you can test, look at the result and improve it. Our ambition is to challenge assumptions about what can be built in India and how quickly it can grow. That begins with real problems and evidence.",
+      "topics": [
+        "first-principles",
+        "India",
+        "speed",
+        "experiments"
+      ],
+      "sources": [
+        {
+          "sourceId": "value-book",
+          "pdfPages": [
+            13
+          ],
+          "anchorStatus": "Physical pages mapped; exact section rectangles pending"
+        },
+        {
+          "sourceId": "flatland",
+          "pdfPages": [
+            8,
+            13,
+            16,
+            34
+          ],
+          "anchorStatus": "Physical pages mapped; exact section rectangles pending"
+        },
+        {
+          "sourceId": "discussion-2026-12-01",
+          "status": "User strategic direction; wording drafted for review"
+        }
+      ],
+      "reviewStatus": "authorised-for-page-copy",
+      "approvedForRuntime": false,
+      "limitations": [
+        "Customer-update example is illustrative, not a claimed shipped Cars24 product."
+      ],
+      "pageImplementation": {
+        "status": "applied-locally",
+        "date": "2026-12-01",
+        "file": "src/sections/02-09-faq.html",
+        "deployment": "not deployed"
+      }
+    },
+    {
+      "id": "ownership",
+      "surface": "page",
+      "question": "How will I know what I’ll own?",
+      "answerDraft": "Start with the problem the team needs to solve and the outcome it is working towards. Clarify the decisions you can make, the resources you can use, the people you’ll work with and what you’ll be accountable for.\n\nOwnership includes following through when something doesn’t work: understanding what happened, making changes and staying with the problem.\n\nYour role description and hiring conversations should establish the starting point. As your capability grows, discuss how your scope and responsibility can grow too.",
+      "topics": [
+        "scope",
+        "resources",
+        "accountability",
+        "role"
+      ],
+      "sources": [
+        {
+          "sourceId": "flatland",
+          "pdfPages": [
+            7,
+            16,
+            24
+          ],
+          "anchorStatus": "Physical pages mapped; exact section rectangles pending"
+        },
+        {
+          "sourceId": "discussion-2026-12-01",
+          "status": "User strategic direction; wording drafted for review"
+        }
+      ],
+      "reviewStatus": "authorised-for-page-copy",
+      "approvedForRuntime": false,
+      "limitations": [],
+      "pageImplementation": {
+        "status": "applied-locally",
+        "date": "2026-12-01",
+        "file": "src/sections/02-09-faq.html",
+        "deployment": "not deployed"
+      }
+    },
+    {
+      "id": "frontier",
+      "surface": "page",
+      "question": "What have builders already built?",
+      "answerDraft": "Explore Frontier for examples of what our builders are building. The showcase brings together work across customer-facing AI, enterprise systems and specialised models.\n\nIt includes CarGPT and AI Search for discovery, Phoenix for customer agents, and platforms such as Launchpad and Nexus that support building and connecting tools.\n\nSee the products and demos: [Explore what our builders launched at Frontier](https://frontier.deployment.inc/).",
+      "topics": [
+        "Frontier",
+        "demos",
+        "builder-work",
+        "proof"
+      ],
+      "sources": [
+        {
+          "sourceId": "frontier-2026",
+          "url": "https://frontier.deployment.inc/",
+          "status": "Publisher showcase reviewed 2026-12-01"
+        }
+      ],
+      "reviewStatus": "authorised-for-page-copy",
+      "approvedForRuntime": false,
+      "limitations": [],
+      "pageImplementation": {
+        "status": "applied-locally",
+        "date": "2026-12-01",
+        "file": "src/sections/02-09-faq.html",
+        "deployment": "not deployed"
+      }
+    },
+    {
+      "id": "hiring",
+      "surface": "page",
+      "question": "What should I expect from the hiring and onboarding process?",
+      "answerDraft": "Ask your hiring contact about the stages, who you’ll meet and the expected timeline for the role. Use those conversations to understand the problem you’d work on, discuss what you’ve built or improved and ask how the team works.\n\nBefore joining, confirm your start date, onboarding plan and point of contact, including how you’ll get the context, tools and access you need to begin.",
+      "topics": [
+        "hiring",
+        "onboarding",
+        "interviews"
+      ],
+      "sources": [
+        {
+          "sourceId": "discussion-2026-12-01",
+          "status": "User strategic direction; wording drafted for review"
+        }
+      ],
+      "reviewStatus": "authorised-for-page-copy",
+      "approvedForRuntime": false,
+      "limitations": [
+        "Practical guidance only. The three PDFs do not establish actual interview stages or onboarding timelines. Frontier HireOS is not proof of this applicant’s process."
+      ],
+      "pageImplementation": {
+        "status": "applied-locally",
+        "date": "2026-12-01",
+        "file": "src/sections/02-09-faq.html",
+        "deployment": "not deployed"
+      }
+    },
+    {
+      "id": "work-arrangement",
+      "surface": "page",
+      "question": "Where and how will I work?",
+      "answerDraft": "The location and work arrangement depend on the role and team. Check the opening and confirm office, hub, field or remote expectations with your hiring contact.\n\nFlatland encourages shared context, clear written communication and meetings that help people resolve a question or make a decision. Ask how your team puts those principles into practice and what that means for your day-to-day work.",
+      "topics": [
+        "location",
+        "remote",
+        "hybrid",
+        "async"
+      ],
+      "sources": [
+        {
+          "sourceId": "flatland",
+          "pdfPages": [
+            10,
+            17
+          ],
+          "anchorStatus": "Physical pages mapped; exact section rectangles pending"
+        },
+        {
+          "sourceId": "discussion-2026-12-01",
+          "status": "User strategic direction; wording drafted for review"
+        }
+      ],
+      "reviewStatus": "authorised-for-page-copy",
+      "approvedForRuntime": false,
+      "limitations": [
+        "No remote/hybrid entitlement, location or schedule established by the PDFs."
+      ],
+      "pageImplementation": {
+        "status": "applied-locally",
+        "date": "2026-12-01",
+        "file": "src/sections/02-09-faq.html",
+        "deployment": "not deployed"
+      }
+    },
+    {
+      "id": "engineering",
+      "surface": "bot",
+      "question": "What is the hardest engineering problem behind the AI ambition?",
+      "answerDraft": "Building systems in which agents can participate as first-class users: reliable data and interfaces, useful context, appropriate permissions and a record of actions and outcomes. The ambition is to connect agents to real business workflows and measure whether they improve customer and business results.",
+      "topics": [
+        "engineering",
+        "agent-first",
+        "APIs",
+        "systems"
+      ],
+      "sources": [
+        {
+          "sourceId": "discussion-2026-12-01",
+          "status": "User strategic direction; wording drafted for review"
+        },
+        {
+          "sourceId": "frontier-2026",
+          "url": "https://frontier.deployment.inc/#enterprise"
+        }
+      ],
+      "reviewStatus": "draft-for-user-review",
+      "approvedForRuntime": false,
+      "limitations": []
+    },
+    {
+      "id": "business-model",
+      "surface": "bot",
+      "question": "How does the business model work?",
+      "answerDraft": "The opportunity spans transactions, financing and ownership services. The ambition is to serve more of a customer’s needs while using connected systems to improve efficiency as activity grows. Exact unit economics and financial comparisons need approved definitions, periods and sources; the discussion does not establish publishable figures.",
+      "topics": [
+        "take-rate",
+        "GMV",
+        "revenue",
+        "unit-economics"
+      ],
+      "sources": [
+        {
+          "sourceId": "starter-kit",
+          "pdfPages": [
+            5,
+            6,
+            9,
+            11
+          ],
+          "anchorStatus": "Physical pages mapped; exact section rectangles pending"
+        },
+        {
+          "sourceId": "discussion-2026-12-01",
+          "status": "User strategic direction; wording drafted for review"
+        }
+      ],
+      "reviewStatus": "draft-for-user-review",
+      "approvedForRuntime": false,
+      "limitations": []
+    },
+    {
+      "id": "speed",
+      "surface": "bot",
+      "question": "How quickly can we reach that ambition?",
+      "answerDraft": "The direction is to shorten the loop between understanding a problem, deciding, building, shipping and learning. The source material does not establish a guaranteed growth timetable, revenue target date, IPO date or valuation.",
+      "topics": [
+        "speed",
+        "timeline",
+        "IPO",
+        "valuation"
+      ],
+      "sources": [
+        {
+          "sourceId": "flatland",
+          "pdfPages": [
+            8,
+            13
+          ],
+          "anchorStatus": "Physical pages mapped; exact section rectangles pending"
+        },
+        {
+          "sourceId": "discussion-2026-12-01",
+          "status": "User strategic direction; wording drafted for review"
+        }
+      ],
+      "reviewStatus": "draft-for-user-review",
+      "approvedForRuntime": false,
+      "limitations": []
+    },
+    {
+      "id": "benefits",
+      "surface": "bot",
+      "question": "What support and programmes are described for builders?",
+      "answerDraft": "Starter Kit describes the Autonaut Future Fund, Compassionate Policy, Flow Time-out, Parental Policy, Mission Elevate and Open Feedback, with wellbeing support on the following page. These are summaries; confirm current eligibility and policy details with the hiring contact. Mission Elevate is specifically described for frontline builders.",
+      "topics": [
+        "benefits",
+        "wellbeing",
+        "parental",
+        "frontline"
+      ],
+      "sources": [
+        {
+          "sourceId": "starter-kit",
+          "pdfPages": [
+            22,
+            23
+          ],
+          "anchorStatus": "Physical pages mapped; exact section rectangles pending"
+        }
+      ],
+      "reviewStatus": "draft-for-user-review",
+      "approvedForRuntime": false,
+      "limitations": []
+    },
+    {
+      "id": "values",
+      "surface": "bot",
+      "question": "What values guide the work?",
+      "answerDraft": "The Value Book describes five values: Love the customer; Own the problem; Truth over comfort; What you tolerate becomes culture; Become a better human. They connect customer care, ownership, candour, standards and how people treat one another.",
+      "topics": [
+        "values",
+        "culture"
+      ],
+      "sources": [
+        {
+          "sourceId": "value-book",
+          "pdfPages": [
+            3,
+            9,
+            11,
+            13,
+            15,
+            17,
+            20
+          ],
+          "anchorStatus": "Physical pages mapped; exact section rectangles pending"
+        }
+      ],
+      "reviewStatus": "draft-for-user-review",
+      "approvedForRuntime": false,
+      "limitations": []
+    },
+    {
+      "id": "human-ai",
+      "surface": "bot",
+      "question": "Is consumer AI simply about replacing people?",
+      "answerDraft": "The direction shared in this discussion is to improve customer experiences and help teams drive growth and profitability. AI can take on repetitive work and support decisions, while people remain accountable for judgment and outcomes. This is not a guarantee about future staffing or the effect on any individual role.",
+      "topics": [
+        "people",
+        "automation",
+        "jobs"
+      ],
+      "sources": [
+        {
+          "sourceId": "flatland",
+          "pdfPages": [
+            22,
+            23
+          ],
+          "anchorStatus": "Physical pages mapped; exact section rectangles pending"
+        },
+        {
+          "sourceId": "discussion-2026-12-01",
+          "status": "User strategic direction; wording drafted for review"
+        }
+      ],
+      "reviewStatus": "draft-for-user-review",
+      "approvedForRuntime": false,
+      "limitations": []
+    },
+    {
+      "id": "frequency",
+      "surface": "bot",
+      "question": "Why is discovery important for a considered car purchase?",
+      "answerDraft": "A car decision can involve repeated research, comparisons and family conversations. The strategic direction is to make those visits more useful through relevant discovery and personalisation. No verified engagement ratio or competitor comparison is available in this memory stack.",
+      "topics": [
+        "frequency",
+        "MAU",
+        "DAU",
+        "CarInfo",
+        "comparison"
+      ],
+      "sources": [
+        {
+          "sourceId": "discussion-2026-12-01",
+          "status": "User strategic direction; wording drafted for review"
+        }
+      ],
+      "reviewStatus": "draft-for-user-review",
+      "approvedForRuntime": false,
+      "limitations": []
+    }
+  ]
+}

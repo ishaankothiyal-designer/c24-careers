@@ -1,0 +1,14 @@
+[
+  {
+    "step": "builder refresh",
+    "url": "http://127.0.0.1:5174/builders/manvi-mehrotra/"
+  },
+  {
+    "step": "builder neighbor",
+    "url": "http://127.0.0.1:5174/builders/nishant-arora/"
+  },
+  {
+    "step": "builder close",
+    "url": "http://127.0.0.1:5174/#builders"
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "created": "2026-12-01",
+  "status": "Source registry for review; not a runtime corpus",
+  "publicationApproval": "User approved all three complete PDFs for public access in this chat on 2026-12-01. Deployment not yet authorized.",
+  "pageConvention": "Physical PDF pages are 1-based. Printed labels differ.",
+  "documents": [
+    {
+      "id": "starter-kit",
+      "originalPath": "/Users/a39236/Downloads/Starter Kit  (1).pdf",
+      "bytes": 3313667,
+      "sha256": "e1d7ba5a9e7f8f483393cc35cc92c18f6a0890081d112d59cac7ad55717733e6",
+      "pages": 25,
+      "pageText": "starter-kit-pages.json",
+      "anchorRectanglesVerified": false
+    },
+    {
+      "id": "value-book",
+      "originalPath": "/Users/a39236/Downloads/Flip Value Book (1).pdf",
+      "bytes": 57080609,
+      "sha256": "16a7643b3f3f9d040b860ebd7ad90f3ca1c490c102ed77e03ce1c4e7431cf019",
+      "pages": 32,
+      "pageText": "value-book-pages.json",
+      "anchorRectanglesVerified": false
+    },
+    {
+      "id": "flatland",
+      "originalPath": "/Users/a39236/Downloads/FLATLAND.pdf",
+      "bytes": 126669048,
+      "sha256": "9b8c0c05b438cd7b762eaf467b9f97e5055c4617c90ddedc8690880ceff6e8e1",
+      "pages": 38,
+      "pageText": "flatland-pages.json",
+      "anchorRectanglesVerified": false
+    },
+    {
+      "id": "frontier-2026",
+      "url": "https://frontier.deployment.inc/",
+      "retrievedAt": "2026-12-01",
+      "eventDate": "2026-11-29",
+      "snapshot": "output/faq-knowledge/2026-12-01/frontier-source.html",
+      "snapshotManifest": "output/faq-knowledge/2026-12-01/frontier-source-manifest.json",
+      "status": "Public publisher showcase. Product descriptions can support attributed examples; metrics require context.",
+      "verifiedSectionAnchors": [
+        "consumer",
+        "enterprise",
+        "vertical"
+      ],
+      "perProductAnchorsVerified": false,
+      "scope": "Approved by user as careers-page builder-work reference; expands initial three-document source scope."
+    },
+    {
+      "id": "discussion-2026-12-01",
+      "status": "User direction in this chat; synthesised wording is not automatically approved published fact",
+      "use": "Editorial direction and aspirations; not independent financial substantiation"
+    }
+  ]
+}

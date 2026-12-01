@@ -64,7 +64,7 @@
 .ambition-stickers[data-art-static="true"] .ambition-stack__card,.ambition-stickers[data-art-paused="true"] .ambition-stack__card{animation-play-state:paused}
 .ambition-stickers[data-illustration-version="stickers"] .ambition-stack__card:hover{animation-play-state:paused}
 .ambition-stickers:not([data-illustration-version="stickers"]) :is(.sticker-silhouette,.sticker-caption,.sticker-edition){display:none}
-.working-principles{padding-block:var(--layout-section-space);border-block-start:1px solid var(--review-rule)}
+.working-principles{padding-block:var(--layout-section-space)}
 .working-principles__head{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:var(--sp-4);align-items:start}
 .working-principles__head h2{font-size:var(--type-h2);margin:0;max-width:21ch}
 .working-principles__head p{font-size:var(--para);line-height:1.5;margin:0 0 var(--sp-2);max-width:48ch}

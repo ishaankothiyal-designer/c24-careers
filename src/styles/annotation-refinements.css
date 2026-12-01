@@ -1,0 +1,94 @@
+/* Cars24 Careers · annotated corrections, 30 November 2026.
+ * Existing type, palette and Forward composition remain authoritative.
+ * Hallmark · pre-emit critique: P5 H5 E4 S5 R5 V4 */
+:root {
+  --opening-overlap:var(--cf-space-1200);
+  --opening-stage-height:clamp(520px,64svh,700px);
+  --opening-pattern-time:7s;
+  --founder-paper-max:840px;
+}
+/* The patterned opening extends behind the first builder cards. */
+html[data-careers-foundation] .page-root>main:not(.careers-page)>.hero.hero--centered .hero__stage {
+  box-sizing:border-box;min-height:var(--opening-stage-height)!important;
+  padding-block:var(--cf-space-800) calc(var(--opening-overlap) + var(--cf-space-480))!important;
+  display:flex;justify-content:center;
+}
+html[data-careers-foundation] .hero--centered .hero__stage::before {
+  inset:-3%;opacity:.18;transform-origin:center;
+}
+html[data-careers-foundation] .hero--centered .hero__stage::after {
+  background:radial-gradient(ellipse at 50% 42%,rgb(255 255 255 / .65),rgb(255 255 255 / .3) 40%,transparent 78%);
+}
+html[data-careers-foundation] .page-root>main>#builder.forward-builders {
+  position:relative;z-index:1;margin-top:calc(-1 * var(--opening-overlap) - var(--cf-space-1200));background:transparent;
+}
+@keyframes opening-strata-drift {
+  from{transform:translate3d(-.6%,.5%,0) scale(1.025);}
+  to{transform:translate3d(.6%,-.5%,0) scale(1.045);}
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  html[data-careers-foundation] .hero--centered:hover .hero__stage::before {
+    animation:opening-strata-drift var(--opening-pattern-time) ease-in-out infinite alternate!important;
+  }
+}
+/* Copy owns its own row; no portrait can paint underneath a name. */
+html[data-careers-foundation] #builder.forward-builders .dc-card {
+  display:grid;grid-template-rows:auto minmax(0,1fr);aspect-ratio:2/3;
+}
+html[data-careers-foundation] #builder.forward-builders .dc-card .builder-caption {
+  grid-row:1;padding:var(--cf-space-320) var(--cf-space-240) var(--cf-space-240);
+  background:transparent;
+}
+html[data-careers-foundation] #builder.forward-builders .dc-card .ph {
+  position:relative;grid-row:2;inset:auto;min-height:0;width:100%;height:100%;overflow:hidden;
+}
+html[data-careers-foundation] #builder.forward-builders .dc-card .ph img {
+  width:250%;height:250%;left:-75%;top:-52%;object-fit:contain;
+}
+/* An unavailable feed and a valid empty result each retain a useful layout. */
+html[data-careers-foundation] #problems .jobs-empty {
+  align-items:flex-start;text-align:left;border:0;
+  padding:var(--cf-space-320) 0 var(--cf-space-160);gap:var(--cf-space-160);
+}
+html[data-careers-foundation] #problems .carousel-shell:has(.jobs-empty:not([hidden])) {
+  max-width:none;width:100%;box-sizing:border-box;margin-inline:auto;padding-inline:var(--pad-x);
+}
+html[data-careers-foundation] #problems .problem-section__footer {
+  justify-content:flex-start;margin-top:var(--cf-space-160);
+}
+html[data-careers-foundation] #problems [data-job-retry] {margin-top:0;}
+html[data-careers-foundation] #problems:has(.jobs-empty:not([hidden])) .problem-carousel__toolbar {
+  position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);
+}
+html[data-careers-foundation] #problems .jobs-empty[hidden] {display:none!important;}
+/* Natural stretch uses the tallest text, with no fixed excess body height. */
+html[data-careers-foundation] #company .company-track {align-items:stretch;}
+html[data-careers-foundation] #company .company-card {height:auto;min-height:0;aspect-ratio:auto;}
+html[data-careers-foundation] #company .company-card__media {flex:none;}
+html[data-careers-foundation] #company .company-card__body {min-height:0;}
+html[data-careers-foundation] #company .company-card__body p {min-height:0;}
+html[data-careers-foundation] #company .company-arrow[hidden] {display:none!important;}
+html[data-careers-foundation] #company .carousel-side-controls>button:last-child {margin-left:auto;}
+/* Consistent cap on the static note and animated stage; retain gray surround. */
+html[data-careers-foundation] #letter .paper-letter__stage {
+  width:min(100%,calc(var(--founder-paper-max) / .9));margin-inline:auto;
+}
+html[data-careers-foundation] #letter:is(.is-paper-reduced,.is-paper-short,[data-paper-state="fallback"]) .paper-letter__sheet {
+  width:min(100%,var(--founder-paper-max));padding:clamp(28px,5vw,64px);
+}
+@media(max-width:767px){
+  :root{--opening-overlap:var(--cf-space-800);--opening-stage-height:420px;}
+  html[data-careers-foundation] .page-root>main:not(.careers-page)>.hero.hero--centered .hero__stage {
+    padding-block:var(--cf-space-640) calc(var(--opening-overlap) + var(--cf-space-320))!important;
+  }
+  html[data-careers-foundation] #builder.forward-builders .dc-card .builder-caption {
+    padding:var(--cf-space-240) var(--cf-space-160) var(--cf-space-160);
+  }
+  html[data-careers-foundation] #letter:is(.is-paper-reduced,.is-paper-short,[data-paper-state="fallback"]) .paper-letter__sheet {padding:40px 28px;}
+}
+@media(prefers-reduced-motion:reduce){
+  html[data-careers-foundation] .hero--centered .hero__stage::before {animation:none!important;transform:none;}
+}
+/* Retire the old pinned-letter overlap and keep the values' outline quiet. */
+html[data-careers-foundation] #letter {margin-bottom:0!important;}
+html[data-careers-foundation] #builder-values .value-story {border-color:var(--cf-line);}

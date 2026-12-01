@@ -1,0 +1,46 @@
+/* December 1 annotations: editorial heading actions and compact ecosystem copy. */
+html[data-careers-foundation] .page-root>main>#problems {
+  background:var(--cf-quiet);
+}
+html[data-careers-foundation] #problems .problem-section__head {
+  display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;
+  gap:var(--cf-space-240);text-align:left;
+}
+html[data-careers-foundation] #problems .problem-section__head>.challenge__title {
+  grid-column:1;grid-row:1;text-align:left;justify-self:start;margin:0;
+}
+html[data-careers-foundation] #problems .problem-section__head>.craft-button {
+  grid-column:2;grid-row:1;justify-self:end;align-self:center;
+}
+html[data-careers-foundation] #problems>.problem-filters {
+  justify-content:flex-start;flex-wrap:wrap;text-align:left;
+  padding-inline:max(var(--pad-x),calc((100% - var(--max-w))/2 + var(--pad-x)));
+}
+html[data-careers-foundation] #problems .problem-filters button {
+  padding-inline:0;margin-inline-end:var(--cf-space-240);
+  border:0;border-bottom:1px solid var(--cf-line);background:transparent;color:var(--cf-ink);
+}
+html[data-careers-foundation] #problems .problem-filters button[aria-pressed="true"] {
+  border-bottom-color:var(--cf-brand);background:transparent;color:var(--cf-brand);
+}
+html[data-careers-foundation] #problems .problem-filters button:focus-visible {
+  outline:var(--cf-focus) solid var(--cf-brand);outline-offset:4px;
+}
+html[data-careers-foundation] #company .company-card__body {
+  padding:var(--cf-space-160);gap:var(--cf-space-80);min-height:0;
+}
+html[data-careers-foundation] #company .company-card__body p {margin:0;min-height:0;}
+html[data-careers-foundation] #company .company-card__more {margin-top:0;min-height:44px;}
+html[data-careers-foundation] #company .company-section__controls {margin-block:0;}
+@media(max-width:600px) {
+  html[data-careers-foundation] #problems .problem-section__head {grid-template-columns:minmax(0,1fr);}
+  html[data-careers-foundation] #problems .problem-section__head>.craft-button {grid-column:1;grid-row:2;justify-self:start;}
+  html[data-careers-foundation] #problems .problem-filters button {margin-inline-end:var(--cf-space-160);}
+}
+
+/* The resting rail shares the title gutter, then scrolls across the full viewport. */
+html[data-careers-foundation] #company .company-track {
+  --company-rail-inset:max(var(--pad-x),calc((100% - var(--max-w))/2 + var(--pad-x)));
+  padding-inline:var(--company-rail-inset);
+  scroll-padding-inline:var(--company-rail-inset);
+}

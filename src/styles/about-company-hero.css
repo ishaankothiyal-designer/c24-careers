@@ -1,0 +1,85 @@
+/* Forward company reference, expressed in the Careers Geist/ink/blue system.
+   Hallmark · pre-emit critique: P4 H4 E4 S4 R5 V4 */
+.page-root > main > #company.company-section {
+  --company-brand-min-height: 32.1px;
+  --company-card-width: clamp(280px, 26vw, 400px);
+  --company-gap: var(--sp-3);
+  --company-radius: var(--role-carousel-radius);
+  --company-heading-width: 780px;
+  --company-dialog-width: 880px;
+  --company-dialog-media: 268px;
+  background: var(--white);
+  color: var(--ink);
+  min-width: 0;
+  padding-block: var(--layout-section-space) 0;
+}
+#company .company-section__heading { display: flex; flex-direction: column; align-items: center; gap: var(--sp-3); text-align: center; }
+#company .company-section__heading h2 { margin: 0; font-size: var(--type-h2); line-height: var(--type-heading-line); letter-spacing: var(--type-heading-tracking); }
+.company-section__intro { display: grid; gap: var(--sp-2); max-width: var(--company-heading-width); font-size: var(--type-body); line-height: var(--type-body-line); }
+.company-section__intro p { margin: 0; }
+.company-section__about { display: inline-flex; align-items: center; min-height: var(--story-control); font-size: var(--type-subtext); text-decoration: none; }
+#company .company-track { display: flex; align-items: stretch; gap: var(--company-gap); overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding-inline: var(--pad-x); list-style: none; margin: var(--layout-content-gap) 0 0; padding: var(--sp-1) var(--pad-x); scrollbar-width: none; }
+.company-track::-webkit-scrollbar { display: none; }
+.company-card { display: flex; flex-direction: column; flex: 0 0 var(--company-card-width); min-width: 0; overflow: hidden; border: var(--card-stroke); border-radius: var(--company-radius); scroll-snap-align: start; background: var(--white); }
+.company-card__media{aspect-ratio:368/266;background:var(--ink);overflow:hidden;position:relative}
+.company-card__media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;max-width:none;pointer-events:none;user-select:none}
+.company-card__media .company-card__image{transform-origin:var(--ox,50%) var(--oy,50%);transform:scale(1);filter:blur(0);opacity:1;transition:transform .88s cubic-bezier(.22,1,.36,1),filter .72s cubic-bezier(.22,1,.36,1),opacity .56s ease .12s}
+.company-card__media .company-card__logo{transform:scale(1.12);filter:blur(14px);opacity:0;transition:transform .72s cubic-bezier(.22,1,.36,1),filter .56s cubic-bezier(.22,1,.36,1),opacity .4s ease}
+.company-card:focus-within .company-card__image{transform:scale(2.8);filter:blur(16px);opacity:0;transition:transform .704s cubic-bezier(.22,1,.36,1),filter .576s cubic-bezier(.22,1,.36,1),opacity .384s ease .064s}
+@media (hover:hover){.company-card:hover .company-card__image{transform:scale(2.8);filter:blur(16px);opacity:0;transition:transform .704s cubic-bezier(.22,1,.36,1),filter .576s cubic-bezier(.22,1,.36,1),opacity .384s ease .064s}}
+.company-card:focus-within .company-card__logo{transform:scale(1);filter:blur(0);opacity:1;transition:transform .576s cubic-bezier(.22,1,.36,1),filter .448s cubic-bezier(.22,1,.36,1),opacity .32s ease;transition-delay:.205s}
+@media (hover:hover){.company-card:hover .company-card__logo{transform:scale(1);filter:blur(0);opacity:1;transition:transform .576s cubic-bezier(.22,1,.36,1),filter .448s cubic-bezier(.22,1,.36,1),opacity .32s ease;transition-delay:.205s}}
+@media (prefers-reduced-motion:reduce){.company-card__media .company-card__image,.company-card__media .company-card__logo{transition:opacity .3s linear!important;transform:none!important;filter:none!important}}
+/* Approved white marks on each partner brand surface. Keep logos sharp and proportional;
+   only the outgoing photograph blurs/zooms. See docs/brand/2026-11-30/README.md. */
+#company .company-card__logo--brand {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  background: var(--company-brand-surface, var(--white));
+  transform: none;
+  filter: none;
+  transition: opacity .4s ease;
+}
+#company .company-card__logo--brand img {
+  position: static;
+  width: calc(100% * var(--company-brand-ratio) / (var(--company-brand-ratio) + 2));
+  height: auto;
+  object-fit: contain;
+  transform: none;
+  filter: none;
+}
+/* One logo-height of clear space on each side; at least 32px tall on mobile. */
+.company-card:has(.company-card__logo--brand) { min-width: 268px; }
+.company-card__body { display: flex; flex: 1; flex-direction: column; align-items: flex-start; gap: var(--sp-2); padding: var(--layout-panel-inset); }
+#company .company-card h3 { margin: 0; font-size: var(--type-h3); line-height: var(--type-heading-line); letter-spacing: var(--type-heading-tracking); }
+.company-card p { margin: 0 0 var(--sp-2); font-size: var(--type-subtext); line-height: var(--type-body-line); color: var(--story-muted); }
+.company-card__more { display: inline-flex; align-items: center; min-height: var(--story-control); padding: 0; margin-top: auto; border: 0; background: transparent; color: var(--ink); font: inherit; font-size: var(--type-subtext); text-decoration: underline; text-underline-offset: var(--sp-1); cursor: pointer; }
+.company-card__more:hover { color: var(--blue); }
+.company-section__controls { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-3); margin-block: var(--sp-3) var(--layout-content-gap); font-size: var(--type-caption); color: var(--story-muted); }
+.company-section__controls > div { display: flex; gap: var(--sp-2); }
+.company-arrow { position: static; display: grid; place-items: center; width: var(--story-control); height: var(--story-control); padding: 0; border: var(--card-stroke); background: var(--white); color: var(--ink); font: inherit; font-size: var(--type-body); cursor: pointer; }
+.company-arrow:disabled { opacity: .35; cursor: default; }
+.company-arrow:not(:disabled):hover { background: var(--ink); color: var(--white); }
+.company-dialog { position: fixed; inset: 0; width: min(var(--company-dialog-width), calc(100vw - 2 * var(--sp-3))); max-width: none; max-height: calc(100dvh - 2 * var(--sp-3)); margin: auto; padding: var(--layout-panel-inset); border: 0; border-radius: var(--company-radius); background: var(--white); color: var(--ink); overflow-y: auto; overscroll-behavior: contain; }
+.company-dialog::backdrop { background: var(--role-carousel-stage); backdrop-filter: blur(var(--popup-backdrop-blur)); }
+.company-dialog__close { display: grid; place-items: center; width: var(--story-control); height: var(--story-control); margin: 0 0 var(--sp-3) auto; padding: 0; border: var(--card-stroke); border-radius: 50%; background: var(--white); color: var(--ink); font: inherit; font-size: var(--type-h3); cursor: pointer; }
+.company-dialog__content { display: grid; grid-template-columns: var(--company-dialog-media) minmax(0, 1fr); gap: var(--layout-panel-inset); align-items: start; }
+.company-dialog__content img { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); }
+.company-dialog__brand { display: grid; place-items: center; width: 100%; aspect-ratio: 1; background: var(--company-brand-surface, var(--white)); }
+.company-dialog__content .company-dialog__brand img { min-width: calc(var(--company-brand-min-height) * var(--company-brand-ratio)); width: calc(100% * var(--company-brand-ratio) / (var(--company-brand-ratio) + 2)); height: auto; border-radius: 0; }
+.company-dialog__content h2 { margin: 0 0 var(--sp-3); font-size: var(--type-h3); }
+.company-dialog__content p { margin: 0; font-size: var(--type-subtext); line-height: var(--type-body-line); }
+#company :is(a, button, [tabindex]):focus-visible { outline: var(--story-focus) solid var(--blue); outline-offset: var(--sp-1); }
+@media (max-width: 600px) {
+  .page-root > main > #company.company-section { --company-card-width: min(82vw, 340px); }
+  .company-dialog__content { grid-template-columns: minmax(0, 1fr); }
+  .company-dialog__content img { width: min(100%, var(--company-dialog-media)); margin-inline: auto; }
+}
+
+/* Approved ecosystem review, 1 December 2026. Brand-book colours and source artwork. */
+.company-brand--vehicle-info { --company-brand-surface: #456DFF; }
+.company-brand--carinfo { --company-brand-surface: #13C2C2; }
+.company-brand--team-bhp { --company-brand-surface: #D71920; }

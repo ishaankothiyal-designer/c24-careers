@@ -1,0 +1,157 @@
+/* Careers card composition: Forward; typography and colour: CARS24 Turbo UI.
+ * Source map: docs/design-system/forward-card-system.md.
+ * This scoped adapter serves inherited HTML; no @cspl package migration implied.
+ * Forward's 22/20/14px radii and soft shadow supersede the earlier square reset.
+ * Hallmark · pre-emit critique: P4 H5 E4 S5 R5 V4 */
+:root {
+  /* @cspl/theme font-tokens.ts: fs-200, base, sm, xs, 2xl; weights. */
+  --card-type-title: 1.25rem;
+  --card-type-body: 1rem;
+  --card-type-meta: .875rem;
+  --card-type-label: .75rem;
+  --card-type-value: 1.5rem;
+  --card-weight-title: 600;
+  --card-weight-copy: 400;
+  --card-weight-action: 500;
+  /* theme/tailwind-config.ts: leading-130 and default leading. */
+  --card-leading-title: 1.3;
+  --card-leading-copy: 1.36;
+  --card-type-tracking: normal;
+  /* Geometry sampled from Forward .dc-card, .biz-card, .val and .ph. */
+  --forward-card-radius: 22px;
+  --forward-value-radius: 20px;
+  --forward-portrait-radius: 14px;
+  --forward-card-inset: clamp(18px, 1.6vw, 24px);
+  --forward-card-shadow: 2.66px 2.66px 26.57px color-mix(in srgb, var(--cf-ink) 8%, transparent);
+}
+
+/* Explicitly scope the newer direction so dialogs and page headings keep their
+   own hierarchy; the old broad foundation reset cannot flatten these shells. */
+html[data-careers-foundation] #builder.forward-builders .dc-card,
+html[data-careers-foundation] #company .company-card,
+html[data-careers-foundation] #root .role-card {
+  border-radius: var(--forward-card-radius) !important;
+  background: var(--cf-paper);
+  color: var(--cf-ink);
+  overflow: hidden;
+}
+html[data-careers-foundation] #builder.forward-builders .dc-card,
+html[data-careers-foundation] #company .company-card {
+  border: 0;
+  box-shadow: var(--forward-card-shadow);
+}
+html[data-careers-foundation] #builder.forward-builders .dc-card {
+  padding: var(--forward-card-inset);
+  gap: var(--cf-space-80);
+}
+html[data-careers-foundation] #builder.forward-builders .dc-stage,
+html[data-careers-foundation] #company .company-track {
+  /* Preserve paint and focus clearance around Forward's soft card shadow. */
+  padding-block: var(--cf-space-240);
+}
+html[data-careers-foundation] #builder.forward-builders .dc-card .ph {
+  border-radius: var(--forward-portrait-radius) !important;
+  clip-path: inset(0 round var(--forward-portrait-radius));
+  background: var(--cf-ink);
+}
+html[data-careers-foundation] #company .company-card__body {
+  padding: var(--cf-space-240);
+  gap: var(--cf-space-80);
+}
+html[data-careers-foundation] #root .role-card {
+  border-color: var(--cf-line);
+}
+html[data-careers-foundation] #builder-values .value-story {
+  border-radius: var(--forward-value-radius) !important;
+  border-color: var(--cf-ink);
+  background: var(--cf-paper);
+  color: var(--cf-ink);
+}
+
+/* Readable editorial sizes drawn from Turbo's scale, rather than inheriting
+   section display type or copying dense inventory-card sizes into long stories. */
+html[data-careers-foundation] #builder.forward-builders .dc-card h3,
+html[data-careers-foundation] #company .company-card h3,
+html[data-careers-foundation] #root .role-card .role-card__title,
+html[data-careers-foundation] #support .support-benefit h3 {
+  font-family: var(--font-title);
+  font-size: var(--card-type-title);
+  font-weight: var(--card-weight-title);
+  line-height: var(--card-leading-title);
+  letter-spacing: var(--card-type-tracking);
+  color: var(--cf-ink);
+}
+html[data-careers-foundation] #builder.forward-builders .dc-card h3 {
+  min-height: 0;
+}
+html[data-careers-foundation] #builder.forward-builders .dc-card .who,
+html[data-careers-foundation] .role-card :is(.role-card__metadata,.role-card__experience,.role-card__context),
+html[data-careers-foundation] #life .life-carousel__track figcaption {
+  font-family: var(--font-body);
+  font-size: var(--card-type-meta);
+  font-weight: var(--card-weight-copy);
+  line-height: var(--card-leading-copy);
+  letter-spacing: var(--card-type-tracking);
+  color: var(--cf-muted);
+}
+html[data-careers-foundation] #company .company-card p,
+html[data-careers-foundation] #support .support-benefit p {
+  font-family: var(--font-body);
+  font-size: var(--card-type-body);
+  font-weight: var(--card-weight-copy);
+  line-height: var(--card-leading-copy);
+  letter-spacing: var(--card-type-tracking);
+  color: var(--cf-muted);
+}
+html[data-careers-foundation] #builder.forward-builders .dc-card .k {
+  font-family: var(--font-body);
+  font-size: var(--card-type-label);
+  font-weight: var(--card-weight-title);
+  line-height: var(--card-leading-title);
+  letter-spacing: var(--card-type-tracking);
+  color: var(--cf-brand);
+}
+html[data-careers-foundation] #company .company-card__more,
+html[data-careers-foundation] .role-card .role-card__link {
+  font-family: var(--font-body);
+  font-size: var(--card-type-body);
+  font-weight: var(--card-weight-action);
+  line-height: var(--card-leading-copy);
+  letter-spacing: var(--card-type-tracking);
+  color: var(--cf-brand);
+}
+html[data-careers-foundation] #builder-values .value-title {
+  font-family: var(--font-title);
+  font-size: var(--card-type-value);
+  font-weight: var(--card-weight-title);
+  line-height: var(--card-leading-title);
+  letter-spacing: var(--card-type-tracking);
+  color: var(--cf-ink);
+}
+html[data-careers-foundation] #company .company-card:has(:focus-visible),
+html[data-careers-foundation] #builder.forward-builders .dc-card:focus-visible {
+  outline: var(--cf-focus) solid var(--cf-brand);
+  outline-offset: var(--cf-space-80);
+}
+/* Forward's care grid keeps blue titles and fine rules, without card shadows. */
+html[data-careers-foundation] #support .support-benefit h3 { color: var(--cf-brand); }
+html[data-careers-foundation] #support .support-benefits__grid,
+html[data-careers-foundation] #support .support-benefit { border-color: var(--cf-line); }
+
+/* Keep the review canvas honest about the same approved card hierarchy. */
+.foundation-review .foundation-panel {
+  border-radius: var(--forward-card-radius);
+  box-shadow: var(--forward-card-shadow);
+}
+.foundation-review .foundation-panel h3 {
+  font-size: var(--card-type-title);
+  line-height: var(--card-leading-title);
+  font-weight: var(--card-weight-title);
+  letter-spacing: var(--card-type-tracking);
+}
+
+/* Builder identity: name only; departments remain in the full project stories. */
+html[data-careers-foundation] #builder.forward-builders .dc-card .who {
+  color: var(--cf-brand);
+  font-weight: var(--card-weight-action);
+}

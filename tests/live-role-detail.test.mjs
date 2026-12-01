@@ -76,7 +76,7 @@ test('mapped location renders a visible editable select with the valid default a
 
 test('detail uses the card problem statement, preserves the official title and places the header before the content and bottom form',()=>{
   const html=liveRoleHtml({...job,title:'Builder - Evaluation Engineer',department:'Home Inspection'});
-  assert.match(html,/<h1[^>]+>Help people trust the cars they buy<\/h1>/);
+  assert.match(html,/<h1[^>]+>Improve the quality of cars through reliable inspections<\/h1>/);
   assert.match(html,/<p class="role-detail__official-title">Builder - Evaluation Engineer<\/p>/);
   assert.match(html,/India <span aria-hidden="true">▪<\/span> Home Inspection/);
   assert.doesNotMatch(html,/craft-experiments__tags/);

@@ -1,0 +1,1100 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/ef6844a5-d457-44b9-aadc-a2824d13bcd2";
+const imgMain = `${assetPathPrefix}/01245.svg`;
+const imgIcon = `${assetPathPrefix}/5ddbf.svg`;
+const imgGroup2147231772 = `${assetPathPrefix}/618ec.svg`;
+const imgMain1 = `${assetPathPrefix}/58319.svg`;
+const imgLine1120 = `${assetPathPrefix}/987f2.svg`;
+const imgLine1119 = `${assetPathPrefix}/18325.svg`;
+const imgMain2 = `${assetPathPrefix}/a934b.svg`;
+const imgMain3 = `${assetPathPrefix}/2ce32.svg`;
+const imgMain4 = `${assetPathPrefix}/5ef0e.svg`;
+const imgMain5 = `${assetPathPrefix}/a46e9.svg`;
+const imgGroup2147231776 = `${assetPathPrefix}/ccae4.svg`;
+const imgMain6 = `${assetPathPrefix}/aeda9.svg`;
+const imgMain7 = `${assetPathPrefix}/dcbf8.svg`;
+const imgMain8 = `${assetPathPrefix}/f79d1.svg`;
+const imgMain9 = `${assetPathPrefix}/37627.svg`;
+const imgMain10 = `${assetPathPrefix}/ee9ae.svg`;
+const imgMain11 = `${assetPathPrefix}/34ec4.svg`;
+const imgMain12 = `${assetPathPrefix}/1f4a0.svg`;
+const imgMain13 = `${assetPathPrefix}/f0317.svg`;
+const imgGroup28 = `${assetPathPrefix}/b0635.svg`;
+const imgVector2 = `${assetPathPrefix}/2f9b8.svg`;
+const imgLine1164 = `${assetPathPrefix}/8b4ab.svg`;
+const imgLine1165 = `${assetPathPrefix}/5410b.svg`;
+const imgVector = `${assetPathPrefix}/0b231.svg`;
+const imgMain14 = `${assetPathPrefix}/19185.svg`;
+const imgMain15 = `${assetPathPrefix}/6dc92.svg`;
+const imgMain16 = `${assetPathPrefix}/48a31.svg`;
+const imgGroup2147231762 = `${assetPathPrefix}/057e0.svg`;
+const imgGroup2147231760 = `${assetPathPrefix}/54bc2.svg`;
+const imgLine1166 = `${assetPathPrefix}/a25ea.svg`;
+
+export default function CarInfoGuideline() {
+  return (
+    <div className="bg-[#f4f4f4] relative size-full" data-node-id="3762:40" data-name="CarInfo Guideline">
+      <div className="-translate-x-1/2 -translate-y-1/2 absolute contents left-1/2 top-1/2" data-node-id="3762:41">
+        <div className="absolute contents left-[200.21px] top-[229.15px]" data-node-id="3762:42">
+          <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[29.25px] left-[200.21px] text-[22px] text-[rgba(0,0,0,0.6)] top-[465.7px] whitespace-nowrap" data-node-id="3762:43">
+            Visual identity system and design principles for VehicleInfo
+          </p>
+          <p className="[word-break:break-word] absolute font-['Manrope:Bold'] font-bold leading-[79.2px] left-[200.21px] text-[#0a0a0a] text-[72px] top-[356.01px] tracking-[-1.8px] whitespace-nowrap" data-node-id="3762:44">
+            Brand Guidelines
+          </p>
+          <div className="absolute inset-[2.26%_60.16%_97.03%_14.73%]" data-node-id="3762:45" data-name="Main">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMain} />
+          </div>
+        </div>
+        <div className="absolute contents left-[198.79px] top-[6007.93px]" data-node-id="3762:48">
+          <p className="[word-break:break-word] absolute font-['Manrope:ExtraBold'] font-extrabold leading-[16px] left-[199.71px] text-[32px] text-[rgba(0,0,0,0.8)] top-[6007.93px] uppercase whitespace-nowrap" data-node-id="3762:49">
+            05 — Color
+          </p>
+          <p className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[40px] left-[199.71px] text-[#0a0a0a] text-[28px] top-[6054.93px] whitespace-nowrap" data-node-id="3762:50">
+            Palette
+          </p>
+          <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[40px] left-[200.21px] text-[#929292] text-[28px] top-[6155.7px] whitespace-nowrap" data-node-id="3762:51">
+            Primary
+          </p>
+          <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[40px] left-[200.21px] text-[#929292] text-[28px] top-[6686.16px] whitespace-nowrap" data-node-id="3762:52">
+            SECONDARY
+          </p>
+          <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[40px] left-[200.21px] text-[#929292] text-[28px] top-[7752.24px] whitespace-nowrap" data-node-id="3762:53">
+            TERTIARY
+          </p>
+          <div className="absolute h-[440px] left-[199.71px] top-[6215.19px] w-[304px]" data-node-id="3762:54" data-name="Container">
+            <div className="absolute bg-[rgba(255,255,255,0)] h-[439.5px] left-[0.12px] overflow-clip shadow-[0px_0px_0px_1px_rgba(0,0,0,0.03)] top-[0.7px] w-[304px]" data-node-id="3762:55" data-name="Container">
+              <div className="absolute bg-[var(--carsinfo\/300-✦,#13c2c2)] h-[192px] left-0 top-0 w-[304px]" data-node-id="3762:56" data-name="Container" />
+              <div className="absolute bg-white border-[rgba(0,0,0,0.05)] border-solid border-t h-[247.5px] left-0 top-[192px] w-[304px]" data-node-id="3762:57" data-name="Container">
+                <div className="absolute h-[28px] left-[24px] top-[24px] w-[256px]" data-node-id="3762:58" data-name="Heading 3">
+                  <p className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[28px] left-0 text-[#0a0a0a] text-[18px] top-0 tracking-[-0.45px] whitespace-nowrap" data-node-id="3762:59">
+                    Primary Green
+                  </p>
+                </div>
+                <div className="absolute h-[94.5px] left-[24px] top-[52px] w-[256px]" data-node-id="3762:60" data-name="Container">
+                  <div className="absolute h-[19.5px] left-0 top-[16px] w-[256px]" data-node-id="3762:61" data-name="Container">
+                    <div className="absolute h-[19.5px] left-0 top-0 w-[24.898px]" data-node-id="3762:62" data-name="Text">
+                      <p className="[word-break:break-word] absolute font-['Manrope:Medium'] font-medium leading-[19.5px] left-0 text-[13px] text-[rgba(0,0,0,0.4)] top-[-2.5px] whitespace-nowrap" data-node-id="3762:63">
+                        HEX
+                      </p>
+                    </div>
+                    <div className="absolute h-[19.5px] left-[201.21px] top-0 w-[54.789px]" data-node-id="3762:64" data-name="Text">
+                      <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[19.5px] left-[-4.21px] text-[13px] text-[rgba(0,0,0,0.9)] top-0 whitespace-nowrap" data-node-id="3762:65">
+                        #456DFF
+                      </p>
+                    </div>
+                  </div>
+                  <div className="absolute h-[29.5px] left-0 top-[35.5px] w-[256px]" data-node-id="3762:66" data-name="Container">
+                    <div className="absolute h-[19.5px] left-0 top-[10px] w-[25.133px]" data-node-id="3762:67" data-name="Text">
+                      <p className="[word-break:break-word] absolute font-['Manrope:Medium'] font-medium leading-[19.5px] left-0 text-[13px] text-[rgba(0,0,0,0.4)] top-[-2.5px] whitespace-nowrap" data-node-id="3762:68">
+                        RGB
+                      </p>
+                    </div>
+                    <div className="absolute h-[19.5px] left-[162.08px] top-[10px] w-[93.922px]" data-node-id="3762:69" data-name="Text">
+                      <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[19.5px] left-[20.92px] text-[13px] text-[rgba(0,0,0,0.9)] top-0 whitespace-nowrap" data-node-id="3762:70">
+                        69, 109, 255
+                      </p>
+                    </div>
+                  </div>
+                  <div className="absolute h-[29.5px] left-0 top-[65px] w-[256px]" data-node-id="3762:71" data-name="Container">
+                    <div className="absolute h-[19.5px] left-0 top-[10px] w-[35.547px]" data-node-id="3762:72" data-name="Text">
+                      <p className="[word-break:break-word] absolute font-['Manrope:Medium'] font-medium leading-[19.5px] left-0 text-[13px] text-[rgba(0,0,0,0.4)] top-[-2.5px] whitespace-nowrap" data-node-id="3762:73">
+                        CMYK
+                      </p>
+                    </div>
+                    <div className="absolute h-[19.5px] left-[162.08px] top-[10px] w-[93.922px]" data-node-id="3762:74" data-name="Text">
+                      <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[19.5px] left-[34.92px] text-[13px] text-[rgba(0,0,0,0.9)] top-0 whitespace-nowrap" data-node-id="3762:75">
+                        75, 61 0, 0
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div className="absolute h-[76px] left-[24px] top-[146.5px] w-[256px]" data-node-id="3762:76" data-name="Container (margin)">
+                  <div className="absolute border-[rgba(0,0,0,0.05)] border-solid border-t h-[56px] left-0 top-[20px] w-[256px]" data-node-id="3762:77" data-name="Container">
+                    <div className="absolute h-[39px] left-0 top-[16px] w-[256px]" data-node-id="3762:78" data-name="Paragraph">
+                      <p className="[word-break:break-word] absolute font-['Manrope:Medium'] font-medium leading-[24px] left-0 text-[16px] text-[rgba(0,0,0,0.5)] top-[-2px] w-[256px]" data-node-id="3762:79">
+                        Brand signature, primary actions, interactive elements
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="absolute bg-[rgba(255,255,255,0)] h-[439.5px] left-[199.71px] overflow-clip shadow-[0px_0px_0px_1px_rgba(0,0,0,0.03)] top-[6746.36px] w-[304px]" data-node-id="3762:80" data-name="Container">
+            <div className="absolute bg-[#14386f] h-[192px] left-0 top-0 w-[304px]" data-node-id="3762:81" data-name="Container" />
+            <div className="absolute bg-white border-[rgba(0,0,0,0.05)] border-solid border-t h-[247.5px] left-0 top-[192px] w-[304px]" data-node-id="3762:82" data-name="Container">
+              <div className="absolute h-[28px] left-[24px] top-[24px] w-[256px]" data-node-id="3762:83" data-name="Heading 3">
+                <p className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[28px] left-0 text-[#0a0a0a] text-[18px] top-0 tracking-[-0.45px] whitespace-nowrap" data-node-id="3762:84">
+                  DEEP BLUE
+                </p>
+              </div>
+              <div className="absolute h-[94.5px] left-[24px] top-[52px] w-[256px]" data-node-id="3762:85" data-name="Container">
+                <div className="absolute h-[19.5px] left-0 top-[16px] w-[256px]" data-node-id="3762:86" data-name="Container">
+                  <div className="absolute h-[19.5px] left-0 top-0 w-[24.898px]" data-node-id="3762:87" data-name="Text">
+                    <p className="[word-break:break-word] absolute font-['Manrope:Medium'] font-medium leading-[19.5px] left-0 text-[13px] text-[rgba(0,0,0,0.4)] top-[-2.5px] whitespace-nowrap" data-node-id="3762:88">
+                      HEX
+                    </p>
+                  </div>
+                  <div className="absolute h-[19.5px] left-[201.21px] top-0 w-[54.789px]" data-node-id="3762:89" data-name="Text">
+                    <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[19.5px] left-[-0.21px] text-[13px] text-[rgba(0,0,0,0.9)] top-0 whitespace-nowrap" data-node-id="3762:90">
+                      #14386F
+                    </p>
+                  </div>
+                </div>
+                <div className="absolute h-[29.5px] left-0 top-[35.5px] w-[256px]" data-node-id="3762:91" data-name="Container">
+                  <div className="absolute h-[19.5px] left-0 top-[10px] w-[25.133px]" data-node-id="3762:92" data-name="Text">
+                    <p className="[word-break:break-word] absolute font-['Manrope:Medium'] font-medium leading-[19.5px] left-0 text-[13px] text-[rgba(0,0,0,0.4)] top-[-2.5px] whitespace-nowrap" data-node-id="3762:93">
+                      RGB
+                    </p>
+                  </div>
+                  <div className="absolute h-[19.5px] left-[162.08px] top-[10px] w-[93.922px]" data-node-id="3762:94" data-name="Text">
+                    <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[19.5px] left-[20.92px] text-[13px] text-[rgba(0,0,0,0.9)] top-0 whitespace-nowrap" data-node-id="3762:95">
+                      69, 109, 255
+                    </p>
+                  </div>
+                </div>
+                <div className="absolute h-[29.5px] left-0 top-[65px] w-[256px]" data-node-id="3762:96" data-name="Container">
+                  <div className="absolute h-[19.5px] left-0 top-[10px] w-[35.547px]" data-node-id="3762:97" data-name="Text">
+                    <p className="[word-break:break-word] absolute font-['Manrope:Medium'] font-medium leading-[19.5px] left-0 text-[13px] text-[rgba(0,0,0,0.4)] top-[-2.5px] whitespace-nowrap" data-node-id="3762:98">
+                      CMYK
+                    </p>
+                  </div>
+                  <div className="absolute h-[19.5px] left-[162.08px] top-[10px] w-[93.922px]" data-node-id="3762:99" data-name="Text">
+                    <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[19.5px] left-[34.92px] text-[13px] text-[rgba(0,0,0,0.9)] top-0 whitespace-nowrap" data-node-id="3762:100">
+                      75, 61 0, 0
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div className="absolute h-[76px] left-[24px] top-[146.5px] w-[256px]" data-node-id="3762:101" data-name="Container (margin)">
+                <div className="absolute border-[rgba(0,0,0,0.05)] border-solid border-t h-[56px] left-0 top-[20px] w-[256px]" data-node-id="3762:102" data-name="Container">
+                  <div className="absolute h-[39px] left-0 top-[16px] w-[256px]" data-node-id="3762:103" data-name="Paragraph">
+                    <p className="[word-break:break-word] absolute font-['Manrope:Medium'] font-medium leading-[24px] left-0 text-[16px] text-[rgba(0,0,0,0.5)] top-[-2px] w-[256px]" data-node-id="3762:104">
+                      Brand signature, primary actions, interactive elements
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="absolute contents left-[198.79px] top-[7808.89px]" data-node-id="3762:105">
+            <div className="absolute bg-[var(--carsinfo\/25,#d3fcfb)] h-[198.595px] left-[198.79px] top-[7808.89px] w-[96.195px]" data-node-id="3762:106" data-name="Container" />
+            <div className="absolute bg-[var(--carsinfo\/50,#6afbfb)] h-[198.595px] left-[294.99px] top-[7808.89px] w-[96.195px]" data-node-id="3762:107" data-name="Container" />
+            <div className="absolute bg-[var(--carsinfo\/100,#45eeee)] h-[198.595px] left-[391.18px] top-[7808.89px] w-[96.195px]" data-node-id="3762:108" data-name="Container" />
+            <div className="absolute bg-[var(--carsinfo\/200,#30e0e0)] h-[198.595px] left-[486.34px] top-[7808.89px] w-[96.195px]" data-node-id="3762:109" data-name="Container" />
+            <div className="absolute bg-[var(--carsinfo\/250,#15d1d1)] h-[198.595px] left-[582.54px] top-[7808.89px] w-[96.195px]" data-node-id="3762:110" data-name="Container" />
+            <div className="absolute bg-[var(--carsinfo\/300-✦,#13c2c2)] h-[198.595px] left-[678.73px] top-[7808.89px] w-[96.195px]" data-node-id="3762:111" data-name="Container" />
+            <div className="absolute bg-[var(--carsinfo\/400,#17a4a8)] h-[198.595px] left-[774.93px] top-[7808.89px] w-[96.195px]" data-node-id="3762:112" data-name="Container" />
+            <div className="absolute bg-[var(--carsinfo\/600,#206975)] h-[198.595px] left-[871.12px] top-[7808.89px] w-[96.195px]" data-node-id="3762:113" data-name="Container" />
+            <div className="absolute bg-[var(--carsinfo\/800,#15303b)] h-[198.595px] left-[967.32px] top-[7808.89px] w-[96.195px]" data-node-id="3762:114" data-name="Container" />
+            <div className="absolute bg-[var(--carsinfo\/900,#12242b)] h-[198.595px] left-[1063.51px] top-[7808.89px] w-[96.195px]" data-node-id="3762:115" data-name="Container" />
+          </div>
+          <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[40px] left-[198.79px] text-[#929292] text-[28px] top-[7222.19px] whitespace-nowrap" data-node-id="3762:116">
+            Gradients
+          </p>
+          <div className="absolute h-[440px] left-[199.71px] top-[7281.69px] w-[960px]" data-node-id="3762:117" data-name="Container">
+            <div className="absolute bg-[rgba(255,255,255,0)] h-[439.5px] left-0 overflow-clip shadow-[0px_0px_0px_1px_rgba(0,0,0,0.03)] top-[0.28px] w-[304px]" data-node-id="3762:118" data-name="Container">
+              <div className="absolute bg-gradient-to-b from-[#00d1d6] h-[192px] left-0 to-[#0094a8] top-0 w-[304px]" data-node-id="3762:119" data-name="Container" />
+              <div className="absolute bg-white border-[rgba(0,0,0,0.05)] border-solid border-t h-[247.5px] left-0 top-[192px] w-[304px]" data-node-id="3762:120" data-name="Container">
+                <div className="absolute h-[28px] left-[24px] top-[24px] w-[256px]" data-node-id="3762:121" data-name="Heading 3">
+                  <p className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[28px] left-0 text-[#0a0a0a] text-[18px] top-0 tracking-[-0.45px] whitespace-nowrap" data-node-id="3762:122">
+                    Brand green gradient
+                  </p>
+                </div>
+                <div className="absolute h-[94.5px] left-[24px] top-[52px] w-[256px]" data-node-id="3762:123" data-name="Container">
+                  <div className="absolute h-[19.5px] left-0 top-[16px] w-[256px]" data-node-id="3762:124" data-name="Container">
+                    <div className="absolute h-[19.5px] left-0 top-0 w-[24.898px]" data-node-id="3762:125" data-name="Text">
+                      <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[19.5px] left-0 text-[13px] text-[rgba(0,0,0,0.4)] top-[-2.5px] whitespace-nowrap" data-node-id="3762:126">
+                        HEX
+                      </p>
+                    </div>
+                    <div className="absolute h-[19.5px] left-[201.21px] top-0 w-[54.789px]" data-node-id="3762:127" data-name="Text">
+                      <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[19.5px] left-[1.79px] text-[13px] text-[rgba(0,0,0,0.9)] top-0 whitespace-nowrap" data-node-id="3762:128">
+                        #F1F5F9
+                      </p>
+                    </div>
+                  </div>
+                  <div className="absolute h-[29.5px] left-0 top-[35.5px] w-[256px]" data-node-id="3762:129" data-name="Container">
+                    <div className="absolute h-[19.5px] left-0 top-[10px] w-[25.133px]" data-node-id="3762:130" data-name="Text">
+                      <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[19.5px] left-0 text-[13px] text-[rgba(0,0,0,0.4)] top-[-2.5px] whitespace-nowrap" data-node-id="3762:131">
+                        RGB
+                      </p>
+                    </div>
+                    <div className="absolute h-[19.5px] left-[162.08px] top-[10px] w-[93.922px]" data-node-id="3762:132" data-name="Text">
+                      <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[19.5px] left-[16.92px] text-[13px] text-[rgba(0,0,0,0.9)] top-0 whitespace-nowrap" data-node-id="3762:133">
+                        241, 245, 249
+                      </p>
+                    </div>
+                  </div>
+                  <div className="absolute h-[29.5px] left-0 top-[65px] w-[256px]" data-node-id="3762:134" data-name="Container">
+                    <div className="absolute h-[19.5px] left-0 top-[10px] w-[35.547px]" data-node-id="3762:135" data-name="Text">
+                      <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[19.5px] left-0 text-[13px] text-[rgba(0,0,0,0.4)] top-[-2.5px] whitespace-nowrap" data-node-id="3762:136">
+                        CMYK
+                      </p>
+                    </div>
+                    <div className="absolute h-[19.5px] left-[162.08px] top-[10px] w-[93.922px]" data-node-id="3762:137" data-name="Text">
+                      <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[19.5px] left-[44.92px] text-[13px] text-[rgba(0,0,0,0.9)] top-0 whitespace-nowrap" data-node-id="3762:138">
+                        3, 2, 0, 2
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div className="absolute h-[76px] left-[24px] top-[146.5px] w-[256px]" data-node-id="3762:139" data-name="Container (margin)">
+                  <div className="absolute border-[rgba(0,0,0,0.05)] border-solid border-t h-[56px] left-0 top-[20px] w-[256px]" data-node-id="3762:140" data-name="Container">
+                    <div className="absolute h-[39px] left-0 top-[16px] w-[256px]" data-node-id="3762:141" data-name="Paragraph">
+                      <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[24px] left-0 text-[16px] text-[rgba(0,0,0,0.5)] top-[-2px] w-[256px]" data-node-id="3762:142">
+                        Brand signature, primary actions, interactive elements
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="absolute bg-[rgba(255,255,255,0)] h-[439.5px] left-[328px] overflow-clip shadow-[0px_0px_0px_1px_rgba(0,0,0,0.03)] top-[0.28px] w-[304px]" data-node-id="3762:143" data-name="Container">
+              <div className="absolute bg-gradient-to-b from-[#0b5598] h-[192px] left-0 to-[#192757] top-0 w-[304px]" data-node-id="3762:144" data-name="Container" />
+              <div className="absolute bg-white border-[rgba(0,0,0,0.05)] border-solid border-t h-[248px] left-[0.01px] top-[191.95px] w-[304px]" data-node-id="3762:145" data-name="Container">
+                <div className="absolute h-[28px] left-[24px] top-[24px] w-[256px]" data-node-id="3762:146" data-name="Heading 3">
+                  <p className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[28px] left-0 text-[#0a0a0a] text-[18px] top-0 tracking-[-0.45px] whitespace-nowrap" data-node-id="3762:147">
+                    Brand blue gradient
+                  </p>
+                </div>
+                <div className="absolute h-[94.5px] left-[24px] top-[52px] w-[256px]" data-node-id="3762:148" data-name="Container">
+                  <div className="absolute h-[19.5px] left-0 top-[16px] w-[256px]" data-node-id="3762:149" data-name="Container">
+                    <div className="absolute h-[19.5px] left-0 top-0 w-[24.898px]" data-node-id="3762:150" data-name="Text">
+                      <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[19.5px] left-0 text-[13px] text-[rgba(0,0,0,0.4)] top-[-2.5px] whitespace-nowrap" data-node-id="3762:151">
+                        HEX
+                      </p>
+                    </div>
+                    <div className="absolute h-[19.5px] left-[201.21px] top-0 w-[54.789px]" data-node-id="3762:152" data-name="Text">
+                      <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[19.5px] left-[-1.99px] text-[13px] text-[rgba(0,0,0,0.9)] top-0 whitespace-nowrap" data-node-id="3762:153">
+                        #E2E8F0
+                      </p>
+                    </div>
+                  </div>
+                  <div className="absolute h-[29.5px] left-0 top-[35.5px] w-[256px]" data-node-id="3762:154" data-name="Container">
+                    <div className="absolute h-[19.5px] left-0 top-[10px] w-[25.133px]" data-node-id="3762:155" data-name="Text">
+                      <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[19.5px] left-0 text-[13px] text-[rgba(0,0,0,0.4)] top-[-2.5px] whitespace-nowrap" data-node-id="3762:156">
+                        RGB
+                      </p>
+                    </div>
+                    <div className="absolute h-[19.5px] left-[177.73px] top-[10px] w-[78.273px]" data-node-id="3762:157" data-name="Text" />
+                    <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[19.5px] left-[176.22px] text-[13px] text-[rgba(0,0,0,0.9)] top-[10px] whitespace-nowrap" data-node-id="3762:158">
+                      226, 232, 240
+                    </p>
+                  </div>
+                  <div className="absolute h-[29.5px] left-0 top-[65px] w-[256px]" data-node-id="3762:159" data-name="Container">
+                    <div className="absolute h-[19.5px] left-0 top-[10px] w-[35.547px]" data-node-id="3762:160" data-name="Text">
+                      <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[19.5px] left-0 text-[13px] text-[rgba(0,0,0,0.4)] top-[-2.5px] whitespace-nowrap" data-node-id="3762:161">
+                        CMYK
+                      </p>
+                    </div>
+                    <div className="absolute h-[19.5px] left-[146.42px] top-[10px] w-[109.578px]" data-node-id="3762:162" data-name="Text">
+                      <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[19.5px] left-[59.8px] text-[13px] text-[rgba(0,0,0,0.9)] top-0 whitespace-nowrap" data-node-id="3762:163">
+                        6, 3, 0, 6
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div className="absolute h-[57px] left-[24px] top-[146.5px] w-[256px]" data-node-id="3762:164" data-name="Container (margin)">
+                  <div className="absolute border-[rgba(0,0,0,0.05)] border-solid border-t h-[37px] left-0 top-[20px] w-[256px]" data-node-id="3762:165" data-name="Container">
+                    <div className="absolute h-[20px] left-0 top-[16px] w-[256px]" data-node-id="3762:166" data-name="Paragraph">
+                      <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[19.5px] left-0 text-[16px] text-[rgba(0,0,0,0.5)] top-[-1.95px] whitespace-nowrap" data-node-id="3762:167">
+                        Text, headers, dark surfaces
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="absolute h-[167px] left-[199.71px] top-[8080.37px] w-[960px]" data-node-id="3762:168" data-name="Container (margin)">
+            <div className="absolute bg-[rgba(0,0,0,0.04)] h-[217px] left-[0.33px] shadow-[0px_0px_0px_0px_rgba(0,0,0,0.03)] top-[0.71px] w-[960px]" data-node-id="3762:169" data-name="Container">
+              <div className="absolute h-[20px] left-[32px] top-[32px] w-[896px]" data-node-id="3762:170" data-name="Heading 3">
+                <p className="[word-break:break-word] absolute font-['Manrope:ExtraBold'] font-extrabold leading-[20px] left-0 text-[14px] text-[rgba(0,0,0,0.7)] top-0 uppercase whitespace-nowrap" data-node-id="3762:171">
+                  Color System
+                </p>
+              </div>
+              <div className="absolute h-[113.5px] left-[32px] top-[52px] w-[768px]" data-node-id="3762:172" data-name="Paragraph (margin)">
+                <div className="absolute h-[97.5px] left-0 top-[16px] w-[768px]" data-node-id="3762:173" data-name="Paragraph">
+                  <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[24.375px] left-0 text-[18px] text-[rgba(0,0,0,0.6)] top-[-2.5px] w-[897.631px]" data-node-id="3762:174">
+                    Primary GREEN (#456DFF) The core brand colour, used for primary actions, key highlights and recognisable brand moments. Use brand gradients across app headers, promotional banners and featured cards to add depth and guide attention. Apply lighter blends behind content and imagery, and deeper tones in hero sections. Keep transitions subtle and text clearly legible. Use lighter shades for subtle surfaces and darker tones for emphasis and contrast.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="-translate-x-1/2 absolute contents left-[calc(50%+0.71px)] top-[2962.12px]" data-node-id="3762:175">
+          <div className="absolute contents left-[200.21px] top-[2962.12px]" data-node-id="3762:176">
+            <p className="[word-break:break-word] absolute font-['Manrope:ExtraBold'] font-extrabold leading-[16px] left-[200.21px] text-[32px] text-[rgba(0,0,0,0.8)] top-[2962.12px] uppercase whitespace-nowrap" data-node-id="3762:177">
+              03 — Construction
+            </p>
+            <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[40px] left-[200.21px] text-[#0a0a0a] text-[28px] top-[3005.12px] whitespace-nowrap" data-node-id="3762:178">{`Geometry & Spacing`}</p>
+            <div className="absolute h-[450.693px] left-[200.21px] top-[3022.76px] w-[960px]" data-node-id="3762:179" data-name="Container (margin)">
+              <div className="absolute bg-white h-[381px] left-0 overflow-clip shadow-[0px_0px_0px_1px_rgba(0,0,0,0.03)] top-[86.36px] w-[960px]" data-node-id="3762:180" data-name="Container">
+                <div className="absolute h-[320px] left-0 top-0 w-[960px]" data-node-id="3762:181" data-name="Container">
+                  <div className="absolute h-[320px] left-0 opacity-3 top-0 w-[960px]" data-node-id="3762:182" data-name="Container">
+                    <div className="absolute h-[320px] left-0 top-0 w-[960px]" data-node-id="3762:183" data-name="Icon">
+                      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcon} />
+                    </div>
+                  </div>
+                </div>
+                <div className="absolute bg-[rgba(0,0,0,0.01)] border-[rgba(0,0,0,0.05)] border-solid border-t h-[61px] left-0 top-[320px] w-[960px]" data-node-id="3762:185" data-name="Container">
+                  <div className="absolute h-[20px] left-[32px] top-[20px] w-[896px]" data-node-id="3762:186" data-name="Paragraph">
+                    <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[20px] left-0 text-[18px] text-[rgba(0,0,0,0.5)] top-0 whitespace-nowrap" data-node-id="3762:187">
+                      Proportional grid and construction guides
+                    </p>
+                  </div>
+                </div>
+                <div className="absolute h-[240.758px] left-[182.71px] top-[39.29px] w-[594.577px]" data-node-id="3762:188">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgGroup2147231772} />
+                </div>
+              </div>
+            </div>
+            <div className="absolute h-[133.689px] left-[200.21px] top-[3473.45px] w-[960px]" data-node-id="3762:207" data-name="Container (margin)">
+              <div className="absolute h-[84px] left-0 top-[64.67px] w-[960px]" data-node-id="3762:208" data-name="Container">
+                <div className="absolute h-[84px] left-[0.41px] top-[0.29px] w-[330px]" data-node-id="3762:209" data-name="Container">
+                  <div className="absolute h-[16px] left-[-0.41px] top-[-0.29px] w-[298.664px]" data-node-id="3762:210" data-name="Paragraph">
+                    <p className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[16px] left-0 text-[14px] text-[rgba(0,0,0,0.4)] top-0 uppercase whitespace-nowrap" data-node-id="3762:211">
+                      Clear Space
+                    </p>
+                  </div>
+                  <div className="absolute h-[40px] left-[-0.41px] top-[15.71px] w-[298.664px]" data-node-id="3762:212" data-name="Paragraph">
+                    <p className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[32px] left-0 text-[#0a0a0a] text-[26px] top-[10.29px] whitespace-nowrap" data-node-id="3762:213">
+                      height of the alphabet C
+                    </p>
+                  </div>
+                  <div className="absolute h-[28px] left-[-0.41px] top-[55.71px] w-[298.664px]" data-node-id="3762:214" data-name="Paragraph">
+                    <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[20px] left-0 text-[16px] text-[rgba(0,0,0,0.5)] top-[8px] whitespace-nowrap" data-node-id="3762:215">
+                      Minimum on all sides
+                    </p>
+                  </div>
+                </div>
+                <div className="absolute h-[84px] left-[472.41px] top-[0.29px] w-[174px]" data-node-id="3762:216" data-name="Container">
+                  <div className="absolute h-[16px] left-0 top-[-0.29px] w-[298.664px]" data-node-id="3762:217" data-name="Paragraph">
+                    <p className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[16px] left-0 text-[14px] text-[rgba(0,0,0,0.4)] top-0 uppercase whitespace-nowrap" data-node-id="3762:218">
+                      Minimum Size
+                    </p>
+                  </div>
+                  <div className="absolute h-[40px] left-0 top-[16px] w-[174px]" data-node-id="3762:219" data-name="Paragraph">
+                    <p className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[32px] left-0 text-[#0a0a0a] text-[26px] top-[10px] whitespace-nowrap" data-node-id="3762:220">
+                      32px / 15mm
+                    </p>
+                  </div>
+                  <div className="absolute h-[28px] left-0 top-[55.71px] w-[298.664px]" data-node-id="3762:221" data-name="Paragraph">
+                    <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[20px] left-0 text-[16px] text-[rgba(0,0,0,0.5)] top-[8px] whitespace-nowrap" data-node-id="3762:222">
+                      Digital / Print
+                    </p>
+                  </div>
+                </div>
+                <div className="absolute h-[84px] left-[788.41px] top-[0.29px] w-[172px]" data-node-id="3762:223" data-name="Container">
+                  <div className="absolute h-[16px] left-0 top-0 w-[65px]" data-node-id="3762:224" data-name="Paragraph">
+                    <p className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[16px] left-[-0.08px] text-[14px] text-[rgba(0,0,0,0.4)] top-[-0.29px] uppercase whitespace-nowrap" data-node-id="3762:225">
+                      Format
+                    </p>
+                  </div>
+                  <div className="absolute h-[40px] left-0 top-[16px] w-[141px]" data-node-id="3762:226" data-name="Paragraph">
+                    <p className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[32px] left-[-0.08px] text-[#0a0a0a] text-[26px] top-[10px] whitespace-nowrap" data-node-id="3762:227">
+                      SVG, PNG
+                    </p>
+                  </div>
+                  <div className="absolute h-[28px] left-0 top-[56px] w-[172px]" data-node-id="3762:228" data-name="Paragraph">
+                    <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[20px] left-[-0.08px] text-[16px] text-[rgba(0,0,0,0.5)] top-[7.71px] whitespace-nowrap" data-node-id="3762:229">
+                      Preserve aspect ratio
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="absolute contents left-[200.21px] top-[3709.06px]" data-node-id="3762:230">
+            <p className="[word-break:break-word] absolute font-['Manrope:Bold'] font-bold h-[40.512px] leading-[40px] left-[200.21px] opacity-39 text-[#0a0a0a] text-[36px] top-[3709.06px] w-[250px]" data-node-id="3762:231">
+              What to avoid
+            </p>
+            <div className="-translate-x-1/2 absolute contents left-[calc(50%+0.71px)] top-[3808.78px]" data-node-id="3762:232">
+              <div className="-translate-x-1/2 absolute contents left-[calc(50%+0.71px)] top-[3808.78px]" data-node-id="3762:233">
+                <div className="absolute contents left-[200.66px] top-[3808.78px]" data-node-id="3762:234">
+                  <div className="absolute bg-white border-[#e2e2e2] border-[1.187px] border-solid h-[214.239px] left-[200.66px] rounded-[28.492px] top-[3808.78px] w-[292.321px]" data-node-id="3762:235" />
+                  <div className="absolute flex inset-[38.66%_67.85%_61.03%_18.89%] items-center justify-center" data-node-id="3762:236" style={{ containerType: "size" }}>
+                    <div className="flex-none h-[hypot(8.23302cqw,100cqh)] skew-x-25 w-[91.767cqw]">
+                      <div className="relative size-full" data-name="Main">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMain1} />
+                      </div>
+                    </div>
+                  </div>
+                  <div className="absolute flex h-[144.804px] items-center justify-center left-[204.75px] top-[3870px] w-[287.479px]" data-node-id="3762:239">
+                    <div className="flex-none rotate-[153.27deg] skew-x-[-0.58deg]">
+                      <div className="h-0 relative w-[321.889px]">
+                        <div className="absolute inset-[-1.19px_0_0_0]">
+                          <img alt="" className="block max-w-none size-full" src={imgLine1120} />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="absolute h-0 left-[200.66px] top-[3870.62px] w-[292.321px]" data-node-id="3762:240">
+                    <div className="absolute inset-[-1.19px_0_0_0]">
+                      <img alt="" className="block max-w-none size-full" src={imgLine1119} />
+                    </div>
+                  </div>
+                  <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Manrope:Medium'] font-medium h-[25.32px] justify-center leading-[0] left-[346.45px] text-[#6f6f6f] text-[18.995px] text-center top-[3839.3px] w-[72.934px]" data-node-id="3762:241">
+                    <p className="leading-[normal]">Distort</p>
+                  </div>
+                </div>
+                <div className="absolute contents left-[534.05px] top-[3808.78px]" data-node-id="3762:242">
+                  <div className="absolute bg-white border-[#e2e2e2] border-[1.187px] border-solid h-[214.239px] left-[534.05px] rounded-[28.492px] top-[3808.78px] w-[292.321px]" data-node-id="3762:243" />
+                  <div className="absolute h-0 left-[534.05px] top-[3870.62px] w-[292.321px]" data-node-id="3762:244">
+                    <div className="absolute inset-[-1.19px_0_0_0]">
+                      <img alt="" className="block max-w-none size-full" src={imgLine1119} />
+                    </div>
+                  </div>
+                  <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Manrope:Medium'] font-medium h-[25.32px] justify-center leading-[0] left-[680.72px] text-[#6f6f6f] text-[18.995px] text-center top-[3839.3px] w-[77px]" data-node-id="3762:245">
+                    <p className="leading-[normal]">Miscolor</p>
+                  </div>
+                  <div className="absolute inset-[38.66%_43.86%_61%_43.97%]" data-node-id="3762:246" data-name="Main">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMain2} />
+                  </div>
+                  <div className="absolute flex h-[144.804px] items-center justify-center left-[538.67px] top-[3870px] w-[287.479px]" data-node-id="3762:249">
+                    <div className="flex-none rotate-[153.27deg] skew-x-[-0.58deg]">
+                      <div className="h-0 relative w-[321.889px]">
+                        <div className="absolute inset-[-1.19px_0_0_0]">
+                          <img alt="" className="block max-w-none size-full" src={imgLine1120} />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="absolute contents left-[867.44px] top-[3808.78px]" data-node-id="3762:250">
+                  <div className="absolute bg-white border-[#e2e2e2] border-[1.187px] border-solid h-[214.239px] left-[867.44px] rounded-[28.492px] top-[3808.78px] w-[292.321px]" data-node-id="3762:251" />
+                  <div className="absolute h-0 left-[867.44px] top-[3870.62px] w-[292.321px]" data-node-id="3762:252">
+                    <div className="absolute inset-[-1.19px_0_0_0]">
+                      <img alt="" className="block max-w-none size-full" src={imgLine1119} />
+                    </div>
+                  </div>
+                  <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Manrope:Medium'] font-medium h-[25.32px] justify-center leading-[0] left-[1013.8px] text-[#6f6f6f] text-[18.995px] text-center top-[3839.3px] w-[112px]" data-node-id="3762:253">
+                    <p className="leading-[normal]">Dropshadow</p>
+                  </div>
+                  <div className="absolute inset-[38.66%_19.33%_61%_68.5%]" data-node-id="3762:254" data-name="Main">
+                    <div className="absolute inset-[-6.84%_-11.13%_-58.11%_-2.66%]">
+                      <img alt="" className="block max-w-none size-full" src={imgMain3} />
+                    </div>
+                  </div>
+                  <div className="absolute flex h-[144.804px] items-center justify-center left-[871.4px] top-[3870px] w-[287.479px]" data-node-id="3762:257">
+                    <div className="flex-none rotate-[153.27deg] skew-x-[-0.58deg]">
+                      <div className="h-0 relative w-[321.889px]">
+                        <div className="absolute inset-[-1.19px_0_0_0]">
+                          <img alt="" className="block max-w-none size-full" src={imgLine1120} />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="absolute contents left-[200.66px] top-[4578.51px]" data-node-id="3762:258">
+                  <div className="absolute bg-white border-[#e2e2e2] border-[1.187px] border-solid h-[214.239px] left-[200.66px] rounded-[28.492px] top-[4578.51px] w-[292.321px]" data-node-id="3762:259" />
+                  <div className="absolute h-0 left-[200.66px] top-[4640.36px] w-[292.321px]" data-node-id="3762:260">
+                    <div className="absolute inset-[-1.19px_0_0_0]">
+                      <img alt="" className="block max-w-none size-full" src={imgLine1119} />
+                    </div>
+                  </div>
+                  <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Manrope:Medium'] font-medium h-[25.32px] justify-center leading-[0] left-[347.33px] text-[#6f6f6f] text-[18.995px] text-center top-[4609.03px] w-[115px]" data-node-id="3762:261">
+                    <p className="leading-[normal]">Disassemble</p>
+                  </div>
+                  <div className="absolute inset-[46.28%_68.4%_53.35%_19.44%]" data-node-id="3762:262" data-name="Main">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMain4} />
+                  </div>
+                  <div className="absolute flex h-[144.804px] items-center justify-center left-[205.14px] top-[4639.73px] w-[287.479px]" data-node-id="3762:265">
+                    <div className="flex-none rotate-[153.27deg] skew-x-[-0.58deg]">
+                      <div className="h-0 relative w-[321.889px]">
+                        <div className="absolute inset-[-1.19px_0_0_0]">
+                          <img alt="" className="block max-w-none size-full" src={imgLine1120} />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="absolute contents left-[200.66px] top-[4065.36px]" data-node-id="3762:266">
+                  <div className="absolute bg-white border-[#e2e2e2] border-[1.187px] border-solid h-[214.239px] left-[200.66px] rounded-[28.492px] top-[4065.36px] w-[292.321px]" data-node-id="3762:267" />
+                  <div className="absolute h-0 left-[200.66px] top-[4127.2px] w-[292.321px]" data-node-id="3762:268">
+                    <div className="absolute inset-[-1.19px_0_0_0]">
+                      <img alt="" className="block max-w-none size-full" src={imgLine1119} />
+                    </div>
+                  </div>
+                  <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Manrope:Medium'] font-medium h-[25.32px] justify-center leading-[0] left-[347.15px] text-[#6f6f6f] text-[18.995px] text-center top-[4095.88px] w-[117px]" data-node-id="3762:269">
+                    <p className="leading-[normal]">Low contrast</p>
+                  </div>
+                  <div className="absolute inset-[41.18%_68.4%_58.47%_19.44%]" data-node-id="3762:270" data-name="Main">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMain5} />
+                  </div>
+                  <div className="absolute flex h-[144.804px] items-center justify-center left-[204.75px] top-[4126.28px] w-[287.479px]" data-node-id="3762:273">
+                    <div className="flex-none rotate-[153.27deg] skew-x-[-0.58deg]">
+                      <div className="h-0 relative w-[321.889px]">
+                        <div className="absolute inset-[-1.19px_0_0_0]">
+                          <img alt="" className="block max-w-none size-full" src={imgLine1120} />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="absolute contents left-[534.05px] top-[4065.36px]" data-node-id="3762:274">
+                  <div className="absolute bg-white border-[#e2e2e2] border-[1.187px] border-solid h-[214.239px] left-[534.05px] rounded-[28.492px] top-[4065.36px] w-[292.321px]" data-node-id="3762:275" />
+                  <div className="absolute h-0 left-[534.05px] top-[4127.2px] w-[292.321px]" data-node-id="3762:276">
+                    <div className="absolute inset-[-1.19px_0_0_0]">
+                      <img alt="" className="block max-w-none size-full" src={imgLine1119} />
+                    </div>
+                  </div>
+                  <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Manrope:Medium'] font-medium h-[25.32px] justify-center leading-[0] left-[680.22px] text-[#6f6f6f] text-[18.995px] text-center top-[4095.88px] w-[97.945px]" data-node-id="3762:277">
+                    <p className="leading-[normal]">Rearrange</p>
+                  </div>
+                  <div className="absolute contents inset-[41.18%_43.82%_58.47%_43.92%]" data-node-id="3762:278" data-name="Main">
+                    <div className="absolute inset-[41.18%_43.82%_58.47%_43.92%]" data-node-id="3762:279">
+                      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgGroup2147231776} />
+                    </div>
+                  </div>
+                  <div className="absolute flex h-[144.804px] items-center justify-center left-[538.67px] top-[4126.28px] w-[287.479px]" data-node-id="3762:282">
+                    <div className="flex-none rotate-[153.27deg] skew-x-[-0.58deg]">
+                      <div className="h-0 relative w-[321.889px]">
+                        <div className="absolute inset-[-1.19px_0_0_0]">
+                          <img alt="" className="block max-w-none size-full" src={imgLine1120} />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="absolute contents left-[867.44px] top-[4065.36px]" data-node-id="3762:283">
+                  <div className="absolute bg-white border-[#e2e2e2] border-[1.187px] border-solid h-[214.239px] left-[867.44px] rounded-[28.492px] top-[4065.36px] w-[292.321px]" data-node-id="3762:284" />
+                  <div className="absolute h-0 left-[867.44px] top-[4127.2px] w-[292.321px]" data-node-id="3762:285">
+                    <div className="absolute inset-[-1.19px_0_0_0]">
+                      <img alt="" className="block max-w-none size-full" src={imgLine1119} />
+                    </div>
+                  </div>
+                  <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Manrope:Medium'] font-medium h-[25.32px] justify-center leading-[0] left-[1014.05px] text-[#6f6f6f] text-[18.995px] text-center top-[4095.88px] w-[103px]" data-node-id="3762:286">
+                    <p className="leading-[normal]">Add Effects</p>
+                  </div>
+                  <div className="absolute inset-[41.18%_19.33%_58.47%_68.5%]" data-node-id="3762:287" data-name="Main">
+                    <div className="absolute inset-[-11.39%_-2.42%]">
+                      <img alt="" className="block max-w-none size-full" src={imgMain6} />
+                    </div>
+                  </div>
+                  <div className="absolute flex h-[144.804px] items-center justify-center left-[871.4px] top-[4126.28px] w-[287.479px]" data-node-id="3762:290">
+                    <div className="flex-none rotate-[153.27deg] skew-x-[-0.58deg]">
+                      <div className="h-0 relative w-[321.889px]">
+                        <div className="absolute inset-[-1.19px_0_0_0]">
+                          <img alt="" className="block max-w-none size-full" src={imgLine1120} />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="absolute contents left-[534.05px] top-[4578.51px]" data-node-id="3762:291">
+                  <div className="absolute bg-white border-[#e2e2e2] border-[1.187px] border-solid h-[214.239px] left-[534.05px] rounded-[28.492px] top-[4578.51px] w-[292.321px]" data-node-id="3762:292" />
+                  <div className="absolute h-0 left-[534.05px] top-[4640.36px] w-[292.321px]" data-node-id="3762:293">
+                    <div className="absolute inset-[-1.19px_0_0_0]">
+                      <img alt="" className="block max-w-none size-full" src={imgLine1119} />
+                    </div>
+                  </div>
+                  <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Manrope:Medium'] font-medium h-[25.32px] justify-center leading-[0] left-[680.47px] text-[#6f6f6f] text-[18.995px] text-center top-[4609.03px] w-[97.445px]" data-node-id="3762:294">
+                    <p className="leading-[normal]">Stretch</p>
+                  </div>
+                  <div className="absolute inset-[46.18%_43.86%_53.35%_43.97%]" data-node-id="3762:295" data-name="Main">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMain7} />
+                  </div>
+                  <div className="absolute flex h-[144.804px] items-center justify-center left-[538.53px] top-[4639.44px] w-[287.479px]" data-node-id="3762:298">
+                    <div className="flex-none rotate-[153.27deg] skew-x-[-0.58deg]">
+                      <div className="h-0 relative w-[321.889px]">
+                        <div className="absolute inset-[-1.19px_0_0_0]">
+                          <img alt="" className="block max-w-none size-full" src={imgLine1120} />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="absolute contents left-[200.66px] top-[4321.94px]" data-node-id="3762:299">
+                  <div className="absolute bg-white border-[#e2e2e2] border-[1.187px] border-solid h-[214.239px] left-[200.66px] rounded-[28.492px] top-[4321.94px] w-[292.321px]" data-node-id="3762:300" />
+                  <div className="absolute h-0 left-[200.66px] top-[4383.78px] w-[292.321px]" data-node-id="3762:301">
+                    <div className="absolute inset-[-1.19px_0_0_0]">
+                      <img alt="" className="block max-w-none size-full" src={imgLine1119} />
+                    </div>
+                  </div>
+                  <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Manrope:Medium'] font-medium h-[25.32px] justify-center leading-[0] left-[347.26px] text-[#6f6f6f] text-[18.995px] text-center top-[4352.45px] w-[71.309px]" data-node-id="3762:302">
+                    <p className="leading-[normal]">Outline</p>
+                  </div>
+                  <div className="absolute inset-[43.71%_68.4%_55.94%_19.44%]" data-node-id="3762:303" data-name="Main">
+                    <div className="absolute inset-[-1.22%_-1.81%_0_0]">
+                      <img alt="" className="block max-w-none size-full" src={imgMain8} />
+                    </div>
+                  </div>
+                  <div className="absolute flex h-[144.804px] items-center justify-center left-[204.75px] top-[4382.56px] w-[287.479px]" data-node-id="3762:306">
+                    <div className="flex-none rotate-[153.27deg] skew-x-[-0.58deg]">
+                      <div className="h-0 relative w-[321.889px]">
+                        <div className="absolute inset-[-1.19px_0_0_0]">
+                          <img alt="" className="block max-w-none size-full" src={imgLine1120} />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="absolute contents left-[534.05px] top-[4321.94px]" data-node-id="3762:307">
+                  <div className="absolute bg-white border-[#e2e2e2] border-[1.187px] border-solid h-[214.239px] left-[534.05px] rounded-[28.492px] top-[4321.94px] w-[292.321px]" data-node-id="3762:308" />
+                  <div className="absolute h-0 left-[534.05px] top-[4383.78px] w-[292.321px]" data-node-id="3762:309">
+                    <div className="absolute inset-[-1.19px_0_0_0]">
+                      <img alt="" className="block max-w-none size-full" src={imgLine1119} />
+                    </div>
+                  </div>
+                  <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Manrope:Medium'] font-medium h-[25.32px] justify-center leading-[0] left-[680.97px] text-[#6f6f6f] text-[18.995px] text-center top-[4352.45px] w-[125px]" data-node-id="3762:310">
+                    <p className="leading-[normal]">No Extra copy</p>
+                  </div>
+                  <div className="absolute contents inset-[43.64%_43.86%_55.83%_43.97%]" data-node-id="3762:311">
+                    <div className="absolute inset-[43.64%_43.86%_56.01%_43.97%]" data-node-id="3762:312" data-name="Main">
+                      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMain9} />
+                    </div>
+                    <div className="[word-break:break-word] absolute flex flex-col font-['Geist:Medium'] inset-[44.04%_43.86%_55.83%_43.97%] justify-center leading-[0] not-italic text-[#6f6f6f] text-[14px] text-center" data-node-id="3762:315">
+                      <p className="leading-[normal]">Private Limited</p>
+                    </div>
+                  </div>
+                  <div className="absolute flex h-[144.804px] items-center justify-center left-[538.67px] top-[4382.56px] w-[287.479px]" data-node-id="3762:316">
+                    <div className="flex-none rotate-[153.27deg] skew-x-[-0.58deg]">
+                      <div className="h-0 relative w-[321.889px]">
+                        <div className="absolute inset-[-1.19px_0_0_0]">
+                          <img alt="" className="block max-w-none size-full" src={imgLine1120} />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="absolute contents left-[867.44px] top-[4321.94px]" data-node-id="3762:317">
+                  <div className="absolute bg-white border-[#e2e2e2] border-[1.187px] border-solid h-[214.239px] left-[867.44px] rounded-[28.492px] top-[4321.94px] w-[292.321px]" data-node-id="3762:318" />
+                  <div className="absolute h-0 left-[867.44px] top-[4383.78px] w-[292.321px]" data-node-id="3762:319">
+                    <div className="absolute inset-[-1.19px_0_0_0]">
+                      <img alt="" className="block max-w-none size-full" src={imgLine1119} />
+                    </div>
+                  </div>
+                  <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Manrope:Medium'] font-medium h-[25.32px] justify-center leading-[0] left-[1014.29px] text-[#6f6f6f] text-[18.995px] text-center top-[4352.45px] w-[37px]" data-node-id="3762:320">
+                    <p className="leading-[normal]">Blur</p>
+                  </div>
+                  <div className="absolute inset-[43.71%_19.33%_55.94%_68.5%]" data-node-id="3762:321" data-name="Main">
+                    <div className="absolute inset-[-11.68%_-2.48%]">
+                      <img alt="" className="block max-w-none size-full" src={imgMain10} />
+                    </div>
+                  </div>
+                  <div className="absolute flex h-[144.804px] items-center justify-center left-[871.4px] top-[4382.56px] w-[287.479px]" data-node-id="3762:324">
+                    <div className="flex-none rotate-[153.27deg] skew-x-[-0.58deg]">
+                      <div className="h-0 relative w-[321.889px]">
+                        <div className="absolute inset-[-1.19px_0_0_0]">
+                          <img alt="" className="block max-w-none size-full" src={imgLine1120} />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="absolute contents left-[867.44px] top-[4578.51px]" data-node-id="3762:325">
+                  <div className="absolute bg-white border-[#e2e2e2] border-[1.187px] border-solid h-[214.239px] left-[867.44px] rounded-[28.492px] top-[4578.51px] w-[292.321px]" data-node-id="3762:326" />
+                  <div className="absolute h-0 left-[867.44px] top-[4640.36px] w-[292.321px]" data-node-id="3762:327">
+                    <div className="absolute inset-[-1.19px_0_0_0]">
+                      <img alt="" className="block max-w-none size-full" src={imgLine1119} />
+                    </div>
+                  </div>
+                  <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Manrope:Medium'] font-medium h-[25.32px] justify-center leading-[0] left-[1013.92px] text-[#6f6f6f] text-[18.995px] text-center top-[4609.03px] w-[85.168px]" data-node-id="3762:328">
+                    <p className="leading-[normal]">Rotate</p>
+                  </div>
+                  <div className="absolute flex inset-[46.09%_19.2%_53.25%_68.36%] items-center justify-center" data-node-id="3762:329" style={{ containerType: "size" }}>
+                    <div className="flex-none h-[hypot(4.0679cqw,51.5217cqh)] rotate-[-11.3deg] w-[hypot(95.9321cqw,-48.4783cqh)]">
+                      <div className="relative size-full" data-name="Main">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMain11} />
+                      </div>
+                    </div>
+                  </div>
+                  <div className="absolute flex h-[144.804px] items-center justify-center left-[871.92px] top-[4639.14px] w-[287.479px]" data-node-id="3762:332">
+                    <div className="flex-none rotate-[153.27deg] skew-x-[-0.58deg]">
+                      <div className="h-0 relative w-[321.889px]">
+                        <div className="absolute inset-[-1.19px_0_0_0]">
+                          <img alt="" className="block max-w-none size-full" src={imgLine1120} />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="absolute contents left-[200.21px] top-[4920.75px]" data-node-id="3762:333">
+          <div className="absolute contents left-[200.21px] top-[4920.75px]" data-node-id="3762:334">
+            <p className="[word-break:break-word] absolute font-['Metropolis:Bold'] leading-[0] left-[200.21px] not-italic text-[32px] text-[rgba(0,0,0,0.8)] top-[4920.75px] uppercase whitespace-nowrap" data-node-id="3762:335">
+              <span className="font-['Manrope:ExtraBold'] font-extrabold leading-[16px]">{`04 — `}</span>
+              <span className="capitalize font-['Manrope:ExtraBold'] font-extrabold leading-[16px]">Cars24 and partner lockups</span>
+            </p>
+            <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[40px] left-[200.21px] text-[#0a0a0a] text-[28px] top-[4963.75px] whitespace-pre" data-node-id="3762:336">{`Vehicle info on left and  partner logo on right`}</p>
+            <div className="absolute h-[450.693px] left-[200.21px] top-[4981.39px] w-[960px]" data-node-id="3762:337" data-name="Container (margin)">
+              <div className="absolute bg-white h-[381px] left-0 overflow-clip shadow-[0px_0px_0px_1px_rgba(0,0,0,0.03)] top-[86.36px] w-[960px]" data-node-id="3762:338" data-name="Container">
+                <div className="absolute h-[320px] left-0 top-0 w-[960px]" data-node-id="3762:339" data-name="Container">
+                  <div className="absolute h-[320px] left-0 opacity-3 top-0 w-[960px]" data-node-id="3762:340" data-name="Container">
+                    <div className="absolute h-[320px] left-0 top-0 w-[960px]" data-node-id="3762:341" data-name="Icon">
+                      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcon} />
+                    </div>
+                  </div>
+                </div>
+                <div className="absolute bg-[rgba(0,0,0,0.01)] border-[rgba(0,0,0,0.05)] border-solid border-t h-[61px] left-0 top-[320px] w-[960px]" data-node-id="3762:343" data-name="Container">
+                  <div className="absolute h-[20px] left-[32px] top-[20px] w-[896px]" data-node-id="3762:344" data-name="Paragraph">
+                    <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[20px] left-0 text-[18px] text-[rgba(0,0,0,0.5)] top-0 whitespace-nowrap" data-node-id="3762:345">
+                      Vehicle info with Cars24 line
+                    </p>
+                  </div>
+                </div>
+                <div className="absolute contents inset-[27.25%_29.77%_41.9%_29.77%]" data-node-id="3762:346">
+                  <div className="absolute inset-[27.25%_29.77%_51.1%_29.77%]" data-node-id="3762:347" data-name="Main">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMain12} />
+                  </div>
+                  <p className="[word-break:break-word] absolute font-['Geist:Bold'] inset-[48.13%_29.77%_41.9%_44.02%] leading-[0] not-italic text-[0px] text-black text-right tracking-[0.4916px] uppercase" data-node-id="3762:350">
+                    <span className="font-['Geist:Regular'] leading-[37.618px] text-[24.264px]">{`a `}</span>
+                    <span className="capitalize font-['Geist:Regular'] leading-[37.618px] text-[24.264px]">Cars24 company</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div className="absolute h-[133.689px] left-[200.21px] top-[5432.09px] w-[960px]" data-node-id="3762:351" data-name="Container (margin)" />
+          </div>
+          <div className="absolute bg-white h-[381px] left-[200.21px] overflow-clip shadow-[0px_0px_0px_1px_rgba(0,0,0,0.03)] top-[5498.93px] w-[960px]" data-node-id="3762:352" data-name="Container">
+            <div className="absolute bg-[rgba(0,0,0,0.01)] border-[rgba(0,0,0,0.05)] border-solid border-t h-[61px] left-0 top-[320px] w-[960px]" data-node-id="3762:353" data-name="Container">
+              <div className="absolute h-[20px] left-[32px] top-[20px] w-[896px]" data-node-id="3762:354" data-name="Paragraph">
+                <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[20px] left-0 text-[18px] text-[rgba(0,0,0,0.5)] top-0 whitespace-nowrap" data-node-id="3762:355">
+                  Vehicle info with Partner logo
+                </p>
+              </div>
+            </div>
+            <div className="-translate-x-1/2 absolute contents left-1/2 top-0" data-node-id="3762:356">
+              <div className="absolute h-[320px] left-0 top-0 w-[960px]" data-node-id="3762:357" data-name="Container">
+                <div className="absolute h-[320px] left-0 opacity-3 top-0 w-[960px]" data-node-id="3762:358" data-name="Container">
+                  <div className="absolute h-[320px] left-0 top-0 w-[960px]" data-node-id="3762:359" data-name="Icon">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcon} />
+                  </div>
+                </div>
+              </div>
+              <div className="absolute contents left-[135.25px] top-[134.21px]" data-node-id="3762:361">
+                <div className="-translate-x-1/2 absolute contents left-1/2 top-[134.21px]" data-node-id="3762:362">
+                  <div className="absolute inset-[35.22%_60.6%_51.24%_14.09%]" data-node-id="3762:363" data-name="Main">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMain13} />
+                  </div>
+                  <div className="absolute contents left-[456.43px] top-[134.21px]" data-node-id="3762:366">
+                    <div className="absolute h-[50.834px] left-[456.43px] top-[134.21px] w-[368.322px]" data-node-id="3762:367">
+                      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgGroup28} />
+                    </div>
+                  </div>
+                  <div className="absolute h-[51.585px] left-[417.53px] top-[134.21px] w-0" data-node-id="3762:383">
+                    <div className="absolute inset-[0_-0.72px]">
+                      <img alt="" className="block max-w-none size-full" src={imgVector2} />
+                    </div>
+                  </div>
+                </div>
+                <div className="absolute inset-[47.07%_14.09%_52.93%_14.09%]" data-node-id="3762:384">
+                  <div className="absolute inset-[-0.72px_0_0_0]">
+                    <img alt="" className="block max-w-none size-full" src={imgLine1164} />
+                  </div>
+                </div>
+                <div className="absolute inset-[48.76%_14.09%_51.24%_14.09%]" data-node-id="3762:385">
+                  <div className="absolute inset-[-0.72px_0_0_0]">
+                    <img alt="" className="block max-w-none size-full" src={imgLine1164} />
+                  </div>
+                </div>
+                <div className="absolute inset-[36.77%_14.09%_63.23%_14.09%]" data-node-id="3762:386">
+                  <div className="absolute inset-[-0.72px_0_0_0]">
+                    <img alt="" className="block max-w-none size-full" src={imgLine1165} />
+                  </div>
+                </div>
+                <div className="absolute inset-[35.22%_14.09%_64.78%_14.09%]" data-node-id="3762:387">
+                  <div className="absolute inset-[-0.72px_0_0_0]">
+                    <img alt="" className="block max-w-none size-full" src={imgLine1165} />
+                  </div>
+                </div>
+                <div className="absolute flex inset-[37.91%_56.55%_54.07%_39.4%] items-center justify-center" data-node-id="3762:388" style={{ containerType: "size" }}>
+                  <div className="flex-none h-[100cqw] rotate-90 w-[100cqh]">
+                    <div className="relative size-full" data-name="Vector">
+                      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector} />
+                    </div>
+                  </div>
+                </div>
+                <div className="absolute flex inset-[37.91%_52.46%_54.07%_43.49%] items-center justify-center" data-node-id="3762:389" style={{ containerType: "size" }}>
+                  <div className="flex-none h-[100cqw] rotate-90 w-[100cqh]">
+                    <div className="relative size-full" data-name="Vector">
+                      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector} />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="absolute contents left-[200px] top-[1257.25px]" data-node-id="3762:390">
+          <div className="[word-break:break-word] absolute contents left-[200.21px] top-[1257.25px] whitespace-nowrap" data-node-id="3762:391">
+            <p className="absolute font-['Manrope:ExtraBold'] font-extrabold leading-[16px] left-[200.21px] text-[32px] text-[rgba(0,0,0,0.8)] top-[1257.25px] uppercase" data-node-id="3762:392">
+              02 — Logo
+            </p>
+            <p className="absolute font-['Manrope:Regular'] font-normal leading-[40px] left-[200.21px] text-[#0a0a0a] text-[28px] top-[1300.25px]" data-node-id="3762:393">
+              Primary Mark
+            </p>
+          </div>
+          <div className="absolute contents left-[200px] top-[1404.42px]" data-node-id="3762:394">
+            <div className="absolute contents left-[200.21px] top-[2647.54px]" data-node-id="3762:395">
+              <div className="absolute h-[186.574px] left-[200.21px] top-[2647.54px] w-[960px]" data-node-id="3762:396" data-name="Container">
+                <div className="absolute h-[20px] left-0 top-[43.65px] w-[960px]" data-node-id="3762:397" data-name="Heading 3">
+                  <p className="[word-break:break-word] absolute font-['Manrope:Bold'] font-bold leading-[20px] left-0 text-[16px] text-[rgba(0,0,0,0.7)] top-0 uppercase whitespace-nowrap" data-node-id="3762:398">
+                    Usage Principles
+                  </p>
+                </div>
+                <div className="absolute h-[115px] left-0 top-[63.65px] w-[960px]" data-node-id="3762:399" data-name="Container">
+                  <div className="absolute h-[25px] left-0 top-[16px] w-[960px]" data-node-id="3762:400" data-name="Paragraph" />
+                  <div className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal h-[37px] leading-[24.375px] left-0 text-[18px] text-[rgba(0,0,0,0.6)] top-[41px] w-[960px] whitespace-nowrap" data-node-id="3762:401" data-name="Paragraph">
+                    <p className="absolute left-0 top-[24.5px]" data-node-id="3762:402">
+                      Never distort, rotate, or modify the logo proportions
+                    </p>
+                    <p className="absolute left-0 top-[-12.5px]" data-node-id="3762:403">
+                      Always maintain adequate clear space around the logo equal to the height of the icon
+                    </p>
+                  </div>
+                  <div className="absolute h-[37px] left-0 top-[78px] w-[960px]" data-node-id="3762:404" data-name="Paragraph">
+                    <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[24.375px] left-0 text-[18px] text-[rgba(0,0,0,0.6)] top-[24.5px] whitespace-nowrap" data-node-id="3762:405">
+                      Minimum display height: 32px for digital applications, 15mm for print
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="absolute h-[806px] left-[200px] top-[1404.42px] w-[960px]" data-node-id="3762:406" data-name="Container">
+              <div className="absolute bg-white h-[381px] left-[0.21px] overflow-clip shadow-[0px_0px_37.5px_4px_rgba(0,0,0,0.03)] top-[-0.18px] w-[960px]" data-node-id="3762:407" data-name="Container">
+                <div className="-translate-x-1/2 absolute h-[320px] left-1/2 top-0 w-[960px]" data-node-id="3762:408" data-name="Container">
+                  <div className="absolute inset-[37.11%_29.77%_37.11%_29.76%]" data-node-id="3762:409" data-name="Main">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMain12} />
+                  </div>
+                </div>
+                <div className="absolute bg-[rgba(0,0,0,0.01)] border-[rgba(0,0,0,0.15)] border-solid border-t h-[61px] left-0 top-[320px] w-[960px]" data-node-id="3762:412" data-name="Container">
+                  <div className="absolute h-[20px] left-[32px] top-[20px] w-[896px]" data-node-id="3762:413" data-name="Paragraph">
+                    <p className="[word-break:break-word] absolute font-['Manrope:Medium'] font-medium leading-[20px] left-0 text-[18px] text-[rgba(0,0,0,0.85)] top-0 whitespace-nowrap" data-node-id="3762:414">
+                      Standard configuration on light background
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div className="absolute h-[429px] left-[0.21px] top-[380.82px] w-[960px]" data-node-id="3762:415" data-name="Container (margin)">
+                <div className="absolute bg-[#181818] h-[381px] left-0 overflow-clip shadow-[0px_0px_0px_1px_rgba(0,0,0,0.03)] top-[48px] w-[960px]" data-node-id="3762:416" data-name="Container">
+                  <div className="absolute h-[320px] left-0 top-0 w-[960px]" data-node-id="3762:417" data-name="Container">
+                    <div className="absolute inset-[37.11%_29.77%_37.11%_29.76%]" data-node-id="3762:418" data-name="Main">
+                      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMain14} />
+                    </div>
+                  </div>
+                  <div className="absolute bg-[rgba(255,255,255,0.02)] border-[rgba(255,255,255,0.15)] border-solid border-t h-[61px] left-0 top-[320px] w-[960px]" data-node-id="3762:421" data-name="Container">
+                    <div className="absolute h-[20px] left-[32px] top-[20px] w-[896px]" data-node-id="3762:422" data-name="Paragraph">
+                      <p className="[word-break:break-word] absolute font-['Manrope:Medium'] font-medium leading-[20px] left-0 text-[18px] text-[rgba(255,255,255,0.85)] top-0 whitespace-nowrap" data-node-id="3762:423">
+                        Standard configuration on dark background
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="absolute h-[437.378px] left-[200.21px] top-[2210.17px] w-[960px]" data-node-id="3762:424" data-name="Container (margin)">
+              <div className="absolute bg-[var(--carsinfo\/300-✦,#13c2c2)] h-[381px] left-0 overflow-clip shadow-[0px_0px_0px_1px_rgba(0,0,0,0.03)] top-[52.03px] w-[960px]" data-node-id="3762:425" data-name="Container">
+                <div className="absolute h-[320px] left-0 top-0 w-[960px]" data-node-id="3762:426" data-name="Container">
+                  <div className="absolute inset-[37.11%_29.77%_37.11%_29.76%]" data-node-id="3762:427" data-name="Main">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMain15} />
+                  </div>
+                </div>
+                <div className="absolute bg-[rgba(255,255,255,0.02)] border-[rgba(255,255,255,0.15)] border-solid border-t h-[61px] left-0 top-[320px] w-[960px]" data-node-id="3762:430" data-name="Container">
+                  <div className="absolute h-[20px] left-[32px] top-[20px] w-[896px]" data-node-id="3762:431" data-name="Paragraph">
+                    <p className="[word-break:break-word] absolute font-['Manrope:Medium'] font-medium leading-[20px] left-0 text-[18px] text-[rgba(255,255,255,0.85)] top-0 whitespace-nowrap" data-node-id="3762:432">
+                      Standard configuration on brand Green background
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="absolute contents left-[200.21px] top-[600.77px]" data-node-id="3762:433">
+          <div className="absolute bg-white h-[381px] left-[200.21px] overflow-clip shadow-[0px_0px_37.5px_4px_rgba(0,0,0,0.03)] top-[748.25px] w-[960px]" data-node-id="3762:434" data-name="Container">
+            <div className="-translate-x-1/2 absolute h-[320px] left-1/2 top-0 w-[960px]" data-node-id="3762:435" data-name="Container">
+              <div className="absolute inset-[36.07%_34.05%_42.73%_34.05%]" data-node-id="3762:436" data-name="Main">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMain16} />
+              </div>
+              <div className="absolute contents left-[326.49px] top-[256.78px]" data-node-id="3762:438">
+                <div className="-translate-x-1/2 absolute contents left-[calc(50%-6.75px)] top-[256.78px]" data-node-id="3762:439">
+                  <div className="absolute h-[18.594px] left-[326.49px] top-[256.78px] w-[119.35px]" data-node-id="3762:440">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgGroup2147231762} />
+                  </div>
+                  <div className="absolute h-[17.774px] left-[570.2px] top-[257.51px] w-[49.809px]" data-node-id="3762:443">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgGroup2147231760} />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="absolute bg-[rgba(0,0,0,0.01)] border-[rgba(0,0,0,0.15)] border-solid border-t h-[61px] left-0 top-[320px] w-[960px]" data-node-id="3762:446" data-name="Container">
+              <div className="absolute h-[20px] left-[32px] top-[20px] w-[896px]" data-node-id="3762:447" data-name="Paragraph">
+                <p className="[word-break:break-word] absolute font-['Manrope:Medium'] font-medium leading-[20px] left-0 text-[18px] text-[rgba(0,0,0,0.85)] top-0 w-[545.713px]" data-node-id="3762:448">
+                  Write it the way the logo does: One word.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div className="[word-break:break-word] absolute contents left-[200.21px] top-[600.77px]" data-node-id="3762:449">
+            <p className="absolute font-['Manrope:Regular'] font-normal leading-[40px] left-[200.21px] text-[#0a0a0a] text-[28px] top-[643.77px] w-[753.93px]" data-node-id="3762:450">
+              How we write the name
+            </p>
+            <p className="absolute font-['Manrope:ExtraBold'] font-extrabold leading-[16px] left-[200.21px] text-[32px] text-[rgba(0,0,0,0.8)] top-[600.77px] uppercase whitespace-nowrap" data-node-id="3762:451">
+              01 — ONE word
+            </p>
+          </div>
+        </div>
+        <div className="absolute contents left-[199.39px] top-[8422.24px]" data-node-id="3762:452">
+          <div className="[word-break:break-word] absolute h-[68.854px] left-[199.62px] top-[8422.24px] w-[960px] whitespace-nowrap" data-node-id="3762:453" data-name="Container">
+            <p className="absolute font-['Manrope:Bold'] font-bold leading-[16px] left-0 text-[32px] text-[rgba(0,0,0,0.8)] top-[11.55px] uppercase" data-node-id="3762:454">
+              06 — Typography
+            </p>
+            <p className="absolute font-['Manrope:Regular'] font-normal leading-[40px] left-0 text-[#0a0a0a] text-[28px] top-[48.55px]" data-node-id="3762:455">
+              Type System
+            </p>
+          </div>
+          <div className="absolute bg-white h-[1328px] left-[199.39px] overflow-clip shadow-[0px_0px_0px_1px_rgba(0,0,0,0.03)] top-[8587.85px] w-[960px]" data-node-id="3762:456" data-name="Container">
+            <div className="absolute border-[rgba(0,0,0,0.05)] border-b border-solid h-[116px] left-[0.23px] top-[0.34px] w-[960px]" data-node-id="3762:457" data-name="Container">
+              <div className="absolute h-[20px] left-[32px] top-[32px] w-[896px]" data-node-id="3762:458" data-name="Heading 3">
+                <p className="[word-break:break-word] absolute font-['Manrope:Bold'] font-bold leading-[20px] left-0 text-[15px] text-[rgba(0,0,0,0.7)] top-0 uppercase whitespace-nowrap" data-node-id="3762:459">
+                  Primary Typeface
+                </p>
+              </div>
+              <div className="absolute h-[31px] left-[32px] top-[52px] w-[896px]" data-node-id="3762:460" data-name="Paragraph">
+                <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[22.5px] left-0 text-[18px] text-[rgba(0,0,0,0.5)] top-[10px] whitespace-nowrap" data-node-id="3762:461">
+                  Manrope — For all brand communications
+                </p>
+              </div>
+            </div>
+            <div className="absolute contents left-[32.23px] top-[148.34px]" data-node-id="3762:462">
+              <div className="absolute h-[20px] left-[32.23px] top-[148.34px] w-[896px]" data-node-id="3762:463" data-name="Container">
+                <p className="[word-break:break-word] absolute font-['Manrope:Bold'] font-bold leading-[20px] left-0 text-[15px] text-[rgba(0,0,0,0.7)] top-[-2px] uppercase whitespace-nowrap" data-node-id="3762:464">
+                  Character Set
+                </p>
+              </div>
+              <div className="absolute h-[52px] left-[32.23px] top-[168.34px] w-[896px]" data-node-id="3762:465" data-name="Container">
+                <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[40px] left-0 text-[#0a0a0a] text-[36px] top-[12px] whitespace-nowrap" data-node-id="3762:466">
+                  ABCDEFGHIJKLMNOPQRSTUVWXYZ
+                </p>
+              </div>
+              <div className="absolute h-[52px] left-[32.23px] top-[220.34px] w-[896px]" data-node-id="3762:467" data-name="Container">
+                <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[40px] left-0 text-[#0a0a0a] text-[36px] top-[12px] whitespace-nowrap" data-node-id="3762:468">
+                  abcdefghijklmnopqrstuvwxyz
+                </p>
+              </div>
+              <div className="absolute h-[52px] left-[32.23px] top-[272.34px] w-[896px]" data-node-id="3762:469" data-name="Container">
+                <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[40px] left-0 text-[#0a0a0a] text-[36px] top-[12px] whitespace-nowrap" data-node-id="3762:470">{`1234567890 !@#$%&*()`}</p>
+              </div>
+            </div>
+            <div className="absolute contents left-[32px] top-[414.34px]" data-node-id="3762:471">
+              <div className="absolute h-[16px] left-[32.23px] top-[414.34px] w-[896px]" data-node-id="3762:472" data-name="Container">
+                <p className="[word-break:break-word] absolute font-['Manrope:Bold'] font-bold leading-[16px] left-0 text-[15px] text-[rgba(0,0,0,0.7)] top-[-2px] uppercase whitespace-nowrap" data-node-id="3762:473">
+                  Display / 60–72px
+                </p>
+              </div>
+              <div className="absolute h-[71px] left-[32px] top-[430.74px] w-[896px]" data-node-id="3762:474" data-name="Container">
+                <p className="[word-break:break-word] absolute font-['Manrope:ExtraBold'] font-extrabold leading-[75.6px] left-0 text-[#0a0a0a] text-[72px] top-[11.6px] tracking-[-1.8px] whitespace-nowrap" data-node-id="3762:475">
+                  The quick brown fox
+                </p>
+              </div>
+            </div>
+            <div className="absolute contents left-[32px] top-[591.74px]" data-node-id="3762:476">
+              <div className="absolute h-[13.134px] left-[32px] top-[591.74px] w-[246px]" data-node-id="3762:477" data-name="Container">
+                <p className="[word-break:break-word] absolute font-['Manrope:Bold'] font-bold leading-[16px] left-0 text-[15px] text-[rgba(0,0,0,0.7)] top-[-2px] uppercase whitespace-nowrap" data-node-id="3762:478">
+                  Headline / 40–48px
+                </p>
+              </div>
+              <div className="absolute h-[59.103px] left-[32px] top-[604.87px] w-[741px]" data-node-id="3762:479" data-name="Container">
+                <p className="[word-break:break-word] absolute font-['Manrope:Bold'] font-bold leading-[60px] left-0 text-[#0a0a0a] text-[48px] top-[14.87px] tracking-[-1.2px] whitespace-nowrap" data-node-id="3762:480">
+                  The quick brown fox jumps over
+                </p>
+              </div>
+            </div>
+            <div className="[word-break:break-word] absolute contents left-[32px] top-[753.97px]" data-node-id="3762:481">
+              <p className="absolute font-['Manrope:Bold'] font-bold leading-[16px] left-[32px] text-[15px] text-[rgba(0,0,0,0.7)] top-[753.97px] uppercase whitespace-nowrap" data-node-id="3762:482">
+                Subheadline / 24–32px
+              </p>
+              <p className="absolute font-['Manrope:SemiBold'] font-semibold h-[30.571px] leading-[41.25px] left-[32px] text-[#0a0a0a] text-[32px] top-[783.97px] tracking-[-0.75px] w-[672px]" data-node-id="3762:483">
+                The quick brown fox jumps over the lazy dog
+              </p>
+            </div>
+            <div className="absolute contents left-[32px] top-[904.54px]" data-node-id="3762:484">
+              <div className="absolute h-[16px] left-[32px] top-[904.54px] w-[581px]" data-node-id="3762:485" data-name="Container">
+                <p className="[word-break:break-word] absolute font-['Manrope:Bold'] font-bold leading-[16px] left-0 text-[15px] text-[rgba(0,0,0,0.7)] top-[-2px] uppercase whitespace-nowrap" data-node-id="3762:486">
+                  Body / 15–16px
+                </p>
+              </div>
+              <div className="absolute h-[50px] left-[32px] top-[920.94px] w-[672px]" data-node-id="3762:487" data-name="Container (margin)">
+                <div className="absolute h-[48.75px] left-0 top-[11.94px] w-[672px]" data-node-id="3762:488" data-name="Container">
+                  <p className="[word-break:break-word] absolute font-['Manrope:Medium'] font-medium leading-[24.375px] left-0 text-[#0a0a0a] text-[16px] top-[-2.5px] w-[773.655px]" data-node-id="3762:489">
+                    The quick brown fox jumps over the lazy dog. This is an example of body text used for longer form content, descriptions, and supporting information throughout the VehicleInfo digital experience.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div className="absolute contents left-[32px] top-[1060.94px]" data-node-id="3762:490">
+              <div className="absolute h-[16px] left-[32px] top-[1060.94px] w-[189px]" data-node-id="3762:491" data-name="Container">
+                <p className="[word-break:break-word] absolute font-['Manrope:Bold'] font-bold leading-[16px] left-0 text-[15px] text-[rgba(0,0,0,0.7)] top-[-2px] uppercase whitespace-nowrap" data-node-id="3762:492">
+                  Caption / 12–13px
+                </p>
+              </div>
+              <div className="absolute h-[25px] left-[32px] top-[1077.25px] w-[312px]" data-node-id="3762:493" data-name="Container">
+                <p className="[word-break:break-word] absolute font-['Manrope:Regular'] font-normal leading-[19.5px] left-0 text-[13px] text-black top-[11.69px] whitespace-nowrap" data-node-id="3762:494">
+                  The quick brown fox jumps over the lazy dog
+                </p>
+              </div>
+            </div>
+            <div className="[word-break:break-word] absolute contents left-[32px] top-[1192.25px] whitespace-nowrap" data-node-id="3762:495">
+              <p className="absolute font-['Manrope:Bold'] font-bold leading-[16px] left-[32px] text-[15px] text-[rgba(0,0,0,0.7)] top-[1192.25px] uppercase" data-node-id="3762:496">
+                Monospace / Technical Data
+              </p>
+              <p className="absolute font-['Manrope:Regular'] font-normal leading-[28px] left-[32px] text-[#0a0a0a] text-[18px] top-[1222.25px]" data-node-id="3762:497">
+                MH01AB1234 • CH12345678901234
+              </p>
+              <p className="absolute font-['Manrope:Regular'] font-normal leading-[20px] left-[32px] text-[14px] text-[rgba(0,0,0,0.4)] top-[1262.25px]" data-node-id="3762:498">
+                System monospace · For vehicle numbers and technical identifiers
+              </p>
+            </div>
+            <div className="absolute h-0 left-[32px] top-[546.74px] w-[886.996px]" data-node-id="3762:499">
+              <div className="absolute inset-[-0.6px_0_0_0]">
+                <img alt="" className="block max-w-none size-full" src={imgLine1166} />
+              </div>
+            </div>
+            <div className="absolute h-0 left-[32px] top-[369.34px] w-[886.996px]" data-node-id="3762:500">
+              <div className="absolute inset-[-0.6px_0_0_0]">
+                <img alt="" className="block max-w-none size-full" src={imgLine1166} />
+              </div>
+            </div>
+            <div className="absolute h-0 left-[32px] top-[708.97px] w-[886.996px]" data-node-id="3762:501">
+              <div className="absolute inset-[-0.6px_0_0_0]">
+                <img alt="" className="block max-w-none size-full" src={imgLine1166} />
+              </div>
+            </div>
+            <div className="absolute h-0 left-[32px] top-[859.54px] w-[886.996px]" data-node-id="3762:502">
+              <div className="absolute inset-[-0.6px_0_0_0]">
+                <img alt="" className="block max-w-none size-full" src={imgLine1166} />
+              </div>
+            </div>
+            <div className="absolute h-0 left-[32px] top-[1015.94px] w-[886.996px]" data-node-id="3762:503">
+              <div className="absolute inset-[-0.6px_0_0_0]">
+                <img alt="" className="block max-w-none size-full" src={imgLine1166} />
+              </div>
+            </div>
+            <div className="absolute h-0 left-[32px] top-[1147.25px] w-[886.996px]" data-node-id="3762:504">
+              <div className="absolute inset-[-0.6px_0_0_0]">
+                <img alt="" className="block max-w-none size-full" src={imgLine1166} />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+These styles are contained in the design: Car info green gradient: , car info text gradient: #FFFFFF,.
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

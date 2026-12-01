@@ -1,0 +1,147 @@
+/* Cars24 · December refinement: continuous studio portrait surface.
+ * Hallmark · pre-emit critique: P5 H5 E4 S5 R5 V4 */
+:root {--builder-studio-surface:#f0f6fc;}
+/* The overlap is visual: transparent rail space must leave the hero reachable.
+   Card gestures still bubble to the rail, and its keyboard focus stays intact. */
+html[data-careers-foundation] #builder.forward-builders,
+html[data-careers-foundation] #builder.forward-builders .dc,
+html[data-careers-foundation] #builder.forward-builders .dc-stage {pointer-events:none;}
+html[data-careers-foundation] #builder.forward-builders .dc-card {pointer-events:auto;}
+html[data-careers-foundation] #builder.forward-builders .dc-card,
+html[data-careers-foundation] #builder.forward-builders .dc-card .ph,
+html[data-careers-foundation] #builder.forward-builders .dc-card .builder-caption {
+  background:var(--builder-studio-surface)!important;
+}
+/* Problem discovery is a left-anchored, bounded rail; all briefs stay sharp. */
+html[data-careers-foundation] #problems {--problem-width:min(320px,calc(100vw - 40px));}
+html[data-careers-foundation] #problems #problem-track {
+  gap:16px;padding:24px max(var(--pad-x),calc((100% - var(--max-w))/2 + var(--pad-x))) 16px;
+  scroll-padding-inline:max(var(--pad-x),calc((100% - var(--max-w))/2 + var(--pad-x)));
+  scroll-snap-type:x proximity;align-items:stretch;
+}
+html[data-careers-foundation] #problems #problem-track .role-card,
+html[data-careers-foundation] #problems #problem-track .role-card:is(:hover,:focus-visible) {
+  min-height:0;height:auto;padding:24px 28px;transform:none!important;filter:none!important;
+  opacity:1;box-shadow:none;scroll-snap-align:start;
+}
+html[data-careers-foundation] #problems #problem-track .role-card__summary {margin:16px 0 24px;}
+html[data-careers-foundation] #problems .carousel-side-controls {
+  position:relative;inset:auto;height:48px;margin:0;padding-inline:var(--pad-x);
+  justify-content:flex-end;gap:8px;
+}
+/* Blend the photograph's sampled cool-gray top into the same card surface.
+   No white backing is exposed at its rounded or caption-to-photo edges. */
+html[data-careers-foundation] #builder.forward-builders .dc-card .ph {
+  mask-image:linear-gradient(to bottom,transparent,#000 32px);
+}
+
+/* Shorter copy follows the same compact, content-driven footer baseline. */
+html[data-careers-foundation] #company .company-card__more {margin-top:auto;}
+/* The empty panel owns visible error copy; retain the detailed live announcement
+   without repeating a second service-error paragraph above Try again. */
+html[data-careers-foundation] #problems[data-job-state="error"] .problem-status {
+  position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;
+  clip-path:inset(50%);white-space:nowrap;
+}
+/* Latest review: overlay controls and one continuous department baseline. */
+html[data-careers-foundation] #problems .carousel-side-controls {
+  position:absolute;inset:0;height:auto;margin:0;padding-inline:0;
+  justify-content:space-between;align-items:center;pointer-events:none;
+}
+html[data-careers-foundation] #problems .carousel-side-controls>button {pointer-events:auto;}
+html[data-careers-foundation] #problems .carousel-side-controls>button:first-child:last-child {margin-left:auto;}
+html[data-careers-foundation] #problems .carousel-side-controls:has(.problem-carousel__previous[hidden]) {justify-content:flex-end;}
+html[data-careers-foundation] #problems .problem-filters {
+  flex-wrap:nowrap;overflow-x:auto;gap:24px;padding-bottom:0;
+  background:linear-gradient(var(--cf-line),var(--cf-line)) left bottom/100% 1px no-repeat;
+  background-origin:content-box;background-clip:content-box;
+}
+html[data-careers-foundation] #problems .problem-filters button {
+  flex:none;margin:0;padding-bottom:12px;border-bottom:2px solid transparent;
+}
+html[data-careers-foundation] #problems .problem-filters button[aria-pressed="true"] {border-bottom-color:var(--cf-brand);}
+html[data-careers-foundation] .page-root>main>#problems {padding-bottom:40px!important;}
+html[data-careers-foundation] .page-root>main>#builder.forward-builders {padding-bottom:0!important;}
+html[data-careers-foundation] #builder.forward-builders .dc-stage {padding-bottom:64px;}
+
+/* The shared rest/hover/focus rule above retains the 28px edge-control clearance. */
+
+/* Section titles follow the left content edge at every viewport. */
+html[data-careers-foundation] #company .company-section__heading,
+html[data-careers-foundation] #life.life-galleries .life-galleries__head {
+  text-align:left;align-items:flex-start;justify-content:flex-start;
+}
+html[data-careers-foundation] #company-title,
+html[data-careers-foundation] #life-title {text-align:left;margin-inline:0;}
+
+/* Three full portraits plus two half previews on tablets/desktops; one plus two half previews on phones.
+   Width accounts for the existing depth shift at the outer cards’ centers. */
+html[data-careers-foundation] #builder.forward-builders .dc {
+  --builder-width:calc((100vw - 64px) / 3.52);
+}
+html[data-careers-foundation] #builder.forward-builders .dc-stage {gap:16px;}
+html[data-careers-foundation] #builder.forward-builders .dc-card,
+html[data-careers-foundation] #builder.forward-builders .dc-card:is(:hover,:focus-visible),
+html[data-careers-foundation] #builder.forward-builders .dc-card.is-active,
+html[data-careers-foundation] #builder.forward-builders .dc-card.is-active:is(:hover,:focus-visible) {
+  aspect-ratio:auto;grid-template-rows:minmax(164px,auto) auto;
+}
+html[data-careers-foundation] #builder.forward-builders .dc-card .builder-caption {padding:16px 12px;}
+html[data-careers-foundation] #builder .builder-summary {font-size:clamp(14px,1.2vw,18px);line-height:1.4;}
+html[data-careers-foundation] #builder.forward-builders .dc-card .who {font-size:12px;}
+html[data-careers-foundation] #builder.forward-builders .dc-card .ph {height:auto;aspect-ratio:1 / 1.15;}
+@media(max-width:767px){
+  html[data-careers-foundation] #builder.forward-builders .dc {--builder-width:calc((100vw - 24px) / 1.88);}
+  html[data-careers-foundation] #builder.forward-builders .dc-stage {gap:12px;mask:none;-webkit-mask:none;}
+}
+
+/* Compact opening: content determines height; keep one clear gap into portraits. */
+html[data-careers-foundation] .page-root>main:not(.careers-page)>.hero.hero--centered .hero__stage {
+  min-height:0!important;padding:48px 0 24px!important;
+}
+html[data-careers-foundation] .page-root>main>#builder.forward-builders {margin-top:0;padding-top:0!important;}
+html[data-careers-foundation] #builder.forward-builders .dc-stage {padding-top:24px;}
+html[data-careers-foundation] #builder.forward-builders .dc-card,
+html[data-careers-foundation] #builder.forward-builders .dc-card:is(:hover,:focus-visible),
+html[data-careers-foundation] #builder.forward-builders .dc-card.is-active,
+html[data-careers-foundation] #builder.forward-builders .dc-card.is-active:is(:hover,:focus-visible) {
+  grid-template-rows:minmax(112px,auto) auto;
+}
+html[data-careers-foundation] #builder.forward-builders .dc-card .ph {aspect-ratio:1 / .9;}
+/* New assets contain their own tight portrait composition and smooth surface. */
+html[data-careers-foundation] #builder.forward-builders .dc-card .ph img[src*="-smooth-v4"] {
+  position:static;width:100%;height:100%;max-width:100%;object-fit:cover;object-position:center top;
+}
+html[data-careers-foundation] #builder.forward-builders .dc-card .ph:has(img[src*="-smooth-v4"]) {mask-image:none;}
+@media(max-width:767px){
+  html[data-careers-foundation] .page-root>main:not(.careers-page)>.hero.hero--centered .hero__stage {padding:32px 0 16px!important;}
+}
+/* Desaturate the complete portrait surface together so image and caption join
+   seamlessly; the centered card and hover/focus reveal the complete color surface. */
+html[data-careers-foundation] #builder.forward-builders .dc-card:has(img[src*="-smooth-v4"]) {
+  filter:blur(var(--builder-blur,0px)) grayscale(1)!important;
+}
+html[data-careers-foundation] #builder.forward-builders .dc-card:has(img[src*="-smooth-v4"]):is(.is-active,:hover,:focus-visible) {
+  filter:blur(var(--builder-blur,0px)) grayscale(0)!important;
+}
+html[data-careers-foundation] #builder.forward-builders .dc-card .ph img[src*="-smooth-v4"] {filter:none;transition:none;}
+
+/* Keep the boxed care grid within the title container, with equal cell insets. */
+html[data-careers-foundation] #support .support-benefits__grid {
+  border-inline:1px solid var(--cf-line);
+}
+html[data-careers-foundation] #support .support-benefit {
+  padding-inline:var(--cf-space-320);
+}
+html[data-careers-foundation] .page-root>main>#support {padding-bottom:calc(var(--layout-section-space) / 2);}
+html[data-careers-foundation] .page-root>main>#life {padding-top:calc(var(--layout-section-space) / 2);}
+@media(max-width:600px){
+  html[data-careers-foundation] #support .support-benefit {padding-inline:var(--cf-space-240);}
+}
+/* Live status remains announced without an empty visual toolbar footprint. */
+html[data-careers-foundation] #problems .problem-carousel__toolbar {
+  min-height:0;margin-top:0;
+}
+html[data-careers-foundation] #problems .problem-carousel__toolbar:has([data-job-clear]:not([hidden])) {
+  margin-top:16px;
+}

@@ -41,6 +41,8 @@ test('role feed announces loading, hides stale controls on error, and retries in
   assert.equal(ui.results.hidden, true);
   assert.equal(ui.filters.hidden, true);
   assert.equal(ui.retry.hidden, false);
+  assert.equal(ui.empty.hidden, false);
+  assert.equal(ui.emptyTitle.textContent, 'We couldn’t load the open roles');
   assert.equal(ui.results.attrs['aria-busy'], 'false');
   globalThis.fetch = async () => ({ ok: true, json: async () => ({ jobs: [] }) });
   await ui.retry.handlers.click();
@@ -48,7 +50,7 @@ test('role feed announces loading, hides stale controls on error, and retries in
   assert.equal(ui.retry.hidden, true);
   assert.equal(ui.filters.hidden, false);
   assert.equal(ui.empty.hidden, false);
-  assert.equal(ui.emptyTitle.textContent, 'More opportunities ahead');
+  assert.equal(ui.emptyTitle.textContent, 'No open roles right now');
   assert.equal(ui.reset.hidden, true);
 });
 
@@ -126,4 +128,13 @@ test('search with no matches retains clear/reset recovery and resetting restores
   assert.equal(ui.empty.hidden, true);
   assert.ok(ui.results.children.every(card => !card.hidden));
   assert.equal(ui.search.focused, true);
+});
+
+
+test('empty recovery names controls that actually exist on each surface',async()=>{
+  const {jobsEmptyStateHtml}=await import('../src/runtime/live-jobs.js');
+  const landing=jobsEmptyStateHtml(false),listing=jobsEmptyStateHtml(true);
+  assert.match(landing,/Try another category, or view all open roles/);
+  assert.doesNotMatch(landing,/keyword|location/);
+  assert.match(listing,/keyword, location or department/);
 });

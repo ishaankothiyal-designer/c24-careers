@@ -1,0 +1,382 @@
+[
+  {
+    "bodySize": "24px",
+    "cue": {
+      "bottom": 0,
+      "height": 0,
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "width": 0,
+      "x": 0,
+      "y": 0
+    },
+    "cueVisible": "hidden",
+    "h": 740,
+    "overflow": false,
+    "sheet": {
+      "bottom": 1122.734375,
+      "height": 874.5390625,
+      "left": 20,
+      "right": 300,
+      "top": 248.1953125,
+      "width": 280,
+      "x": 20,
+      "y": 248.1953125
+    },
+    "valuesPadding": "48px",
+    "w": 320,
+    "closedPadding": "24px",
+    "openPadding": "24px",
+    "gallery": {
+      "clientHeight": 350,
+      "clientWidth": 256,
+      "padding": "16px",
+      "radius": "20px",
+      "scrollHeight": 350,
+      "scrollWidth": 256
+    }
+  },
+  {
+    "bodySize": "24px",
+    "cue": {
+      "bottom": 0,
+      "height": 0,
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "width": 0,
+      "x": 0,
+      "y": 0
+    },
+    "cueVisible": "hidden",
+    "h": 812,
+    "overflow": false,
+    "sheet": {
+      "bottom": 985.875,
+      "height": 772.75,
+      "left": 20,
+      "right": 355,
+      "top": 213.125,
+      "width": 335,
+      "x": 20,
+      "y": 213.125
+    },
+    "valuesPadding": "48px",
+    "w": 375,
+    "closedPadding": "24px",
+    "openPadding": "24px",
+    "gallery": {
+      "clientHeight": 362,
+      "clientWidth": 311,
+      "padding": "16px",
+      "radius": "20px",
+      "scrollHeight": 362,
+      "scrollWidth": 311
+    }
+  },
+  {
+    "bodySize": "24px",
+    "cue": {
+      "bottom": 0,
+      "height": 0,
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "width": 0,
+      "x": 0,
+      "y": 0
+    },
+    "cueVisible": "hidden",
+    "h": 844,
+    "overflow": false,
+    "sheet": {
+      "bottom": 987.4609375,
+      "height": 774.3125,
+      "left": 20,
+      "right": 370,
+      "top": 213.1484375,
+      "width": 350,
+      "x": 20,
+      "y": 213.1484375
+    },
+    "valuesPadding": "48px",
+    "w": 390,
+    "closedPadding": "24px",
+    "openPadding": "24px",
+    "gallery": {
+      "clientHeight": 372,
+      "clientWidth": 326,
+      "padding": "16px",
+      "radius": "20px",
+      "scrollHeight": 372,
+      "scrollWidth": 326
+    }
+  },
+  {
+    "bodySize": "24px",
+    "cue": {
+      "bottom": 0,
+      "height": 0,
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "width": 0,
+      "x": 0,
+      "y": 0
+    },
+    "cueVisible": "hidden",
+    "h": 896,
+    "overflow": false,
+    "sheet": {
+      "bottom": 920.5546875,
+      "height": 707.203125,
+      "left": 20,
+      "right": 394,
+      "top": 213.3515625,
+      "width": 374,
+      "x": 20,
+      "y": 213.3515625
+    },
+    "valuesPadding": "48px",
+    "w": 414,
+    "closedPadding": "24px",
+    "openPadding": "24px",
+    "gallery": {
+      "clientHeight": 388,
+      "clientWidth": 350,
+      "padding": "16px",
+      "radius": "20px",
+      "scrollHeight": 388,
+      "scrollWidth": 350
+    }
+  },
+  {
+    "bodySize": "24px",
+    "cue": {
+      "bottom": 0,
+      "height": 0,
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "width": 0,
+      "x": 0,
+      "y": 0
+    },
+    "cueVisible": "hidden",
+    "h": 1024,
+    "overflow": false,
+    "sheet": {
+      "bottom": 714.765625,
+      "height": 501.5703125,
+      "left": 22.265625,
+      "right": 745.734375,
+      "top": 213.1953125,
+      "width": 723.46875,
+      "x": 22.265625,
+      "y": 213.1953125
+    },
+    "valuesPadding": "48px",
+    "w": 768,
+    "closedPadding": "24px",
+    "openPadding": "24px",
+    "gallery": {
+      "clientHeight": 556,
+      "clientWidth": 624,
+      "padding": "24px",
+      "radius": "24px",
+      "scrollHeight": 556,
+      "scrollWidth": 624
+    }
+  },
+  {
+    "bodySize": "24px",
+    "cue": {
+      "bottom": 0,
+      "height": 0,
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "width": 0,
+      "x": 0,
+      "y": 0
+    },
+    "cueVisible": "hidden",
+    "h": 1112,
+    "overflow": false,
+    "sheet": {
+      "bottom": 686.625,
+      "height": 473.3671875,
+      "left": 24.1796875,
+      "right": 809.8203125,
+      "top": 213.2578125,
+      "width": 785.640625,
+      "x": 24.1796875,
+      "y": 213.2578125
+    },
+    "valuesPadding": "48px",
+    "w": 834,
+    "closedPadding": "24px",
+    "openPadding": "24px",
+    "gallery": {
+      "clientHeight": 601,
+      "clientWidth": 690,
+      "padding": "24px",
+      "radius": "24px",
+      "scrollHeight": 601,
+      "scrollWidth": 690
+    }
+  },
+  {
+    "bodySize": "25px",
+    "cue": {
+      "bottom": 737.2578125,
+      "height": 56,
+      "left": 435.5390625,
+      "right": 588.4609375,
+      "top": 681.2578125,
+      "width": 152.921875,
+      "x": 435.5390625,
+      "y": 681.2578125
+    },
+    "cueVisible": "visible",
+    "h": 768,
+    "overflow": false,
+    "sheet": {
+      "bottom": 665.26171875,
+      "height": 487.6796875,
+      "left": 146.2421875,
+      "right": 877.7578125,
+      "top": 177.58203125,
+      "width": 731.515625,
+      "x": 146.2421875,
+      "y": 177.58203125
+    },
+    "valuesPadding": "48px",
+    "w": 1024,
+    "closedPadding": "24px",
+    "openPadding": "24px",
+    "gallery": {
+      "clientHeight": 672,
+      "clientWidth": 880,
+      "padding": "24px",
+      "radius": "24px",
+      "scrollHeight": 735,
+      "scrollWidth": 880
+    }
+  },
+  {
+    "bodySize": "25px",
+    "cue": {
+      "bottom": 778.4765625,
+      "height": 56,
+      "left": 563.5390625,
+      "right": 716.4609375,
+      "top": 722.4765625,
+      "width": 152.921875,
+      "x": 563.5390625,
+      "y": 722.4765625
+    },
+    "cueVisible": "visible",
+    "h": 800,
+    "overflow": false,
+    "sheet": {
+      "bottom": 706.47265625,
+      "height": 518.3984375,
+      "left": 251.203125,
+      "right": 1028.796875,
+      "top": 188.07421875,
+      "width": 777.59375,
+      "x": 251.203125,
+      "y": 188.07421875
+    },
+    "valuesPadding": "48px",
+    "w": 1280,
+    "closedPadding": "24px",
+    "openPadding": "24px",
+    "gallery": {
+      "clientHeight": 704,
+      "clientWidth": 920,
+      "padding": "24px",
+      "radius": "24px",
+      "scrollHeight": 768,
+      "scrollWidth": 920
+    }
+  },
+  {
+    "bodySize": "26.8704px",
+    "cue": {
+      "bottom": 831.3359375,
+      "height": 56,
+      "left": 643.5390625,
+      "right": 796.4609375,
+      "top": 775.3359375,
+      "width": 152.921875,
+      "x": 643.5390625,
+      "y": 775.3359375
+    },
+    "cueVisible": "visible",
+    "h": 900,
+    "overflow": false,
+    "sheet": {
+      "bottom": 759.3359375,
+      "height": 559.796875,
+      "left": 300.15234375,
+      "right": 1139.84765625,
+      "top": 199.5390625,
+      "width": 839.6953125,
+      "x": 300.15234375,
+      "y": 199.5390625
+    },
+    "valuesPadding": "48px",
+    "w": 1440,
+    "closedPadding": "24px",
+    "openPadding": "24px",
+    "gallery": {
+      "clientHeight": 768,
+      "clientWidth": 920,
+      "padding": "24px",
+      "radius": "24px",
+      "scrollHeight": 768,
+      "scrollWidth": 920
+    }
+  },
+  {
+    "bodySize": "24px",
+    "cue": {
+      "bottom": 0,
+      "height": 0,
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "width": 0,
+      "x": 0,
+      "y": 0
+    },
+    "cueVisible": "hidden",
+    "h": 390,
+    "overflow": false,
+    "sheet": {
+      "bottom": 687.6875,
+      "height": 474.3671875,
+      "left": 24.46875,
+      "right": 819.53125,
+      "top": 213.3203125,
+      "width": 795.0625,
+      "x": 24.46875,
+      "y": 213.3203125
+    },
+    "valuesPadding": "48px",
+    "w": 844,
+    "closedPadding": "24px",
+    "openPadding": "24px",
+    "gallery": {
+      "clientHeight": 306,
+      "clientWidth": 700,
+      "padding": "24px",
+      "radius": "24px",
+      "scrollHeight": 608,
+      "scrollWidth": 700
+    }
+  }
+]

@@ -1,0 +1,109 @@
+/* One page rhythm after the November section reorder. Keep animated letter
+   geometry and the footer reveal under their own controllers. */
+:root {
+  --section-intro-gap: var(--layout-content-gap);
+  --section-control-gap: var(--sp-3);
+}
+
+/* Keep the shared section spacing after the page reorder. */
+.page-root > main > :is(#builder, #company, #problems, #support, #life,
+    #enterprise-faq, #working-principles, #ambition, #builder-values, #next-chapter) {
+  padding-block: var(--layout-section-space);
+}
+
+/* The hero already reserves the navigation height outside its inner content. */
+.page-root > main:not(.careers-page) > .hero .hero__inner[data-astro-cid-lcdefpme] {
+  padding-top: var(--layout-section-space);
+}
+
+/* Equal editorial columns, a common mobile collapse, and no default heading
+   or paragraph margins adding an accidental second gap. Builder uses the same left/right editorial introduction. */
+:is(#company, #life, #ambition) .challenge__grid,
+#support .support-section__head,
+#working-principles .working-principles__head {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--layout-column-gap);
+  align-items: start;
+}
+:is(#builder, #company, #problems, #support, #life, #ambition) .challenge__grid :is(h2, p),
+#working-principles .working-principles__head :is(h2, p) {
+  margin: 0;
+}
+:is(#company, #life, #ambition) .challenge__text {
+  min-width: 0;
+  gap: var(--sp-3);
+  line-height: var(--story-line);
+}
+#company .challenge__text { max-width: 52ch; }
+#company .challenge__text a { align-self: flex-start; color: var(--blue); }
+#working-principles .working-principles__head > div {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  min-width: 0;
+}
+#working-principles .working-principles__head a { align-self: flex-start; }
+
+/* One intro-to-content distance across reels, photo frames and the values
+   grid; preserve focus/paint clearance inside each horizontal viewport. */
+#builder .craft-work__carousel { margin-top: var(--section-intro-gap); }
+#problems .problem-section__head,
+#support .support-section__head,
+#life .challenge__grid,
+#ambition .values-head { margin-bottom: var(--section-intro-gap); }
+#working-principles .working-principles__steps { margin-top: var(--section-intro-gap); }
+#problems > .problem-filters { margin-block: 0 var(--sp-2); }
+
+/* Controls are the final content row. Their bottom margin must not be added
+   to the section's own bottom inset. Role status/retry layout stays intact. */
+:is(#builder, #problems, #support, #life, #ambition) .landing-carousel__toolbar {
+  margin-block: var(--section-control-gap) 0;
+  min-height: var(--story-control);
+}
+#life .life-carousel__track { padding-bottom: var(--layout-track-inset); }
+#life .life-carousel__track figcaption {
+  padding-block: var(--sp-2) 0;
+  line-height: var(--story-line);
+}
+
+/* Long labels retain card insets instead of borrowing the section's gutter. */
+#ambition .conviction-heading { overflow-wrap: normal; word-break: normal; }
+#ambition .ambition-stack__copy p { text-wrap: pretty; }
+
+/* Sticker curves, outlines and the small hover tilt need room above and below. */
+#ambition.ambition-stickers[data-illustration-version="stickers"] .ambition-stack__list {
+  padding-block: var(--sp-3);
+  margin-block: calc(-1 * var(--sp-3));
+}
+
+/* The static letter follows the same entrance/content/exit rhythm. Do not
+   flatten the animated desktop scene or its established exit-space recovery. */
+#letter:is(.is-paper-short, .is-paper-reduced, [data-paper-state="fallback"]) .paper-letter__paper-wrap {
+  padding-top: var(--layout-section-space);
+  gap: var(--section-intro-gap);
+}
+#letter:is(.is-paper-short, .is-paper-reduced, [data-paper-state="fallback"]) .paper-letter__stage {
+  padding-block: 0 var(--layout-section-space);
+}
+#letter:is(.is-paper-short, .is-paper-reduced, [data-paper-state="fallback"]) .paper-letter__pin {
+  padding-bottom: 0;
+}
+
+@media (max-width: 900px) {
+  :is(#company, #life, #ambition) .challenge__grid,
+  #support .support-section__head,
+  #working-principles .working-principles__head {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-3);
+  }
+}
+
+/* Company overview is an inset grey panel, with white space around the box. */
+#company { background: var(--white); }
+#company .company-overview__box {
+  padding: clamp(24px, 4vw, 56px);
+  background: var(--bg, #f2f2f2);
+}
+
+/* The company panel owns its inset; no outer vertical section padding. */
+.page-root > main > #company{padding-block:0}

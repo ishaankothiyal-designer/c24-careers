@@ -10,6 +10,7 @@ export function initializeCraftField() {
   window.__craftFieldCanvas=field;
   const motion=matchMedia('(prefers-reduced-motion: reduce)');
   const profile=performanceProfile();
+  const homeHero = !hero.closest('.careers-page');
   const openingArt=hero.closest('.hero')?.nextElementSibling?.id==='ambition'?hero.querySelector('.hero__art'):null;
   const CELL=profile.constrained?12:9;
   const COLORS=['#1c2541','#4736fe','#f5c518','#e0492a'];
@@ -38,7 +39,9 @@ export function initializeCraftField() {
         + Math.sin(ny * 9 + seed * 2.1 + nx * 3) * .5 + Math.sin(nx * 13 - seed * 1.7) * .28;
     const column = x / CELL, row = y / CELL;
     const ragged = Math.max(0, (Math.sin(column * .5 + seed) + Math.sin(column * .21 - seed * 1.3)) * .16 + hash(Math.floor(column / 2) + 3.3, Math.floor(row / 4)) * .6 + .15) * fieldHeight * .14;
-    const threshold = clamp((y + ragged - fieldHeight * .48) / (fieldHeight * .42));
+    // A top-aligned band above the centered copy, bleeding past both edges.
+    // Taper its lower boundary while keeping square pixels upright.
+    const threshold=clamp((y+ragged-fieldHeight*(homeHero?.32:.48))/(fieldHeight*(homeHero?.55:.42)));
     const region = .5 + .5 * Math.sin(x / width * 2.1 + seconds * .12 + seed * .7) * Math.cos(y / height * 1.8 - seconds * .09 + seed * .3);
     if (region <= threshold) return 0;
     return .5 + .5 * (wave / 2.55) + (hash(x / CELL, y / CELL) - .5) * .12

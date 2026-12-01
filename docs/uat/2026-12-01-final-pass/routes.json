@@ -1,0 +1,27 @@
+[
+  {
+    "step": "builder refreshed",
+    "url": "http://127.0.0.1:5174/builders/manvi-mehrotra/"
+  },
+  {
+    "step": "builder next",
+    "url": "http://127.0.0.1:5174/builders/nishant-arora/"
+  },
+  {
+    "step": "builder close",
+    "url": "http://127.0.0.1:5174/#builders"
+  },
+  {
+    "step": "listing refreshed",
+    "url": "http://127.0.0.1:5174/careers/",
+    "roles": 7
+  },
+  {
+    "step": "role refreshed",
+    "url": "http://127.0.0.1:5174/careers/roles/a6a425523b4d48/"
+  },
+  {
+    "step": "role close",
+    "url": "http://127.0.0.1:5174/careers/"
+  }
+]

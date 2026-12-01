@@ -1,0 +1,61 @@
+/* November feedback: purpose first, AI proof early, convictions at the close. */
+.page-root main > section[id], #how-we-work { scroll-margin-top: calc(var(--opening-header-height) + 20px); }
+.hero .hero__title { max-width: 21ch; text-wrap: balance; }
+.hero .hero__sub { max-width: 52ch; text-wrap: pretty; }
+.company-overview .challenge__text p { margin: 0 0 var(--sp-3); }
+.company-overview a { display: inline-block; min-height: 44px; text-underline-offset: .3em; }
+.values-head { margin-bottom: var(--layout-content-gap); }
+.ambition-stickers .conviction-heading {
+  margin: 0;
+  font-family: var(--font-title);
+  font-style: normal;
+  font-size: var(--conviction-title-size);
+  font-weight: var(--type-weight-heading);
+  line-height: var(--story-tight);
+  letter-spacing: var(--story-letter);
+  text-align: center;
+  text-wrap: balance;
+}
+/* An organic sticker outline replaces folded-document and ticket silhouettes. */
+.ambition-stickers[data-illustration-version="stickers"] .ambition-stack__card--ownership { padding-inline: 44px; }
+.life-carousel .challenge__grid { margin-bottom: var(--layout-content-gap); }
+.life-carousel__track {
+  --life-carousel-inset: max(var(--pad-x), calc((100% - var(--max-w)) / 2 + var(--pad-x)));
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  gap: var(--sp-3);
+  min-width: 0;
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-inline: var(--life-carousel-inset);
+  scroll-padding-inline: var(--life-carousel-inset);
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  padding-bottom: 12px;
+}
+.life-carousel__track::-webkit-scrollbar { display: none; }
+/* Let even the final narrow card align with the starting inset. */
+.life-carousel__track::after { content: ""; flex: 0 0 max(0px, calc(100% - var(--life-image-height) * var(--life-last-width) / var(--life-last-height))); margin-inline-start: calc(-1 * var(--sp-3)); }
+.life-carousel__track > figure { flex: 0 0 auto; width: auto; min-width: 0; margin: 0; scroll-snap-align: start; }
+.life-carousel__track { --life-image-height: clamp(260px, 32vw, 460px); align-items: flex-start; }
+/* Native image proportions make every frame edge-to-edge without cropping or stretching. */
+.life-carousel__track img { display: block; width: auto; height: var(--life-image-height); aspect-ratio: var(--life-image-ratio); object-fit: cover; }
+.life-carousel__track figcaption { width: 0; min-width: 100%; box-sizing: border-box; }
+.life-carousel__track figcaption > div { min-width: 0; }
+.life-carousel__track figcaption strong { display: block; font-weight: var(--type-weight-heading); }
+.life-carousel__track figcaption small { display: block; margin-top: var(--sp-1); font-size: inherit; color: var(--story-muted); }
+.life-carousel__track figcaption { display: flex; align-items: baseline; gap: var(--sp-2); padding-block: var(--sp-2); font-size: var(--story-small); }
+.life-carousel__track figcaption span { color: var(--story-muted); }
+.life-carousel .landing-carousel__toolbar { display: flex; justify-content: space-between; align-items: center; }
+.life-carousel__status { margin: 0; font-size: var(--story-small); }
+.life-carousel__track:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
+@media(max-width:767px) {
+  .hero .hero__title { max-width: 21ch; }
+  .hero__actions { flex-wrap: wrap; }
+  .life-carousel__track { --life-image-height: calc((100vw - 2 * var(--pad-x)) * 9 / 16); }
+  .ambition-stickers[data-illustration-version="stickers"] .ambition-stack__card--ownership { padding-inline: 36px; }
+}
+@media(prefers-reduced-motion:reduce) { .life-carousel__track { scroll-behavior: auto; } }

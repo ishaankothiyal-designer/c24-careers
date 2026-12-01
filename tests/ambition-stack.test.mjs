@@ -49,7 +49,7 @@ test('the original query selects the preserved SVG renderer',async t=>{
 });
 
 
-test('cards carry the mission and all five convictions without a separate intro',async()=>{
+test('cards retain the five stakeholder anchors beneath decorative art, with copy outside card silhouettes',async()=>{
   const html=await readFile(new URL('../src/sections/career-02-ambition.html',import.meta.url),'utf8');
   assert.equal((html.match(/<li\b/g)||[]).length,5);
   for(const [card] of html.matchAll(/<article\b[\s\S]*?<\/article>/g)){
@@ -59,22 +59,19 @@ test('cards carry the mission and all five convictions without a separate intro'
     assert.ok(artwork,'illustration is decorative; the card message remains accessible text');
     await readFile(new URL(`../public${artwork[1]}`,import.meta.url));
     assert.doesNotMatch(card,/aria-label="(?:A bold arrow|A ten-times|A loop|A numbered ticket|A compass star)/);
-    assert.ok(card.indexOf('sticker-caption')<card.indexOf('ambition-stack__visual'));
-    assert.ok(card.indexOf('ambition-stack__visual')<card.indexOf('ambition-stack__copy'));
+    assert.ok(card.indexOf('ambition-stack__visual')<card.indexOf('conviction-heading'));
+    assert.ok(card.indexOf('conviction-heading')<card.indexOf('ambition-stack__copy'));
+    assert.doesNotMatch(card,/sticker-silhouette/);
     assert.doesNotMatch(card,/CARS24 · BUILDERS/);
     assert.doesNotMatch(card,/ambition-stack__rail/);
   }
   assert.deepEqual([...html.matchAll(/data-hairline-figure="([^"]+)"/g)].map(match=>match[1]),['vault','cursor-tab','funnel','slow','elevator']);
   assert.doesNotMatch(html,/<header|ambition-stack__intro/);
   assert.ok(html.includes('consumer AI company'));
-  assert.ok(html.includes('From India, for the world'));
-  const sequence=['Audacity is','AI-native builder','10yrs','100 founders','Build from India'];
-  let previous=-1;
-  for(const text of sequence){const position=html.indexOf(text);assert.ok(position>previous,text);previous=position;}
-  for(const text of ['10×','10yrs','100 founders','Build from India','global consumer company'])assert.ok(html.includes(text));
-  assert.doesNotMatch(html,/by 2028|ambition__destination/);
-  const headings=[...html.matchAll(/<h3>([\s\S]*?)<\/h3>/g)].map(match=>match[1].split('<br>'));
-  assert.deepEqual(headings,[['Audacity is','the only moat'],['Become an','AI-native builder'],['10yrs of work','in one year'],['Create','100 founders'],['Build from India','for the world']]);
+  assert.ok(html.includes('from India'));
+  assert.doesNotMatch(html,/by 2028|ambition__destination|10×|10yrs|100 founders|sticker-caption/);
+  const headings=[...html.matchAll(/<h3\b[^>]*>([\s\S]*?)<\/h3>/g)].map(match=>match[1]);
+  assert.deepEqual(headings,['Think Bigger','Learn by Building','Make it Count','Opportunity is Not a Prerequisite','Build Here, Take it Everywhere']);
 });
 
 
@@ -167,10 +164,16 @@ test('manual carousel navigates cards, honors boundaries and reduced motion, and
   assert.equal(previous.disabled,false);
   motion.matches=true;
   let prevented=false;
-  list.events.get('keydown')({key:'ArrowRight',preventDefault(){prevented=true;}});
+  list.events.get('keydown')({key:'ArrowRight',target:list,preventDefault(){prevented=true;}});
   assert.equal(prevented,true);assert.equal(list.scrollLeft,768);assert.equal(list.last.behavior,'instant');
-  next.events.get('click')();assert.equal(next.disabled,true);assert.equal(list.scrollLeft,880);
+  next.events.get('click')();assert.equal(next.disabled,true);assert.equal(list.scrollLeft,880);assert.equal(list.last.left,880);
   previous.events.get('click')();assert.equal(list.scrollLeft,768);
+  list.events.get('keydown')({key:'End',target:list,preventDefault(){}});assert.equal(list.scrollLeft,880);
+  list.events.get('keydown')({key:'Home',target:list,preventDefault(){}});assert.equal(list.scrollLeft,0);
+  const lastTarget=list.last;
+  list.events.get('keydown')({key:'ArrowRight',target:{},preventDefault(){assert.fail('descendant keys must remain available');}});
+  list.events.get('keydown')({key:'ArrowDown',target:list,preventDefault(){assert.fail('vertical keys must scroll normally');}});
+  assert.equal(list.last,lastTarget);
   list.clientWidth=1520;list.scrollLeft=0;resize();assert.equal(previous.disabled,true);assert.equal(next.disabled,true);
   cleanup();assert.equal(disconnected,true);
   assert.equal(previous.events.size+next.events.size+list.events.size,0);

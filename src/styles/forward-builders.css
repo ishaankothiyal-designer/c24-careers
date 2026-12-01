@@ -1,0 +1,49 @@
+/* Forward depth carousel, branch forward-v4 @ e944048.
+   Hallmark · pre-emit critique: P4 H5 E4 S5 R4 V5 */
+#builder.forward-builders{--in:48px;--ease:cubic-bezier(.16,1,.3,1);--card:var(--white);--fg:var(--ink);--peri-deep:var(--blue);--sora:var(--font-title);--body:var(--font-body);background:var(--white);overflow:hidden}
+#builder.forward-builders .forward-builders__head{display:flex;flex-direction:column;align-items:center;text-align:center}
+#builder.forward-builders .forward-builders__head h2{font-size:var(--type-h2);line-height:var(--type-heading-line);letter-spacing:var(--type-heading-tracking);margin:0 auto;max-width:22ch}
+#builder.forward-builders .forward-builders__head>p{margin:0;max-width:76ch;color:var(--story-muted);font-size:var(--para);line-height:1.5}
+#builder.forward-builders .dc{position:relative;margin-top:var(--in)}
+#builder.forward-builders .dc-stage{position:relative;height:clamp(440px,36vw,560px);perspective:1800px;perspective-origin:50% 45%;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+#builder.forward-builders .dc-stage.dragging .dc-card{transition:none}
+#builder.forward-builders .dc-card{position:absolute;left:50%;top:50%;width:clamp(280px,25vw,400px);margin:0;transform-style:preserve-3d;
+  transform:translate(-50%,-50%) translateX(calc(var(--o) * clamp(200px,21vw,360px))) translateZ(calc(var(--a) * -220px)) rotateY(calc(var(--o) * -24deg)) scale(calc(1 - var(--a) * .1));
+  filter:blur(calc(var(--a) * 5px)) grayscale(calc(var(--a) * .3));opacity:calc(1 - var(--a) * .28);z-index:calc(10 - var(--ai));
+  transition:transform .9s var(--ease),filter .9s var(--ease),opacity .9s var(--ease);background:var(--card);border-radius:22px;box-shadow:2.66px 2.66px 26.57px #00000014;padding:clamp(18px,1.6vw,24px);display:flex;flex-direction:column;gap:10px}
+
+#builder.forward-builders .dc-card[aria-hidden="true"]{cursor:pointer}
+#builder.forward-builders .dc-card.far{opacity:0;pointer-events:none}
+#builder.forward-builders .dc-card .k{font:600 12px/1.05 var(--sora);text-transform:uppercase;letter-spacing:.02em;color:var(--peri-deep)}
+#builder.forward-builders .dc-card h3{font:600 clamp(18px,1.6vw,26px)/1.12 var(--sora);letter-spacing:-.02em;color:var(--fg);min-height:3.36em}
+#builder.forward-builders .dc-card .who{font:300 clamp(13px,1vw,16px)/1.3 var(--body);color:color-mix(in srgb,var(--fg) 60%,transparent)}
+#builder.forward-builders .dc-card .ph{margin-top:auto;aspect-ratio:16/10;border-radius:14px;overflow:hidden;background:#171717;position:relative;clip-path:inset(0 round 14px)}
+#builder.forward-builders .dc-card .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;filter:grayscale(1)}
+
+
+
+@media (max-width:640px){#builder.forward-builders .dc-card{filter:none}#builder.forward-builders .dc-stage{-webkit-mask:none;mask:none}}
+@media (prefers-reduced-motion:reduce){#builder.forward-builders .dc-card{transition:none}}
+
+#builder.forward-builders .dc-stage{height:clamp(460px,40vw,580px)}
+#builder.forward-builders .dc-card h3,#builder.forward-builders .dc-card .who{margin:0}
+#builder.forward-builders .dc-card .ph img{display:block}
+#builder.forward-builders .forward-builders__controls{display:flex;justify-content:center;align-items:center;gap:var(--sp-2);margin-top:var(--sp-3)}
+#builder.forward-builders .forward-builders__controls button{min-width:44px;min-height:44px;padding:var(--sp-1) var(--sp-2);border:0;background:var(--ink);color:var(--white);font:inherit;cursor:pointer}
+#builder.forward-builders :is(button,.dc-stage):focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+#builder.forward-builders .forward-builders__status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:640px){#builder.forward-builders{--in:32px}#builder.forward-builders .dc-card{width:min(280px,calc(100vw - 48px))}#builder.forward-builders .dc-stage{height:450px}}
+
+#builder.forward-builders .dc-card[role="button"]{cursor:pointer}
+#builder.forward-builders .dc-card:focus-visible{outline:var(--story-focus) solid var(--blue);outline-offset:var(--sp-1)}
+#builder.forward-builders .forward-builders__controls .craft-button:hover{background:var(--blue)}
+
+/* Builder cards now follow the hero without a visible section heading. */
+#builder.forward-builders .dc{margin-top:0}
+
+/* Frontier connects the builder stories to the user-supplied release showcase.
+   Hallmark · pre-emit critique: P4 H5 E4 S5 R5 V4 */
+#builder.forward-builders .frontier-link{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:var(--sp-3);margin-top:var(--sp-3);text-align:center;pointer-events:auto}
+#builder.forward-builders .frontier-link p{margin:0;min-width:0;max-width:100%;color:var(--story-muted);font-size:var(--para);line-height:1.5}
+#builder.forward-builders .frontier-link a{min-height:44px;max-width:100%;white-space:nowrap}
+#builder.forward-builders .frontier-link a:focus-visible{outline:var(--story-focus) solid var(--blue);outline-offset:var(--sp-1)}

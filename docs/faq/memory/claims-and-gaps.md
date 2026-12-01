@@ -1,0 +1,13 @@
+# Claims, qualifications and gaps
+
+1. Hierarchy: Starter Kit physical pp1/17 is categorical; FLATLAND pp6/32 retains managers/reporting lines and controls for safety, compliance, money and regulation. Use detailed qualification and acknowledge transition. FLATLAND p2 explicitly mixes practice and aspiration.
+2. Mission Elevate: Starter p22 specifies frontline builders. Broader eligibility is unverified.
+3. Value taxonomy: use Value Book dedicated value pages for the label/meaning pairing; Starter p20 layout differs. Keep source phrasing traceable.
+4. Financial discussion is direction, not an approved fact sheet. Spoken figures include 42.7% and 22.7% take rate; a 10% transaction margin; Zomato 19/19.1% and 5.6–5.7% ratios; an ambiguous 100,000 crore EBITDA reference; 13,000 crore GMV; 22,000 crore ARR; 3,000 crore IPO reference; 17–18x multiples; $5.2–5.3bn valuation. Denominators, entities, fiscal periods and current-versus-target status are unclear. Do not calculate, correct, compare or publish from these fragments. Obtain a finance-approved dated source.
+5. CarInfo 4.2 crore MAU, DAU/MAU superiority to Zomato, and engagement ratios are unverified discussion claims. Starter p7 has different ecosystem-scale wording; do not silently reconcile different audiences, periods or metrics.
+6. Ramp/Uber headcount, valuation and revenue/ARR comparisons and the unclear spoken India brand example are unverified. Do not use in published answers.
+7. Billion-dollar and rapid-growth story is ambition; do not promise a date, valuation or return. No current job-specific reporting structure, salary, hiring rounds, onboarding schedule, work-location policy or benefit eligibility is established by these sources.
+8. Frontier is a dated publisher showcase, reviewed 1 December 2026. A launch listing is not independent proof of universal adoption, current availability, performance, attribution to a particular person or who owns a tool. Avoid transferring Deployment partnership claims to Cars24. No need to reuse performance numbers in initial FAQs.
+9. Frontier HireOS does not establish every candidate’s hiring process. Launchpad does not establish universal staff access or entitlement. Zeus is described on the showcase as a model gateway; confirm internal access/ownership before changing the bot’s provider recommendation.
+10. Public source approval is separate from website deployment approval. Exact per-product Frontier anchors do not exist among inspected IDs; only #consumer, #enterprise and #vertical are verified category links. Do not invent product fragments.
+11. OCR/transcription and section rectangles require further verification. A null/unverified anchor must not masquerade as a working exact-section citation.
