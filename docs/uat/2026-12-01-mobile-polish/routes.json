@@ -1,0 +1,27 @@
+[
+  {
+    "step": "listing refresh and filter recovery",
+    "url": "http://127.0.0.1:5174/careers/"
+  },
+  {
+    "step": "role refreshed",
+    "url": "http://127.0.0.1:5174/careers/roles/a6a425523b4d48/",
+    "heading": "Improve the quality of cars through reliable inspections"
+  },
+  {
+    "step": "role dismissed",
+    "url": "http://127.0.0.1:5174/careers/"
+  },
+  {
+    "step": "builder refreshed",
+    "url": "http://127.0.0.1:5174/builders/manvi-mehrotra/"
+  },
+  {
+    "step": "builder next",
+    "url": "http://127.0.0.1:5174/builders/nishant-arora/"
+  },
+  {
+    "step": "builder dismissed",
+    "url": "http://127.0.0.1:5174/#builders"
+  }
+]

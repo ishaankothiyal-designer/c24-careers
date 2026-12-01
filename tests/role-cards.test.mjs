@@ -16,15 +16,15 @@ test('landing and listing cards are a single native link covering the entire car
     assert.ok(html.endsWith('</a>'));
     assert.equal((html.match(/<a\b/g) || []).length, 1);
     assert.doesNotMatch(html, /<button|tabindex=|onclick=|role="button"/);
-    assert.match(html, /<span class="role-card__link" aria-hidden="true"><span class="role-card__link-label">View role details/);
+    assert.ok(html.includes(`role-card__link-label">${listing ? 'View role details' : 'View problem'}`));
     assert.ok(html.includes(`data-job-id="${job.id}"`));
     assert.match(html, listing ? /<h2 class="role-card__title"/ : /<h3 class="role-card__title"/);
   }
   assert.match(liveJobCard(roles[1]), /Builder &lt;Listing&gt; &amp; &quot;Support&quot;/);
 });
 
-test('landing and listing reuse identical card content and differ only in layout/filter hooks and heading level', () => {
-  const normalize = html => html.replace('careers-card', 'problem-card').replace('data-department', 'data-problem-craft').replaceAll('h2', 'h3');
+test('landing keeps work and destination while listing also retains the official designation', () => {
+  const normalize = html => html.replace('careers-card', 'problem-card').replace('data-department', 'data-problem-craft').replaceAll('h2', 'h3').replace(/<p class="role-card__official-title">.*?<\/p>/,'').replaceAll('View role details','View problem');
   for (const job of roles) assert.equal(normalize(liveJobCard(job, true)), liveJobCard(job));
 });
 
@@ -44,14 +44,14 @@ test('role API failures produce recoverable visitor-facing messages and preserve
 
 
 test('problem statements use role focus and official titles remain in accessible names',()=>{
-  assert.equal(roleProblem({title:'Builder - Evaluation Engineer',department:'Home Inspection'}),'Help people trust the cars they buy');
-  assert.equal(roleProblem(roles[0]),'Build lasting relationships with key accounts');
+  assert.equal(roleProblem({title:'Builder - Evaluation Engineer',department:'Home Inspection'}),'Improve the quality of cars through reliable inspections');
+  assert.equal(roleProblem(roles[0]),'Build dealer trust to bring more cars onto Cars24');
   assert.equal(roleProblem({title:'New role',department:'New team'}),'Solve problems in New team');
   assert.equal(roleProblem({title:'New role'}),'Solve the next challenge at Cars24');
   const html=liveJobCard(roles[0]);
-  assert.match(html,/aria-label="View role: Build lasting relationships with key accounts. Builder - Key Accounts"/);
-  assert.match(html,/data-no-roll>Build lasting relationships with key accounts</);
-  assert.ok(html.indexOf('role-card__official-title')<html.indexOf('role-card__summary'));
+  assert.match(html,/aria-label="View problem: Build dealer trust to bring more cars onto Cars24. Builder - Key Accounts"/);
+  assert.match(html,/data-no-roll>Build dealer trust to bring more cars onto Cars24</);
+  assert.doesNotMatch(html,/class="role-card__official-title"/);
   assert.ok(html.includes(roleSummary(roles[0])));
   assert.doesNotMatch(html,/role-card__(?:metadata|experience|context)|Permanent|Delhi/);
   assert.doesNotMatch(html,/craft-experiments__tags|craft-tag--/);
@@ -71,7 +71,8 @@ test('role details retain location and experience helpers while cards show work 
   assert.equal(roleExperience({...job,experienceFrom:'1',experienceTo:'1'}),'1 year of experience');
   assert.equal(roleExperience({...job,experienceFrom:'bad'}),'');
   const html=liveJobCard(job);
-  assert.match(html,/<p class="role-card__official-title">Builder - Key Accounts<\/p>/);
+  assert.doesNotMatch(html,/class="role-card__official-title"/);
+  assert.match(liveJobCard(job,true),/<p class="role-card__official-title">Builder - Key Accounts<\/p>/);
   assert.doesNotMatch(html,/City 0|0–14|140 locations|Experience requirements|Permanent/);
   assert.ok(html.includes(roleSummary(job)));
 });
@@ -86,7 +87,9 @@ test('all reviewed roles keep text-only cards and a single detail action on both
       assert.ok(html.includes(roleSummary(job)));
       assert.ok(html.includes(job.title));
       assert.match(html, /href="\/careers\/roles\/reviewed-role\/"/);
-      assert.equal((html.match(/View role details/g) || []).length, 1);
+      const actionLabel = listing ? 'View role details' : 'View problem';
+      assert.equal((html.match(/class="role-card__link-label"/g) || []).length, 1);
+      assert.ok(html.includes(`aria-label="${actionLabel}: `), 'accessible name begins with the visible action');
       assert.equal((html.match(/<a\b/g) || []).length, 1);
     }
   }

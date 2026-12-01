@@ -1,0 +1,227 @@
+[
+  {
+    "font": "36px",
+    "lineHeight": "38.88px",
+    "margin": "0px",
+    "padding": "0px",
+    "rect": {
+      "bottom": 1417.015625,
+      "height": 38.875,
+      "left": 77.125,
+      "right": 312.875,
+      "top": 1378.140625,
+      "width": 235.75,
+      "x": 77.125,
+      "y": 1378.140625
+    },
+    "selector": "#company-title"
+  },
+  {
+    "font": "16px",
+    "lineHeight": "24px",
+    "margin": "0px",
+    "padding": "0px",
+    "rect": {
+      "bottom": 1901.203125,
+      "height": 436.1875,
+      "left": 20,
+      "right": 339.796875,
+      "top": 1465.015625,
+      "width": 319.796875,
+      "x": 20,
+      "y": 1465.015625
+    },
+    "selector": "#company-track .company-card"
+  },
+  {
+    "font": "36px",
+    "lineHeight": "38.88px",
+    "margin": "0px",
+    "padding": "0px",
+    "rect": {
+      "bottom": 2050.953125,
+      "height": 77.75,
+      "left": 20,
+      "right": 370,
+      "top": 1973.203125,
+      "width": 350,
+      "x": 20,
+      "y": 1973.203125
+    },
+    "selector": "#support-title"
+  },
+  {
+    "font": "16px",
+    "lineHeight": "24px",
+    "margin": "0px",
+    "padding": "24px 0px",
+    "rect": {
+      "bottom": 2231.2265625,
+      "height": 156.2734375,
+      "left": 20,
+      "right": 370,
+      "top": 2074.953125,
+      "width": 350,
+      "x": 20,
+      "y": 2074.953125
+    },
+    "selector": "#support .support-benefit"
+  },
+  {
+    "font": "36px",
+    "lineHeight": "38.88px",
+    "margin": "0px",
+    "padding": "0px",
+    "rect": {
+      "bottom": 3104.953125,
+      "height": 38.875,
+      "left": 20,
+      "right": 370,
+      "top": 3066.078125,
+      "width": 350,
+      "x": 20,
+      "y": 3066.078125
+    },
+    "selector": "#life-title"
+  },
+  {
+    "font": "16px",
+    "lineHeight": "24px",
+    "margin": "0px",
+    "padding": "0px",
+    "rect": {
+      "bottom": 3512.953125,
+      "height": 384,
+      "left": 20,
+      "right": 370,
+      "top": 3128.953125,
+      "width": 350,
+      "x": 20,
+      "y": 3128.953125
+    },
+    "selector": ".life-pillar"
+  },
+  {
+    "font": "36px",
+    "lineHeight": "38.88px",
+    "margin": "0px",
+    "padding": "0px",
+    "rect": {
+      "bottom": 7219.0859375,
+      "height": 77.75,
+      "left": 20,
+      "right": 370,
+      "top": 7141.3359375,
+      "width": 350,
+      "x": 20,
+      "y": 7141.3359375
+    },
+    "selector": "#enterprise-faq-heading"
+  },
+  {
+    "font": "16px",
+    "lineHeight": "24px",
+    "margin": "0px",
+    "padding": "0px",
+    "rect": {
+      "bottom": 8038.84375,
+      "height": 787.7578125,
+      "left": 20,
+      "right": 370,
+      "top": 7251.0859375,
+      "width": 350,
+      "x": 20,
+      "y": 7251.0859375
+    },
+    "selector": ".faq__list"
+  },
+  {
+    "font": "32px",
+    "lineHeight": "35.2px",
+    "margin": "0px",
+    "padding": "0px",
+    "rect": {
+      "bottom": 4476.1484375,
+      "height": 35.1953125,
+      "left": 20,
+      "right": 370,
+      "top": 4440.953125,
+      "width": 350,
+      "x": 20,
+      "y": 4440.953125
+    },
+    "selector": "#letter-title"
+  },
+  {
+    "font": "17px",
+    "lineHeight": "29.75px",
+    "margin": "0px",
+    "padding": "40px 28px",
+    "rect": {
+      "bottom": 5274.4609375,
+      "height": 774.3125,
+      "left": 20,
+      "right": 370,
+      "top": 4500.1484375,
+      "width": 350,
+      "x": 20,
+      "y": 4500.1484375
+    },
+    "selector": "[data-paper-sheet]"
+  },
+  {
+    "missing": true,
+    "selector": "#problem-track .role-card__summary"
+  },
+  {
+    "font": "16px",
+    "lineHeight": "21.76px",
+    "margin": "0px",
+    "padding": "0px",
+    "rect": {
+      "bottom": 1833.203125,
+      "height": 87.03125,
+      "left": 36,
+      "right": 323.796875,
+      "top": 1746.171875,
+      "width": 287.796875,
+      "x": 36,
+      "y": 1746.171875
+    },
+    "selector": "#company .company-card__body p"
+  },
+  {
+    "font": "16px",
+    "lineHeight": "21.76px",
+    "margin": "0px",
+    "padding": "0px",
+    "rect": {
+      "bottom": 2207.2265625,
+      "height": 65.2734375,
+      "left": 20,
+      "right": 370,
+      "top": 2141.953125,
+      "width": 350,
+      "x": 20,
+      "y": 2141.953125
+    },
+    "selector": "#support .support-benefit p"
+  },
+  {
+    "font": "16px",
+    "lineHeight": "24px",
+    "margin": "0px",
+    "padding": "0px",
+    "rect": {
+      "bottom": 3439.953125,
+      "height": 48,
+      "left": 45,
+      "right": 345,
+      "top": 3391.953125,
+      "width": 300,
+      "x": 45,
+      "y": 3391.953125
+    },
+    "selector": ".life-pillar__summary"
+  }
+]

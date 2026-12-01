@@ -1,0 +1,37 @@
+[
+  {
+    "canvas": "none",
+    "height": 768,
+    "opacity": "1",
+    "overflow": false,
+    "width": 1023
+  },
+  {
+    "canvas": "block",
+    "height": 768,
+    "opacity": "0",
+    "overflow": false,
+    "width": 1024
+  },
+  {
+    "canvas": "none",
+    "height": 740,
+    "opacity": "1",
+    "overflow": false,
+    "width": 1280
+  },
+  {
+    "canvas": "block",
+    "height": 741,
+    "opacity": "0",
+    "overflow": false,
+    "width": 1280
+  },
+  {
+    "canvas": "block",
+    "height": 900,
+    "opacity": "0",
+    "overflow": false,
+    "width": 1440
+  }
+]

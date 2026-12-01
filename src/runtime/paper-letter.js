@@ -10,9 +10,9 @@ export function initializePaperLetter() {
     if (root.dataset.paperInitialized) return;
     root.dataset.paperInitialized = 'true';
     const motion = matchMedia('(prefers-reduced-motion: reduce)');
-    const crampedViewport = matchMedia('(max-width:767px), (max-height:700px) and (orientation:landscape)');
+    const crampedViewport = matchMedia('(max-width:1023px), (max-height:740px) and (orientation:landscape)');
     const isStatic = () => motion.matches || crampedViewport.matches;
-    let scene, loading = false, visible = false, current = 1, writing = 0, frame = 0, lastTick = 0;
+    let scene, loading = false, visible = false, current = 1, writing = 0, unfolded = false, frame = 0, lastTick = 0;
     const smooth = (a, b, value) => { const x = Math.max(0, Math.min(1, (value-a)/(b-a))); return x*x*(3-2*x); };
     const getTarget = () => {
       const rect = root.getBoundingClientRect();
@@ -21,7 +21,9 @@ export function initializePaperLetter() {
       if (rect.top > innerHeight + 80) writing = 0;
       else writing = Math.max(writing, progress < .29 ? .5*smooth(.11,.29,progress) : .5+.5*smooth(.29,.46,progress));
       root.dataset.paperWriting = writing.toFixed(3);
-      return 1 - smooth(.08,.29,progress)*(1-smooth(.53,.72,progress));
+      // Hold the open pose for this visit, including reverse scrolling.
+      if (progress >= .29) unfolded = true;
+      return unfolded ? 0 : 1 - smooth(.08,.29,progress);
     };
     const tick = now => {
       frame = 0;
@@ -30,9 +32,8 @@ export function initializePaperLetter() {
       const target = getTarget(); current += (target-current)*.14;
       if (Math.abs(target-current)<.001) current = target;
       // Continue handwriting while the fully opened paper is being read, even
-      // when scrolling pauses. Scroll progress can catch up before refolding.
-      const progress = Number(root.dataset.paperProgress);
-      const writingWhileOpen = current < .012 && progress >= .29 && progress < .53 && writing < 1;
+      // when scrolling pauses or reverses after the paper has opened.
+      const writingWhileOpen = unfolded && current < .012 && writing < 1;
       if (writingWhileOpen) writing = Math.min(1,writing+elapsed*.5/2.6);
       root.dataset.paperWriting = writing.toFixed(3);
       scene.update(current, writing);
@@ -83,7 +84,7 @@ export function initializePaperLetter() {
         cancelAnimationFrame(frame);frame=0;
         // Retreat above the section creates a fresh entrance, not an exit erase.
         if (root.getBoundingClientRect().top >= innerHeight) {
-          writing = 0;current = 1;root.dataset.paperWriting = '0.000';
+          unfolded = false;writing = 0;current = 1;root.dataset.paperWriting = '0.000';
           root.dataset.paperCrumple = '1.000';root.classList.remove('is-paper-readable');
         }
       }

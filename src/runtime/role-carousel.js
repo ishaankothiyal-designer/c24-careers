@@ -3,7 +3,7 @@ export function nearestRoleIndex(positions, left) {
   if (!positions.length) return -1;
   return positions.reduce((best, position, index) => Math.abs(position-left) < Math.abs(positions[best]-left) ? index : best, 0);
 }
-export function initializeRoleCarousel(track, {onChange, reduce = matchMedia('(prefers-reduced-motion: reduce)'), viewport = window} = {}) {
+export function initializeRoleCarousel(track, {onChange, reduce = matchMedia('(prefers-reduced-motion: reduce)'), viewport = window, loop = false, animate = false} = {}) {
   let active=0, frame=0, gestureFrame=0, pending=null, drag=null, touch=null, dragged=false;
   const intentDistance=6, commitDistance=18;
   const slides=()=>[...track.children];
@@ -26,10 +26,11 @@ export function initializeRoleCarousel(track, {onChange, reduce = matchMedia('(p
   const scroll=()=>{if(!frame)frame=viewport.requestAnimationFrame(update);};
   const go=(index,instant=false)=>{
     const items=slides();if(!items.length)return;
-    index=Math.max(0,Math.min(items.length-1,index));
-    pending=instant||reduce.matches?null:index;
+    index=loop?((index%items.length)+items.length)%items.length:Math.max(0,Math.min(items.length-1,index));
+    const smooth=animate && !instant && !reduce.matches;
+    pending=smooth?index:null;
     select(index);
-    track.scrollTo({left:positions()[index],behavior:instant||reduce.matches?'instant':'smooth'});
+    track.scrollTo({left:positions()[index],behavior:smooth?'smooth':'instant'});
   };
   const key=event=>{
     if(event.target!==track || !['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;
@@ -100,7 +101,13 @@ export function initializeRoleCarousel(track, {onChange, reduce = matchMedia('(p
   track.addEventListener('scroll',scroll,{passive:true});track.addEventListener('keydown',key);
   track.addEventListener('pointerdown',down);track.addEventListener('pointermove',move);track.addEventListener('pointerup',up);track.addEventListener('pointercancel',up);track.addEventListener('lostpointercapture',up);track.addEventListener('click',click,true);
   track.addEventListener('touchstart',touchStart,{passive:true});track.addEventListener('touchmove',touchMove,{passive:true});track.addEventListener('touchend',touchEnd,{passive:true});track.addEventListener('touchcancel',touchCancel,{passive:true});track.addEventListener('dragstart',nativeDrag);track.addEventListener('scrollend',settled);
-  const resize=new ResizeObserver(()=>go(active,true));resize.observe(track);
+  let measuredWidth=track.clientWidth;
+  const resize=new ResizeObserver(()=>{
+    // A newly selected photo can change panel height while the rail is moving.
+    // Only width changes alter horizontal destinations; do not cancel that slide.
+    if(animate && track.clientWidth===measuredWidth)return;
+    measuredWidth=track.clientWidth;go(active,true);
+  });resize.observe(track);
   return {go,refresh(index=active){active=index;go(index,true);},destroy(){
     viewport.cancelAnimationFrame(frame);viewport.cancelAnimationFrame(gestureFrame);resize.disconnect();
     for(const [name,handler] of [['scroll',scroll],['keydown',key],['pointerdown',down],['pointermove',move],['pointerup',up],['pointercancel',up],['lostpointercapture',up]])track.removeEventListener(name,handler);

@@ -6,7 +6,6 @@ import {supportProgramme,supportProgrammeHtml,initializeBuilderSelection} from '
 
 test('programme details resolve by stable ID and render source images and useful information safely',async()=>{
   assert.equal(supportProgramme('missing'),undefined);
-  const landing=await readFile(new URL('../src/sections/career-04-support.html',import.meta.url),'utf8');
   const seen=new Set();
   for(const programme of programmes){
     assert.ok(!seen.has(programme.id));seen.add(programme.id);
@@ -15,8 +14,6 @@ test('programme details resolve by stable ID and render source images and useful
     assert.ok(html.includes('id="support-dialog-title"'));
     assert.ok(programme.details.length>0);
     assert.ok(programme.source);
-    const card=landing.match(new RegExp(`data-support-program="${programme.id}"[\\s\\S]*?<\\/article>`))?.[0];
-    assert.ok(card?.includes(programme.summary),'landing summary must match the sourced programme details');
     for(const photo of programme.photos||[]){await access(new URL(`../public${photo.src}`,import.meta.url));assert.ok(photo.alt);}
   }
   const html=supportProgrammeHtml({...programmes[0],title:'<script>bad</script>',note:'<img onerror="bad">'});

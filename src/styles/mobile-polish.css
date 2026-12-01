@@ -1,0 +1,38 @@
+/* Shared handheld reading rhythm, with explicit card-family exceptions. */
+/* Let enlarged action text wrap inside the link instead of clipping at the card. */
+html[data-careers-foundation] .role-card__link-label {
+  display:block;min-width:0;max-width:100%;white-space:normal;
+}
+html[data-careers-foundation] .role-card__link-label>span {margin-inline-start:4px;}
+html[data-careers-foundation] #company .company-track {
+  margin-top:calc(var(--layout-content-gap) - 16px);padding-top:16px;
+}
+@media(max-width:1023px) {
+  html[data-careers-foundation] {--card-leading-copy:1.5;}
+  #enterprise-faq > .container {row-gap:24px;}
+  html[data-careers-foundation] #letter:is(.is-paper-reduced,.is-paper-short,[data-paper-state="fallback"]) {
+    padding-block:48px!important;
+  }
+  html[data-careers-foundation] #letter:is(.is-paper-reduced,.is-paper-short,[data-paper-state="fallback"]) .paper-letter__intro h2 {
+    font-size:var(--type-h2);line-height:var(--type-heading-line);
+  }
+  html[data-careers-foundation] #problems #problem-track .role-card__summary,
+  html[data-careers-foundation] .careers-page .role-card__summary,
+  html[data-careers-foundation] #builder .builder-summary,
+  html[data-careers-foundation] #support .support-benefit p,
+  html[data-careers-foundation] #life .life-pillar__summary {line-height:1.5;}
+}
+@media(max-width:600px) {
+  html[data-careers-foundation] .page-root>main>#builder-values.builder-values-section {--value-card-inset:24px;}
+}
+/* Match the Ecosystem's quiet image state; color belongs to direct engagement. */
+html[data-careers-foundation] #life .life-pillar__media img {
+  filter:grayscale(1);transition:filter .28s ease!important;
+}
+html[data-careers-foundation] #life .life-pillar:focus-visible .life-pillar__media img {filter:grayscale(0);}
+@media(hover:hover) and (pointer:fine) {
+  html[data-careers-foundation] #life .life-pillar:hover .life-pillar__media img {filter:grayscale(0);}
+}
+@media(prefers-reduced-motion:reduce) {
+  html[data-careers-foundation] #life .life-pillar__media img {transition:none!important;}
+}

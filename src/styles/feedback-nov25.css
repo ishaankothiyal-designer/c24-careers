@@ -37,8 +37,16 @@
   padding-bottom: 12px;
 }
 .life-carousel__track::-webkit-scrollbar { display: none; }
-.life-carousel__track > figure { flex: 0 0 82%; min-width: 0; margin: 0; scroll-snap-align: start; }
-.life-carousel__track img { display: block; width: 100%; height: clamp(260px, 42vw, 560px); object-fit: contain; background: var(--sticker-cream); }
+/* Let even the final narrow card align with the starting inset. */
+.life-carousel__track::after { content: ""; flex: 0 0 max(0px, calc(100% - var(--life-image-height) * var(--life-last-width) / var(--life-last-height))); margin-inline-start: calc(-1 * var(--sp-3)); }
+.life-carousel__track > figure { flex: 0 0 auto; width: auto; min-width: 0; margin: 0; scroll-snap-align: start; }
+.life-carousel__track { --life-image-height: clamp(260px, 32vw, 460px); align-items: flex-start; }
+/* Native image proportions make every frame edge-to-edge without cropping or stretching. */
+.life-carousel__track img { display: block; width: auto; height: var(--life-image-height); aspect-ratio: var(--life-image-ratio); object-fit: cover; }
+.life-carousel__track figcaption { width: 0; min-width: 100%; box-sizing: border-box; }
+.life-carousel__track figcaption > div { min-width: 0; }
+.life-carousel__track figcaption strong { display: block; font-weight: var(--type-weight-heading); }
+.life-carousel__track figcaption small { display: block; margin-top: var(--sp-1); font-size: inherit; color: var(--story-muted); }
 .life-carousel__track figcaption { display: flex; align-items: baseline; gap: var(--sp-2); padding-block: var(--sp-2); font-size: var(--story-small); }
 .life-carousel__track figcaption span { color: var(--story-muted); }
 .life-carousel .landing-carousel__toolbar { display: flex; justify-content: space-between; align-items: center; }
@@ -47,8 +55,7 @@
 @media(max-width:767px) {
   .hero .hero__title { max-width: 21ch; }
   .hero__actions { flex-wrap: wrap; }
-  .life-carousel__track > figure { flex-basis: 92%; }
-  .life-carousel__track img { height: clamp(230px, 68vw, 420px); }
+  .life-carousel__track { --life-image-height: calc((100vw - 2 * var(--pad-x)) * 9 / 16); }
   .ambition-stickers[data-illustration-version="stickers"] .ambition-stack__card--ownership { padding-inline: 36px; }
 }
 @media(prefers-reduced-motion:reduce) { .life-carousel__track { scroll-behavior: auto; } }

@@ -26,11 +26,9 @@ test('support reuses the builder reel and cycles through its original cards with
   assert.equal(previous.disabled,false);
 });
 
-test('support places its viewport outside the constrained heading container',async()=>{
+test('support presents six static benefits without images or carousel/dialog controls',async()=>{
   const html=await readFile(new URL('../src/sections/career-04-support.html',import.meta.url),'utf8');
-  assert.match(html,/data-craft-work data-auto-reel/);
-  assert.match(html,/<\/div><\/div><\/div><div class="craft-work__carousel"><div class="craft-work__viewport"/);
-  assert.match(html,/data-craft-work-track/);
-  assert.equal((html.match(/class="policy-card craft-work__card"/g)||[]).length,7);
-  assert.doesNotMatch(html,/class="policy-grid"/);
+  assert.match(html, /How we take care of you/);
+  assert.equal((html.match(/class="support-benefit"/g)||[]).length,6);
+  assert.doesNotMatch(html, /<img|data-craft-work|data-auto-reel|data-support-program|role="button"|<button/);
 });

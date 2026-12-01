@@ -1,0 +1,99 @@
+/* Three explicit culture choices; photography remains faithful to its source. */
+html[data-careers-foundation] #life.life-galleries .life-galleries__head {text-align:center;margin-bottom:var(--section-intro-gap);}
+html[data-careers-foundation] #life.life-galleries h2 {max-width:none;margin:0;}
+html[data-careers-foundation] #life .life-galleries__grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;}
+html[data-careers-foundation] #life .life-pillar {min-width:0;display:flex;flex-direction:column;overflow:hidden;padding:0;text-align:left;cursor:pointer;border:1px solid var(--cf-line);border-radius:var(--forward-card-radius);background:var(--cf-paper);color:var(--cf-ink);box-shadow:var(--forward-card-shadow);font-family:var(--font-body);}
+html[data-careers-foundation] #life .life-pillar__media {display:block;width:100%;background:var(--cf-quiet);}
+html[data-careers-foundation] #life .life-pillar__media img {display:block;width:100%;height:auto;}
+html[data-careers-foundation] #life .life-pillar__copy {display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:24px;flex:1;}
+html[data-careers-foundation] #life .life-pillar__title {font-size:var(--card-type-title);font-weight:var(--card-weight-title);line-height:1.3;}
+html[data-careers-foundation] #life .life-pillar__summary {font-size:var(--card-type-body);line-height:1.5;color:var(--cf-muted);}
+html[data-careers-foundation] #life .life-pillar__action {margin-top:auto;padding-top:12px;color:var(--cf-brand);font-size:var(--card-type-body);font-weight:500;}
+html[data-careers-foundation] #life .life-pillar__statement {display:flex;align-items:center;width:100%;min-height:180px;padding:32px 24px;background:var(--cf-quiet);color:var(--cf-brand);font-size:clamp(24px,2.5vw,36px);font-weight:600;line-height:1.2;}
+html[data-careers-foundation] #life .life-pillar:hover {border-color:var(--cf-brand);}
+html[data-careers-foundation] #life .life-pillar:focus-visible {outline:3px solid var(--cf-brand);outline-offset:5px;}
+.life-popup .life-story {display:flex;flex-direction:column;gap:24px;}
+.life-popup .life-story__media {display:flex;flex-direction:column;align-items:center;}
+.life-popup .life-story__media img {display:block;width:auto;max-width:100%;height:auto;max-height:52svh;object-fit:contain;border-radius:var(--forward-portrait-radius);}
+.life-popup .life-story__copy {max-width:60ch;margin-inline:auto;width:100%;}
+.life-popup .life-story__copy h2 {margin:0 0 12px;font-size:clamp(24px,3vw,36px);line-height:1.2;}
+.life-popup .life-story__copy p {font-size:16px;line-height:1.55;margin:0 0 12px;}
+.life-popup .life-story__copy .life-story__date,.life-popup .life-story__copy .life-story__note {color:var(--cf-muted);font-size:14px;}
+.life-popup .life-story--text {padding-block:48px;min-height:280px;justify-content:center;}
+.life-popup [hidden] {display:none !important;}
+.life-popup .life-story__error {padding:32px 16px;}
+.life-popup .life-story__error button {color:var(--cf-brand);min-height:44px;text-decoration:underline;}
+
+@media(max-width:600px) {html[data-careers-foundation] #life .life-pillar__copy {padding:24px;} .life-popup .life-story__media img {max-height:46svh;}}
+
+/* Photo stories are compact compositions, rather than full-height job sheets.
+   Keep unused viewport space on the backdrop, outside the white reading card. */
+.life-popup .role-carousel {justify-content:center;gap:8px;}
+.life-popup .role-carousel__topbar {min-height:var(--role-carousel-toolbar);flex:0 0 auto;}
+.life-popup .role-carousel__topbar > p {line-height:1.35;}
+.life-popup .role-carousel__track {flex:0 1 auto;align-items:center;max-height:calc(100dvh - var(--role-carousel-toolbar) - 40px);}
+.life-popup .role-carousel__slide {height:auto;max-height:calc(100dvh - var(--role-carousel-toolbar) - 40px);}
+.life-popup .role-carousel__reading {flex:0 1 auto;scrollbar-gutter:auto;}
+.life-popup .life-story {gap:0;}
+.life-popup .life-story__copy {padding:24px;box-sizing:border-box;}
+.life-popup .life-story__copy > :last-child {margin-bottom:0;}
+.life-popup .life-story--text {padding:8px 0;min-height:0;}
+@media(max-height:500px) {
+  .life-popup .life-story__media img {max-height:42svh;}
+  .life-popup .life-story__copy {padding:16px 24px;}
+}
+
+/* December 1: consistent overview crops; gallery photos retain full composition. */
+html[data-careers-foundation] #life .life-pillar__media {
+  height:220px;overflow:hidden;flex:none;
+}
+html[data-careers-foundation] #life .life-pillar__media img {
+  width:100%;height:100%;object-fit:cover;object-position:center;
+}
+@media(max-width:600px) {
+  html[data-careers-foundation] #life .life-pillar__media {height:200px;}
+}
+html[data-careers-foundation] #life .life-pillar__media {position:relative;}
+html[data-careers-foundation] #life .life-pillar__image-label {
+  position:absolute;left:12px;bottom:12px;padding:4px 8px;border-radius:4px;
+  background:rgb(10 10 10 / .8);color:white;font-size:12px;line-height:1.4;font-weight:500;
+}
+.life-popup .life-story__copy .life-story__credit {color:var(--cf-muted);font-size:12px;}
+#life .life-pillar__image-description {
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+  clip-path:inset(50%);white-space:nowrap;border:0;
+}
+
+/* Give the photo and caption one shared inset inside a rounded reading card. */
+html[data-careers-foundation] .life-popup .role-carousel__slide {border-radius:24px!important;}
+.life-popup .life-story {padding:24px;box-sizing:border-box;}
+.life-popup .life-story__media img {width:100%;height:auto;max-height:none;border-radius:16px;}
+.life-popup .life-story__copy {max-width:none;margin:0;padding:24px 0 0;}
+.life-popup .life-story--text .life-story__copy {padding-top:0;}
+@media(max-width:600px) {
+  html[data-careers-foundation] .life-popup .role-carousel__slide {border-radius:20px!important;}
+  .life-popup .life-story {padding:16px;}
+  .life-popup .life-story__media img {border-radius:12px;}
+  .life-popup .life-story__copy {padding:20px 0 0;}
+}
+
+/* Keep three comfortable cards on desktop; reveal the next card in a native rail below. */
+html[data-careers-foundation] #life .life-galleries__head {display:flex;align-items:center;justify-content:space-between;gap:24px;}
+html[data-careers-foundation] #life .life-galleries__controls {display:flex;flex:none;gap:8px;}
+html[data-careers-foundation] #life .life-galleries__controls[hidden] {display:none;}
+html[data-careers-foundation] #life .life-galleries__controls .company-arrow {position:static;transform:none;min-width:44px;min-height:44px;}
+html[data-careers-foundation] #life .life-galleries__controls button:disabled {opacity:.35;cursor:default;}
+@media(max-width:1100px) {
+  html[data-careers-foundation] #life .life-galleries__grid {
+    grid-template-columns:none;grid-auto-flow:column;
+    grid-auto-columns:clamp(280px,calc((100% - 36px) / 2.5),360px);gap:24px;
+    overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;
+    scrollbar-width:none;padding:6px;margin:-6px;scroll-padding-inline:6px;
+  }
+  html[data-careers-foundation] #life .life-galleries__grid::-webkit-scrollbar {display:none;}
+  html[data-careers-foundation] #life .life-pillar {scroll-snap-align:start;}
+}
+@media(max-width:600px) {
+  html[data-careers-foundation] #life .life-galleries__head {gap:16px;align-items:flex-start;}
+  html[data-careers-foundation] #life .life-galleries__grid {grid-auto-columns: min(82%,320px);gap:16px;}
+}

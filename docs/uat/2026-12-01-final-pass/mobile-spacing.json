@@ -1,0 +1,50 @@
+[
+  {
+    "paddingBottom": "0px",
+    "paddingTop": "65px",
+    "section": ".hero",
+    "width": 390
+  },
+  {
+    "paddingBottom": "40px",
+    "paddingTop": "48px",
+    "section": "#problems",
+    "width": 390
+  },
+  {
+    "paddingBottom": "0px",
+    "paddingTop": "48px",
+    "section": "#company",
+    "width": 390
+  },
+  {
+    "paddingBottom": "48px",
+    "paddingTop": "48px",
+    "section": "#support",
+    "width": 390
+  },
+  {
+    "paddingBottom": "48px",
+    "paddingTop": "48px",
+    "section": "#life",
+    "width": 390
+  },
+  {
+    "paddingBottom": "64px",
+    "paddingTop": "64px",
+    "section": "#letter",
+    "width": 390
+  },
+  {
+    "paddingBottom": "48px",
+    "paddingTop": "48px",
+    "section": "#builder-values",
+    "width": 390
+  },
+  {
+    "paddingBottom": "48px",
+    "paddingTop": "48px",
+    "section": "#enterprise-faq",
+    "width": 390
+  }
+]

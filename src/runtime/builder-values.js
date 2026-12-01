@@ -1,3 +1,4 @@
+import { initializeValueDrawings } from './builder-value-art.js';
 /* Manual values carousel. Careers' manual ambition/craft-work reel
  * supplies the interaction reference; every value remains readable to AT.
  * Visible range counts cards at least halfway in view, falling back to the
@@ -22,6 +23,11 @@ export function clampValuesPosition(position, maximum) {
 export function initializeBuilderValues(root = document) {
   const track = root.querySelector('#builder-values-track');
   if (!track || track.dataset.valuesWired) return () => {};
+  if (track.hasAttribute?.('data-values-cards')) {
+    track.dataset.valuesWired = 'true';
+    const dispose = initializeValueDrawings(track);
+    return () => { dispose(); delete track.dataset.valuesWired; };
+  }
   const cards = [...track.querySelectorAll('.value-story')];
   if (!cards.length) return () => {};
   track.dataset.valuesWired = 'true';

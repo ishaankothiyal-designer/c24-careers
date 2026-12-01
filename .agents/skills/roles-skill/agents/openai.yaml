@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roles Skill"
+  short_description: "Write clear, problem-first careers role cards"
+  default_prompt: "Use $roles-skill to rewrite role cards around specific business problems and clear next actions."

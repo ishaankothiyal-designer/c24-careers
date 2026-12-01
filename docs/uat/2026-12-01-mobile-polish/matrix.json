@@ -1,0 +1,795 @@
+[
+  {
+    "companyBodyLine": "24px",
+    "companyGap": 24,
+    "faqGap": 24,
+    "founderHeading": "36px",
+    "founderPadding": "48px",
+    "headers": [
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Problems you could work on"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "The Ecosystem"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "How we take care of you"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Life at Cars24"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "A note from our founder"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Our values"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Frequently asked questions"
+      }
+    ],
+    "height": 740,
+    "lifeBodyLine": "24px",
+    "overflow": false,
+    "pageGutter": 20,
+    "problemGap": "16px",
+    "problemHeights": [
+      321,
+      321,
+      321,
+      321,
+      321,
+      321,
+      321
+    ],
+    "supportBodyLine": "24px",
+    "valuesInset": "24px",
+    "width": 320
+  },
+  {
+    "companyBodyLine": "24px",
+    "companyGap": 24,
+    "faqGap": 24,
+    "founderHeading": "36px",
+    "founderPadding": "48px",
+    "headers": [
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Problems you could work on"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "The Ecosystem"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "How we take care of you"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Life at Cars24"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "A note from our founder"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Our values"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Frequently asked questions"
+      }
+    ],
+    "height": 800,
+    "lifeBodyLine": "24px",
+    "overflow": false,
+    "pageGutter": 20,
+    "problemGap": "16px",
+    "problemHeights": [
+      299,
+      299,
+      299,
+      299,
+      299,
+      299,
+      299
+    ],
+    "supportBodyLine": "24px",
+    "valuesInset": "24px",
+    "width": 360
+  },
+  {
+    "companyBodyLine": "24px",
+    "companyGap": 24,
+    "faqGap": 24,
+    "founderHeading": "36px",
+    "founderPadding": "48px",
+    "headers": [
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Problems you could work on"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "The Ecosystem"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "How we take care of you"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Life at Cars24"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "A note from our founder"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Our values"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Frequently asked questions"
+      }
+    ],
+    "height": 812,
+    "lifeBodyLine": "24px",
+    "overflow": false,
+    "pageGutter": 20,
+    "problemGap": "16px",
+    "problemHeights": [
+      299,
+      299,
+      299,
+      299,
+      299,
+      299,
+      299
+    ],
+    "supportBodyLine": "24px",
+    "valuesInset": "24px",
+    "width": 375
+  },
+  {
+    "companyBodyLine": "24px",
+    "companyGap": 24,
+    "faqGap": 24,
+    "founderHeading": "36px",
+    "founderPadding": "48px",
+    "headers": [
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Problems you could work on"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "The Ecosystem"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "How we take care of you"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Life at Cars24"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "A note from our founder"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Our values"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Frequently asked questions"
+      }
+    ],
+    "height": 844,
+    "lifeBodyLine": "24px",
+    "overflow": false,
+    "pageGutter": 20,
+    "problemGap": "16px",
+    "problemHeights": [
+      299,
+      299,
+      299,
+      299,
+      299,
+      299,
+      299
+    ],
+    "supportBodyLine": "24px",
+    "valuesInset": "24px",
+    "width": 390
+  },
+  {
+    "companyBodyLine": "24px",
+    "companyGap": 24,
+    "faqGap": 24,
+    "founderHeading": "36px",
+    "founderPadding": "48px",
+    "headers": [
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Problems you could work on"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "The Ecosystem"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "How we take care of you"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Life at Cars24"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "A note from our founder"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Our values"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Frequently asked questions"
+      }
+    ],
+    "height": 896,
+    "lifeBodyLine": "24px",
+    "overflow": false,
+    "pageGutter": 20,
+    "problemGap": "16px",
+    "problemHeights": [
+      299,
+      299,
+      299,
+      299,
+      299,
+      299,
+      299
+    ],
+    "supportBodyLine": "24px",
+    "valuesInset": "24px",
+    "width": 414
+  },
+  {
+    "companyBodyLine": "24px",
+    "companyGap": 24,
+    "faqGap": 24,
+    "founderHeading": "36px",
+    "founderPadding": "48px",
+    "headers": [
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Problems you could work on"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "The Ecosystem"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "How we take care of you"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Life at Cars24"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "A note from our founder"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Our values"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Frequently asked questions"
+      }
+    ],
+    "height": 932,
+    "lifeBodyLine": "24px",
+    "overflow": false,
+    "pageGutter": 20,
+    "problemGap": "16px",
+    "problemHeights": [
+      299,
+      299,
+      299,
+      299,
+      299,
+      299,
+      299
+    ],
+    "supportBodyLine": "24px",
+    "valuesInset": "24px",
+    "width": 430
+  },
+  {
+    "companyBodyLine": "24px",
+    "companyGap": 24,
+    "faqGap": 24,
+    "founderHeading": "36px",
+    "founderPadding": "48px",
+    "headers": [
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Problems you could work on"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "The Ecosystem"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "How we take care of you"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Life at Cars24"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "A note from our founder"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Our values"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Frequently asked questions"
+      }
+    ],
+    "height": 375,
+    "lifeBodyLine": "24px",
+    "overflow": false,
+    "pageGutter": 20,
+    "problemGap": "16px",
+    "problemHeights": [
+      299,
+      299,
+      299,
+      299,
+      299,
+      299,
+      299
+    ],
+    "supportBodyLine": "24px",
+    "valuesInset": "20.01px",
+    "width": 667
+  },
+  {
+    "companyBodyLine": "24px",
+    "companyGap": 24,
+    "faqGap": 24,
+    "founderHeading": "36px",
+    "founderPadding": "48px",
+    "headers": [
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Problems you could work on"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "The Ecosystem"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "How we take care of you"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Life at Cars24"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "A note from our founder"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Our values"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Frequently asked questions"
+      }
+    ],
+    "height": 390,
+    "lifeBodyLine": "24px",
+    "overflow": false,
+    "pageGutter": 24.46875,
+    "problemGap": "16px",
+    "problemHeights": [
+      299,
+      299,
+      299,
+      299,
+      299,
+      299,
+      299
+    ],
+    "supportBodyLine": "24px",
+    "valuesInset": "25.32px",
+    "width": 844
+  },
+  {
+    "companyBodyLine": "24px",
+    "companyGap": 24,
+    "faqGap": 24,
+    "founderHeading": "36px",
+    "founderPadding": "48px",
+    "headers": [
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Problems you could work on"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "The Ecosystem"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "How we take care of you"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Life at Cars24"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "A note from our founder"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Our values"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Frequently asked questions"
+      }
+    ],
+    "height": 1024,
+    "lifeBodyLine": "24px",
+    "overflow": false,
+    "pageGutter": 22.265625,
+    "problemGap": "16px",
+    "problemHeights": [
+      299,
+      299,
+      299,
+      299,
+      299,
+      299,
+      299
+    ],
+    "supportBodyLine": "24px",
+    "valuesInset": "23.04px",
+    "width": 768
+  },
+  {
+    "companyBodyLine": "24px",
+    "companyGap": 24,
+    "faqGap": 24,
+    "founderHeading": "36px",
+    "founderPadding": "48px",
+    "headers": [
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Problems you could work on"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "The Ecosystem"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "How we take care of you"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Life at Cars24"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "A note from our founder"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Our values"
+      },
+      {
+        "line": "38.88px",
+        "size": "36px",
+        "text": "Frequently asked questions"
+      }
+    ],
+    "height": 1112,
+    "lifeBodyLine": "24px",
+    "overflow": false,
+    "pageGutter": 24.1796875,
+    "problemGap": "16px",
+    "problemHeights": [
+      299,
+      299,
+      299,
+      299,
+      299,
+      299,
+      299
+    ],
+    "supportBodyLine": "24px",
+    "valuesInset": "25.02px",
+    "width": 834
+  },
+  {
+    "companyBodyLine": "21.76px",
+    "companyGap": 54.71875,
+    "faqGap": -83.15625,
+    "founderHeading": "35.84px",
+    "founderPadding": "0px",
+    "headers": [
+      {
+        "line": "41.5826px",
+        "size": "38.5024px",
+        "text": "Problems you could work on"
+      },
+      {
+        "line": "41.5826px",
+        "size": "38.5024px",
+        "text": "The Ecosystem"
+      },
+      {
+        "line": "41.5826px",
+        "size": "38.5024px",
+        "text": "How we take care of you"
+      },
+      {
+        "line": "41.5826px",
+        "size": "38.5024px",
+        "text": "Life at Cars24"
+      },
+      {
+        "line": "39.424px",
+        "size": "35.84px",
+        "text": "A note from our founder"
+      },
+      {
+        "line": "41.5826px",
+        "size": "38.5024px",
+        "text": "Our values"
+      },
+      {
+        "line": "41.5826px",
+        "size": "38.5024px",
+        "text": "Frequently asked questions"
+      }
+    ],
+    "height": 768,
+    "lifeBodyLine": "24px",
+    "overflow": false,
+    "pageGutter": 29.6953125,
+    "problemGap": "16px",
+    "problemHeights": [
+      299,
+      299,
+      299,
+      299,
+      299,
+      299,
+      299
+    ],
+    "supportBodyLine": "21.76px",
+    "valuesInset": "30.72px",
+    "width": 1024
+  },
+  {
+    "companyBodyLine": "21.76px",
+    "companyGap": 62.3984375,
+    "faqGap": -103.9375,
+    "founderHeading": "44.8px",
+    "founderPadding": "0px",
+    "headers": [
+      {
+        "line": "51.9782px",
+        "size": "48.128px",
+        "text": "Problems you could work on"
+      },
+      {
+        "line": "51.9782px",
+        "size": "48.128px",
+        "text": "The Ecosystem"
+      },
+      {
+        "line": "51.9782px",
+        "size": "48.128px",
+        "text": "How we take care of you"
+      },
+      {
+        "line": "51.9782px",
+        "size": "48.128px",
+        "text": "Life at Cars24"
+      },
+      {
+        "line": "49.28px",
+        "size": "44.8px",
+        "text": "A note from our founder"
+      },
+      {
+        "line": "51.9782px",
+        "size": "48.128px",
+        "text": "Our values"
+      },
+      {
+        "line": "51.9782px",
+        "size": "48.128px",
+        "text": "Frequently asked questions"
+      }
+    ],
+    "height": 800,
+    "lifeBodyLine": "24px",
+    "overflow": false,
+    "pageGutter": 37.1171875,
+    "problemGap": "16px",
+    "problemHeights": [
+      299,
+      299,
+      299,
+      299,
+      299,
+      299,
+      299
+    ],
+    "supportBodyLine": "21.76px",
+    "valuesInset": "32px",
+    "width": 1280
+  },
+  {
+    "companyBodyLine": "21.76px",
+    "companyGap": 64,
+    "faqGap": -116.9375,
+    "founderHeading": "50.4px",
+    "founderPadding": "0px",
+    "headers": [
+      {
+        "line": "58.4755px",
+        "size": "54.144px",
+        "text": "Problems you could work on"
+      },
+      {
+        "line": "58.4755px",
+        "size": "54.144px",
+        "text": "The Ecosystem"
+      },
+      {
+        "line": "58.4755px",
+        "size": "54.144px",
+        "text": "How we take care of you"
+      },
+      {
+        "line": "58.4755px",
+        "size": "54.144px",
+        "text": "Life at Cars24"
+      },
+      {
+        "line": "55.44px",
+        "size": "50.4px",
+        "text": "A note from our founder"
+      },
+      {
+        "line": "58.4755px",
+        "size": "54.144px",
+        "text": "Our values"
+      },
+      {
+        "line": "58.4755px",
+        "size": "54.144px",
+        "text": "Frequently asked questions"
+      }
+    ],
+    "height": 900,
+    "lifeBodyLine": "24px",
+    "overflow": false,
+    "pageGutter": 41.7578125,
+    "problemGap": "16px",
+    "problemHeights": [
+      299,
+      299,
+      299,
+      299,
+      299,
+      299,
+      299
+    ],
+    "supportBodyLine": "21.76px",
+    "valuesInset": "32px",
+    "width": 1440
+  }
+]

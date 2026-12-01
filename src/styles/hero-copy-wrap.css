@@ -1,12 +1,42 @@
-/* Keep prose natural while preventing the final “it.” from becoming a widow.
-   The phrase guard remains effective when text-wrap:pretty is unavailable. */
-.hero .hero__sub{text-wrap:pretty}
-.hero .hero__sub .hero__phrase-tail{white-space:nowrap}
-
-/* The pixel field begins after the fixed glass navigation, in normal flow. */
-:root{--opening-header-height:81px;--opening-art-overlap:clamp(40px,6svh,64px)}
-.page-root>main:not(.careers-page)>.hero{padding-top:var(--opening-header-height);padding-bottom:0}
-.page-root>main:not(.careers-page)>.hero .hero__art[data-astro-cid-lcdefpme]{top:0;margin-bottom:calc(-1 * var(--opening-art-overlap))}
-@media(max-width:767px){:root{--opening-header-height:65px}}
-
-.page-root>main:not(.careers-page)>.hero .hero__actions{margin-bottom:0}
+/* Centered Careers opening. Decorative pixels bleed beyond both sides.
+   Hallmark · pre-emit critique: P4 H5 E4 S5 R5 V4 */
+:root{
+ --opening-header-height:81px;
+ --opening-copy-width:900px;
+ --opening-sub-width:620px;
+ --opening-frame-height:680px;
+ --opening-edge-bleed:4vw;
+ --opening-pattern-height:clamp(150px,22svh,210px);
+ --opening-copy-gap:28px;
+ --opening-inset:clamp(48px,8svh,96px);
+}
+.page-root>main:not(.careers-page)>.hero.hero--centered{padding:var(--opening-header-height) 0 0;overflow:hidden;isolation:isolate}
+.page-root>main:not(.careers-page)>.hero.hero--centered .hero__stage{
+ position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;
+ min-height:max(var(--opening-frame-height),calc(100svh - var(--opening-header-height)));
+ padding-block:calc(var(--opening-pattern-height) + var(--sp-4)) var(--sp-4);gap:var(--sp-5);
+}
+.page-root>main:not(.careers-page)>.hero.hero--centered .hero__inner[data-astro-cid-lcdefpme]{
+ position:relative;z-index:1;order:0;display:flex;flex-direction:column;align-items:center;
+ text-align:center;padding-block:0;gap:var(--opening-copy-gap);margin-block:auto;
+}
+.page-root>main:not(.careers-page)>.hero.hero--centered .hero__title[data-astro-cid-lcdefpme]{
+ width:100%;max-width:var(--opening-copy-width);margin:0 auto;font-size:var(--type-h1);line-height:var(--type-heading-line);text-wrap:balance;
+}
+.hero--centered .hero__title-accent{display:block}
+.page-root>main:not(.careers-page)>.hero.hero--centered .hero__sub[data-astro-cid-lcdefpme]{
+ width:100%;max-width:var(--opening-sub-width);margin:0 auto;line-height:var(--type-body-line);text-wrap:pretty;
+}
+.hero--centered .hero__phrase-tail{white-space:nowrap}
+.page-root>main:not(.careers-page)>.hero.hero--centered .hero__actions{display:flex;justify-content:center;align-items:center;margin:0;width:auto}
+.hero--centered .hero__stories-link{position:relative;z-index:1;order:1;display:inline-flex;align-items:center;gap:var(--sp-2);min-height:var(--story-control);margin:0 auto;text-align:center}
+.page-root>main:not(.careers-page)>.hero.hero--centered .hero__art[data-astro-cid-lcdefpme]{
+ position:absolute;inset:0 calc(-1 * var(--opening-edge-bleed));width:auto;height:var(--opening-pattern-height);margin:0;pointer-events:none;z-index:0;
+}
+.hero--centered .craft-hero-field{display:block;width:100%;height:100%}
+@media(max-width:767px){
+ :root{--opening-header-height:65px;--opening-copy-width:620px;--opening-sub-width:480px;--opening-frame-height:660px;--opening-copy-gap:24px;--opening-edge-bleed:8vw}
+ .page-root>main:not(.careers-page)>.hero.hero--centered .hero__inner[data-astro-cid-lcdefpme]{padding-inline:var(--sp-3)}
+ .page-root>main:not(.careers-page)>.hero.hero--centered .hero__title[data-astro-cid-lcdefpme]{font-size:clamp(36px,7.8vw,54px)}
+ .hero--centered .hero__title-accent{display:inline}
+}

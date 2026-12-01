@@ -1,0 +1,726 @@
+<frame id="3735:67" name="Vehicle Info Guideline" x="0" y="-0.392578125" width="1359" height="9244">
+  <frame id="3735:68" name="Group 2147231770" x="198.79296875" y="204.01158142089844" width="961.4140625" height="8830.64453125">
+    <frame id="3735:69" name="Group 2147231736" x="200.20703125" y="204.01158142089844" width="619" height="269.60406494140625">
+      <text id="3735:70" name="Visual identity system and design principles for V" x="200.20703125" y="443.61566162109375" width="619" height="30" />
+      <text id="3735:71" name="Brand Guidelines" x="200.20703125" y="333.92034912109375" width="577" height="80" />
+      <frame id="3735:72" name="Main" x="200.20703125" y="204.01158666610718" width="477.5859375" height="76.93403625488281">
+        <frame id="3735:73" name="symbol" x="200.20703125" y="204.01158666610718" width="76.77212524414062" height="76.93403625488281" />
+        <vector id="3735:98" name="Vector" x="292.52808380126953" y="215.55168771743774" width="341.2360534667969" height="51.368865966796875" />
+        <vector id="3735:99" name="Vector" x="637.4317016601562" y="226.55086660385132" width="40.36124801635742" height="40.36124801635742" />
+      </frame>
+    </frame>
+    <frame id="3735:100" name="Group 2147231745" x="198.79296875" y="5984.433456420898" width="961.412109375" height="1428.9619140625">
+      <frame id="3735:101" name="Group 2147231744" x="198.79296875" y="5984.433456420898" width="961.412109375" height="1428.9619140625">
+        <frame id="3735:102" name="Container" x="200.205078125" y="5984.433456420898" width="960" height="55.78843307495117">
+          <text id="3735:103" name="05 — Color" x="0" y="9.69921875" width="203" height="16" />
+          <text id="3735:104" name="Palette" x="0" y="56.69921875" width="95" height="40" />
+        </frame>
+        <frame id="3735:105" name="Group 2147231742" x="200.205078125" y="6141.895858764648" width="469.40625" height="40">
+          <text id="3735:106" name="Primary" x="200.205078125" y="6141.895858764648" width="104" height="40" />
+          <text id="3735:107" name="Secondary" x="524.611328125" y="6141.895858764648" width="145" height="40" />
+        </frame>
+        <frame id="3735:108" name="Container" x="199.705078125" y="6201.813827514648" width="960" height="440">
+          <frame id="3735:109" name="Container" x="0" y="0.27734375" width="304" height="439.5">
+            <frame id="3735:110" name="Container" x="0" y="0" width="304" height="192" />
+            <frame id="3735:111" name="Container" x="0" y="192" width="304" height="247.5">
+              <frame id="3735:112" name="Heading 3" x="24" y="25" width="256" height="28">
+                <text id="3735:113" name="Primary Blue" x="0" y="0" width="108" height="28" />
+              </frame>
+              <frame id="3735:114" name="Container" x="24" y="53" width="256" height="94.5">
+                <frame id="3735:115" name="Container" x="0" y="16" width="256" height="19.5">
+                  <frame id="3735:116" name="Text" x="0" y="0" width="24.8984375" height="19.5">
+                    <text id="3735:117" name="HEX" x="0" y="-2.5" width="27" height="20" />
+                  </frame>
+                  <frame id="3735:118" name="Text" x="201.2109375" y="0" width="54.7890625" height="19.5">
+                    <text id="3735:119" name="#456DFF" x="-4.2109375" y="0" width="59" height="20" />
+                  </frame>
+                </frame>
+                <frame id="3735:120" name="Container" x="0" y="35.5" width="256" height="29.5">
+                  <frame id="3735:121" name="Text" x="0" y="10" width="25.1328125" height="19.5">
+                    <text id="3735:122" name="RGB" x="0" y="-2.5" width="28" height="20" />
+                  </frame>
+                  <frame id="3735:123" name="Text" x="162.078125" y="10" width="93.921875" height="19.5">
+                    <text id="3735:124" name="69, 109, 255" x="17.921875" y="0" width="76" height="20" />
+                  </frame>
+                </frame>
+                <frame id="3735:125" name="Container" x="0" y="65" width="256" height="29.5">
+                  <frame id="3735:126" name="Text" x="0" y="10" width="35.546875" height="19.5">
+                    <text id="3735:127" name="CMYK" x="0" y="-2.5" width="38" height="20" />
+                  </frame>
+                  <frame id="3735:128" name="Text" x="162.078125" y="10" width="93.921875" height="19.5">
+                    <text id="3735:129" name="75, 61 0, 0" x="28.921875" y="0" width="65" height="20" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="3735:130" name="Container (margin)" x="24" y="147.5" width="256" height="76">
+                <frame id="3735:131" name="Container" x="0" y="20" width="256" height="56">
+                  <frame id="3735:132" name="Paragraph" x="0" y="17" width="256" height="39">
+                    <text id="3735:133" name="Brand signature, primary actions, interactive elem" x="0" y="-2" width="256" height="48" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="3735:134" name="Container" x="328" y="0.27734375" width="304" height="439.5">
+            <frame id="3735:135" name="Container" x="0" y="0" width="304" height="192" />
+            <frame id="3735:136" name="Container" x="0.0078125" y="191.947265625" width="304" height="248">
+              <frame id="3735:137" name="Heading 3" x="24" y="25" width="256" height="28">
+                <text id="3735:138" name="Deep Blue" x="0" y="0" width="88" height="28" />
+              </frame>
+              <frame id="3735:139" name="Container" x="24" y="53" width="256" height="94.5">
+                <frame id="3735:140" name="Container" x="0" y="16" width="256" height="19.5">
+                  <frame id="3735:141" name="Text" x="0" y="0" width="24.8984375" height="19.5">
+                    <text id="3735:142" name="HEX" x="0" y="-2.5" width="27" height="20" />
+                  </frame>
+                  <frame id="3735:143" name="Text" x="201.2109375" y="0" width="54.7890625" height="19.5">
+                    <text id="3735:144" name="#0F172B" x="-0.2109375" y="0" width="55" height="20" />
+                  </frame>
+                </frame>
+                <frame id="3735:145" name="Container" x="0" y="35.5" width="256" height="29.5">
+                  <frame id="3735:146" name="Text" x="0" y="10" width="25.1328125" height="19.5">
+                    <text id="3735:147" name="RGB" x="0" y="-2.5" width="28" height="20" />
+                  </frame>
+                  <frame id="3735:148" name="Text" x="177.7265625" y="10" width="78.2734375" height="19.5">
+                    <text id="3735:149" name="15, 23, 43" x="20.2734375" y="0" width="58" height="20" />
+                  </frame>
+                </frame>
+                <frame id="3735:150" name="Container" x="0" y="65" width="256" height="29.5">
+                  <frame id="3735:151" name="Text" x="0" y="10" width="35.546875" height="19.5">
+                    <text id="3735:152" name="CMYK" x="0" y="-2.5" width="38" height="20" />
+                  </frame>
+                  <frame id="3735:153" name="Text" x="146.421875" y="10" width="109.578125" height="19.5">
+                    <text id="3735:154" name="65, 47, 0, 83" x="31.578125" y="0" width="78" height="20" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="3735:155" name="Container (margin)" x="24" y="147.5" width="256" height="57">
+                <frame id="3735:156" name="Container" x="0" y="20" width="256" height="37">
+                  <frame id="3735:157" name="Paragraph" x="0" y="17" width="256" height="20">
+                    <text id="3735:158" name="Text, headers, dark surfaces" x="0" y="-1.947265625" width="218" height="20" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="3735:159" name="Container" x="656" y="0.27734375" width="304" height="439.5">
+            <frame id="3735:160" name="Container" x="0" y="0" width="304" height="192" />
+            <frame id="3735:161" name="Container" x="0.0078125" y="191.947265625" width="304" height="248">
+              <frame id="3735:162" name="Heading 3" x="24" y="25" width="256" height="28">
+                <text id="3735:163" name="Pure White" x="0" y="0" width="95" height="28" />
+              </frame>
+              <frame id="3735:164" name="Container" x="24" y="53" width="256" height="94.5">
+                <frame id="3735:165" name="Container" x="0" y="16" width="256" height="19.5">
+                  <frame id="3735:166" name="Text" x="0" y="0" width="24.8984375" height="19.5">
+                    <text id="3735:167" name="HEX" x="0" y="-2.5" width="27" height="20" />
+                  </frame>
+                  <frame id="3735:168" name="Text" x="201.2109375" y="0" width="54.7890625" height="19.5">
+                    <text id="3735:169" name="#FFFFFF" x="-2.2109375" y="0" width="57" height="20" />
+                  </frame>
+                </frame>
+                <frame id="3735:170" name="Container" x="0" y="35.5" width="256" height="29.5">
+                  <frame id="3735:171" name="Text" x="0" y="10" width="25.1328125" height="19.5">
+                    <text id="3735:172" name="RGB" x="0" y="-2.5" width="28" height="20" />
+                  </frame>
+                  <frame id="3735:173" name="Text" x="154.25" y="10" width="101.75" height="19.5">
+                    <text id="3735:174" name="255, 255, 255" x="16.75" y="0" width="85" height="20" />
+                  </frame>
+                </frame>
+                <frame id="3735:175" name="Container" x="0" y="65" width="256" height="29.5">
+                  <frame id="3735:176" name="Text" x="0" y="10" width="35.546875" height="19.5">
+                    <text id="3735:177" name="CMYK" x="0" y="-2.5" width="38" height="20" />
+                  </frame>
+                  <frame id="3735:178" name="Text" x="177.7265625" y="10" width="78.2734375" height="19.5">
+                    <text id="3735:179" name="0, 0, 0, 0" x="20.2734375" y="0" width="58" height="20" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="3735:180" name="Container (margin)" x="24" y="147.5" width="256" height="57">
+                <frame id="3735:181" name="Container" x="0" y="20" width="256" height="37">
+                  <frame id="3735:182" name="Paragraph" x="0" y="17" width="256" height="20">
+                    <text id="3735:183" name="Backgrounds, reversed text" x="0" y="-1.947265625" width="212" height="20" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+        <frame id="3735:184" name="Group 2147231743" x="198.79296875" y="6684.274765014648" width="960.912109375" height="499.5">
+          <text id="3735:185" name="Soft Tones" x="198.79296875" y="6684.274765014648" width="146" height="40" />
+          <frame id="3735:186" name="Container" x="199.705078125" y="6743.774765014648" width="960" height="440">
+            <frame id="3735:187" name="Container" x="0" y="0.27734375" width="304" height="439.5">
+              <frame id="3735:188" name="Container" x="0" y="0" width="304" height="192" />
+              <frame id="3735:189" name="Container" x="0" y="192" width="304" height="247.5">
+                <frame id="3735:190" name="Heading 3" x="24" y="25" width="256" height="28">
+                  <text id="3735:191" name="Mist" x="0" y="0" width="35" height="28" />
+                </frame>
+                <frame id="3735:192" name="Container" x="24" y="53" width="256" height="94.5">
+                  <frame id="3735:193" name="Container" x="0" y="16" width="256" height="19.5">
+                    <frame id="3735:194" name="Text" x="0" y="0" width="24.8984375" height="19.5">
+                      <text id="3735:195" name="HEX" x="0" y="-2.5" width="27" height="20" />
+                    </frame>
+                    <frame id="3735:196" name="Text" x="201.2109375" y="0" width="54.7890625" height="19.5">
+                      <text id="3735:197" name="#F1F5F9" x="1.7890625" y="0" width="53" height="20" />
+                    </frame>
+                  </frame>
+                  <frame id="3735:198" name="Container" x="0" y="35.5" width="256" height="29.5">
+                    <frame id="3735:199" name="Text" x="0" y="10" width="25.1328125" height="19.5">
+                      <text id="3735:200" name="RGB" x="0" y="-2.5" width="28" height="20" />
+                    </frame>
+                    <frame id="3735:201" name="Text" x="162.078125" y="10" width="93.921875" height="19.5">
+                      <text id="3735:202" name="241, 245, 249" x="10.921875" y="0" width="83" height="20" />
+                    </frame>
+                  </frame>
+                  <frame id="3735:203" name="Container" x="0" y="65" width="256" height="29.5">
+                    <frame id="3735:204" name="Text" x="0" y="10" width="35.546875" height="19.5">
+                      <text id="3735:205" name="CMYK" x="0" y="-2.5" width="38" height="20" />
+                    </frame>
+                    <frame id="3735:206" name="Text" x="162.078125" y="10" width="93.921875" height="19.5">
+                      <text id="3735:207" name="3, 2, 0, 2" x="39.921875" y="0" width="54" height="20" />
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="3735:208" name="Container (margin)" x="24" y="147.5" width="256" height="76">
+                  <frame id="3735:209" name="Container" x="0" y="20" width="256" height="56">
+                    <frame id="3735:210" name="Paragraph" x="0" y="17" width="256" height="39">
+                      <text id="3735:211" name="Brand signature, primary actions, interactive elem" x="0" y="-2" width="256" height="48" />
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+            <frame id="3735:212" name="Container" x="328" y="0.27734375" width="304" height="439.5">
+              <frame id="3735:213" name="Container" x="0" y="0" width="304" height="192" />
+              <frame id="3735:214" name="Container" x="0.0078125" y="191.947265625" width="304" height="248">
+                <frame id="3735:215" name="Heading 3" x="24" y="25" width="256" height="28">
+                  <text id="3735:216" name="Line" x="0" y="0" width="36" height="28" />
+                </frame>
+                <frame id="3735:217" name="Container" x="24" y="53" width="256" height="94.5">
+                  <frame id="3735:218" name="Container" x="0" y="16" width="256" height="19.5">
+                    <frame id="3735:219" name="Text" x="0" y="0" width="24.8984375" height="19.5">
+                      <text id="3735:220" name="HEX" x="0" y="-2.5" width="27" height="20" />
+                    </frame>
+                    <frame id="3735:221" name="Text" x="201.2109375" y="0" width="54.7890625" height="19.5">
+                      <text id="3735:222" name="#E2E8F0" x="-3.046875" y="0" width="58" height="20" />
+                    </frame>
+                  </frame>
+                  <frame id="3735:223" name="Container" x="0" y="35.5" width="256" height="29.5">
+                    <frame id="3735:224" name="Text" x="0" y="10" width="25.1328125" height="19.5">
+                      <text id="3735:225" name="RGB" x="0" y="-2.5" width="28" height="20" />
+                    </frame>
+                    <frame id="3735:226" name="Text" x="177.7265625" y="10" width="78.2734375" height="19.5" />
+                    <text id="3735:227" name="226, 232, 240" x="170.5478515625" y="10" width="86" height="20" />
+                  </frame>
+                  <frame id="3735:228" name="Container" x="0" y="65" width="256" height="29.5">
+                    <frame id="3735:229" name="Text" x="0" y="10" width="35.546875" height="19.5">
+                      <text id="3735:230" name="CMYK" x="0" y="-2.5" width="38" height="20" />
+                    </frame>
+                    <frame id="3735:231" name="Text" x="146.421875" y="10" width="109.578125" height="19.5">
+                      <text id="3735:232" name="6, 3, 0, 6" x="55.2041015625" y="0" width="55" height="20" />
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="3735:233" name="Container (margin)" x="24" y="147.5" width="256" height="57">
+                  <frame id="3735:234" name="Container" x="0" y="20" width="256" height="37">
+                    <frame id="3735:235" name="Paragraph" x="0" y="17" width="256" height="20">
+                      <text id="3735:236" name="Text, headers, dark surfaces" x="0" y="-1.947265625" width="218" height="20" />
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+            <frame id="3735:237" name="Container" x="656" y="0.27734375" width="304" height="439.5">
+              <frame id="3735:238" name="Container" x="0" y="0" width="304" height="192" />
+              <frame id="3735:239" name="Container" x="0.0078125" y="191.947265625" width="304" height="248">
+                <frame id="3735:240" name="Heading 3" x="24" y="25" width="256" height="28">
+                  <text id="3735:241" name="Slate" x="0" y="0" width="43" height="28" />
+                </frame>
+                <frame id="3735:242" name="Container" x="24" y="53" width="256" height="94.5">
+                  <frame id="3735:243" name="Container" x="0" y="16" width="256" height="19.5">
+                    <frame id="3735:244" name="Text" x="0" y="0" width="24.8984375" height="19.5">
+                      <text id="3735:245" name="HEX" x="0" y="-2.5" width="27" height="20" />
+                    </frame>
+                    <frame id="3735:246" name="Text" x="201.2109375" y="0" width="54.7890625" height="19.5">
+                      <text id="3735:247" name="#62748E" x="-2.2109375" y="0" width="57" height="20" />
+                    </frame>
+                  </frame>
+                  <frame id="3735:248" name="Container" x="0" y="35.5" width="256" height="29.5">
+                    <frame id="3735:249" name="Text" x="0" y="10" width="25.1328125" height="19.5">
+                      <text id="3735:250" name="RGB" x="0" y="-2.5" width="28" height="20" />
+                    </frame>
+                    <frame id="3735:251" name="Text" x="154.25" y="10" width="101.75" height="19.5">
+                      <text id="3735:252" name="98, 116, 142" x="33.75" y="0" width="68" height="20" />
+                    </frame>
+                  </frame>
+                  <frame id="3735:253" name="Container" x="0" y="65" width="256" height="29.5">
+                    <frame id="3735:254" name="Text" x="0" y="10" width="35.546875" height="19.5">
+                      <text id="3735:255" name="CMYK" x="0" y="-2.5" width="38" height="20" />
+                    </frame>
+                    <frame id="3735:256" name="Text" x="177.7265625" y="10" width="78.2734375" height="19.5">
+                      <text id="3735:257" name="31, 18, 0, 44" x="6.2734375" y="0" width="72" height="20" />
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="3735:258" name="Container (margin)" x="24" y="147.5" width="256" height="57">
+                  <frame id="3735:259" name="Container" x="0" y="20" width="256" height="37">
+                    <frame id="3735:260" name="Paragraph" x="0" y="17" width="256" height="20">
+                      <text id="3735:261" name="Backgrounds, reversed text" x="0" y="-1.947265625" width="212" height="20" />
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+        <frame id="3735:262" name="Container (margin)" x="199.705078125" y="7246.395370483398" width="960" height="167">
+          <frame id="3735:263" name="Container" x="0.087890625" y="0.3623046875" width="960" height="166">
+            <frame id="3735:264" name="Heading 3" x="32" y="32" width="896" height="20">
+              <text id="3735:265" name="Color System" x="0" y="0" width="112" height="20" />
+            </frame>
+            <frame id="3735:266" name="Paragraph (margin)" x="32" y="52" width="768" height="113.5">
+              <frame id="3735:267" name="Paragraph" x="0" y="16" width="768" height="97.5">
+                <text id="3735:268" name="Primary Blue (#456DFF) serves as the brand&#39;s signa" x="0" y="-2.5" width="893.509765625" height="74" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="3735:269" name="Group 2147231728" x="200.20703125" y="2939.3260345458984" width="960" height="1830.63427734375">
+      <frame id="3735:270" name="Group 2147231727" x="200.20703125" y="2939.3260345458984" width="960" height="645.023681640625">
+        <text id="3735:271" name="03 — Construction" x="200.20703125" y="2939.3260345458984" width="350" height="16" />
+        <text id="3735:272" name="Geometry &amp; Spacing" x="200.20703125" y="2982.3260345458984" width="277" height="40" />
+        <frame id="3735:273" name="Container (margin)" x="200.20703125" y="2999.9679565429688" width="960" height="450.6930236816406">
+          <frame id="3735:274" name="Container" x="0" y="86.358154296875" width="960" height="381">
+            <frame id="3735:275" name="Container" x="0" y="0" width="960" height="320">
+              <frame id="3735:276" name="Container" x="0" y="0" width="960" height="320">
+                <frame id="3735:277" name="Icon" x="0" y="0" width="960" height="320">
+                  <vector id="3735:278" name="Vector" x="0" y="0" width="960" height="320" />
+                </frame>
+              </frame>
+              <frame id="3735:279" name="Group 2147231652" x="109.84765625" y="52.529052734375" width="716.40625" height="214.47900390625">
+                <line id="3735:280" name="Line 1150" x="109.84765625" y="112" width="716.40625" height="0" />
+                <line id="3735:281" name="Line 1151" x="109.84765625" y="208" width="716.40625" height="0" />
+                <line id="3735:282" name="Line 1157" x="109.84765625" y="52.529052734375" width="716.40625" height="0" />
+                <line id="3735:283" name="Line 1156" x="109.84765625" y="267.0079345703125" width="716.40625" height="0" />
+                <line id="3735:284" name="Line 1152" x="169.318359375" y="52.529052734375" width="0" height="214.47900390625" />
+                <line id="3735:285" name="Line 1158" x="109.84765625" y="52.529052734375" width="0.000012403193636600918" height="214.47900390625" />
+                <line id="3735:286" name="Line 1159" x="826.25390625" y="52.529052734375" width="0.00001240319352291408" height="214.47900390625" />
+                <line id="3735:287" name="Line 1154" x="265.318359375" y="52.529052734375" width="0" height="214.47900390625" />
+                <line id="3735:288" name="Line 1155" x="284.724609375" y="52.529052734375" width="0" height="214.47900390625" />
+                <line id="3735:289" name="Line 1153" x="766.326171875" y="52.529052734375" width="0.000012403193636600918" height="214.47900390625" />
+              </frame>
+              <frame id="3735:290" name="Group" x="109.84765625" y="52.529052734375" width="716.40625" height="214.4788818359375">
+                <vector id="3735:291" name="Vector" x="469.013671875" y="52.529052734375" width="60.38421630859375" height="59.470890045166016" />
+                <vector id="3735:292" name="Vector" x="826.2538452148438" y="128.276611328125" width="59.4708926846439" height="60.384218908148796" />
+                <vector id="3735:293" name="Vector" x="109.84771873254067" y="188.6607666015625" width="59.47089268464396" height="60.384218908148796" />
+                <vector id="3735:294" name="Vector" x="529.3975524902344" y="267.0079345703125" width="60.384221507704524" height="59.470895324122466" />
+              </frame>
+              <frame id="3735:295" name="Main" x="169.318359375" y="111.93603515625" width="597.0074462890625" height="96.17170715332031">
+                <frame id="3735:296" name="symbol" x="169.318359375" y="111.93603515625" width="95.96930694580078" height="96.17170715332031" />
+                <vector id="3735:321" name="Vector" x="284.724609375" y="126.36181640625" width="426.56353759765625" height="64.21385955810547" />
+                <vector id="3735:322" name="Vector" x="715.8722534179688" y="140.1114044189453" width="50.45375061035156" height="50.45375061035156" />
+              </frame>
+            </frame>
+            <frame id="3735:323" name="Container" x="0" y="320" width="960" height="61">
+              <frame id="3735:324" name="Paragraph" x="32" y="21" width="896" height="20">
+                <text id="3735:325" name="Proportional grid and construction guides" x="0" y="0" width="359" height="20" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+        <frame id="3735:326" name="Container (margin)" x="200.20703125" y="3450.6609954833984" width="960" height="133.688720703125">
+          <frame id="3735:327" name="Container" x="0" y="64.6650390625" width="960" height="84">
+            <frame id="3735:328" name="Container" x="0.412109375" y="0.2861328125" width="330" height="84">
+              <frame id="3735:329" name="Paragraph" x="-0.412109375" y="-0.2861328125" width="298.6640625" height="16">
+                <text id="3735:330" name="Clear Space" x="0" y="0" width="97" height="16" />
+              </frame>
+              <frame id="3735:331" name="Paragraph" x="-0.412109375" y="15.7138671875" width="298.6640625" height="40">
+                <text id="3735:332" name="height of the alphabet V" x="0" y="10.2861328125" width="309" height="32" />
+              </frame>
+              <frame id="3735:333" name="Paragraph" x="-0.412109375" y="55.7138671875" width="298.6640625" height="28">
+                <text id="3735:334" name="Minimum on all sides" x="0" y="8" width="158" height="20" />
+              </frame>
+            </frame>
+            <frame id="3735:335" name="Container" x="472.412109375" y="0.2861328125" width="174" height="84">
+              <frame id="3735:336" name="Paragraph" x="0" y="-0.2861328125" width="298.6640625" height="16">
+                <text id="3735:337" name="Minimum Size" x="0" y="0" width="99" height="16" />
+              </frame>
+              <frame id="3735:338" name="Paragraph" x="0" y="16" width="174" height="40">
+                <text id="3735:339" name="32px / 15mm" x="0" y="10" width="163" height="32" />
+              </frame>
+              <frame id="3735:340" name="Paragraph" x="0" y="55.7138671875" width="298.6640625" height="28">
+                <text id="3735:341" name="Digital / Print" x="0" y="8" width="100" height="20" />
+              </frame>
+            </frame>
+            <frame id="3735:342" name="Container" x="788.412109375" y="0.2861328125" width="172" height="84">
+              <frame id="3735:343" name="Paragraph" x="0" y="0" width="65" height="16">
+                <text id="3735:344" name="Format" x="-0.083984375" y="-0.2861328125" width="60" height="16" />
+              </frame>
+              <frame id="3735:345" name="Paragraph" x="0" y="16" width="141" height="40">
+                <text id="3735:346" name="SVG, PNG" x="-0.083984375" y="10" width="127" height="32" />
+              </frame>
+              <frame id="3735:347" name="Paragraph" x="0" y="56" width="172" height="28">
+                <text id="3735:348" name="Preserve aspect ratio" x="-0.083984375" y="7.7138671875" width="164" height="20" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3735:349" name="Group 2147231726" x="200.20703125" y="3686.2687225341797" width="959.5518798828125" height="1083.691650390625">
+        <text id="3735:350" name="What to avoid" x="200.20703125" y="3686.268752336502" width="250" height="40.51173400878906" />
+        <frame id="3735:351" name="Group 2147231723" x="200.65625" y="3785.9859008789062" width="959.1026611328125" height="983.9740600585938">
+          <frame id="3735:352" name="Group 2147231721" x="200.65625" y="3785.9859008789062" width="959.1026611328125" height="983.9740600585938">
+            <frame id="3735:353" name="Group 2147229775" x="200.65625" y="3785.9859008789062" width="292.3213806152344" height="214.2387237548828">
+              <rounded-rectangle id="3735:354" name="Rectangle 2147225325" x="200.65613859891891" y="3785.9859008789062" width="292.32122802734375" height="214.2387237548828" />
+              <frame id="3735:355" name="Main" x="251.5859375" y="3899.5823364257812" width="209.2880051193738" height="31.184818150447427" />
+              <line id="3735:383" name="Line 1120" x="492.2265625" y="3847.20316696167" width="287.4794082866865" height="144.80410039851267" />
+              <line id="3735:384" name="Line 1119" x="200.65625" y="3847.8299827575684" width="292.3213806152344" height="0" />
+              <text id="3735:385" name="Distort" x="315.951171875" y="3803.8447875976562" width="61" height="25.319833755493164" />
+            </frame>
+            <frame id="3735:386" name="Group 2147229776" x="534.0469360351562" y="3785.9858565834656" width="292.3213806152344" height="214.2387237548828">
+              <rounded-rectangle id="3735:387" name="Rectangle 2147225325" x="534.0469360351562" y="3785.9858565834656" width="292.32122802734375" height="214.2387237548828" />
+              <line id="3735:388" name="Line 1119" x="534.0469360351562" y="3847.8299384621278" width="292.3213806152344" height="0" />
+              <text id="3735:389" name="Miscolor" x="642.2168579101562" y="3803.8447433022156" width="77" height="25.319833755493164" />
+              <frame id="3735:390" name="Main" x="563.5567016601562" y="3897.3684249428406" width="233.2984619140625" height="38.0629997253418" />
+              <line id="3735:419" name="Line 1120" x="826.1465454101562" y="3847.2028975990906" width="287.4794082866865" height="144.80410039851267" />
+            </frame>
+            <frame id="3735:420" name="Group 2147229777" x="867.4376220703125" y="3785.9858565834656" width="292.3213806152344" height="214.2387237548828">
+              <rounded-rectangle id="3735:421" name="Rectangle 2147225325" x="867.4376220703125" y="3785.9858565834656" width="292.32122802734375" height="214.2387237548828" />
+              <line id="3735:422" name="Line 1119" x="867.4376220703125" y="3847.8299384621278" width="292.3213806152344" height="0" />
+              <text id="3735:423" name="Dropshadow" x="957.8028564453125" y="3803.8447433022156" width="112" height="25.319833755493164" />
+              <frame id="3735:424" name="Main" x="903.9552001953125" y="3898.5119796303406" width="219.28384399414062" height="35.77620315551758" />
+              <line id="3735:452" name="Line 1120" x="1158.8770751953125" y="3847.2028975990906" width="287.4794082866865" height="144.80410039851267" />
+            </frame>
+            <frame id="3735:453" name="Group 2147229778" x="200.65625" y="4555.721252441406" width="292.3213806152344" height="214.2387237548828">
+              <rounded-rectangle id="3735:454" name="Rectangle 2147225325" x="200.65625" y="4555.721252441406" width="292.32122802734375" height="214.2387237548828" />
+              <line id="3735:455" name="Line 1119" x="200.65625" y="4617.565490722656" width="292.3213806152344" height="0" />
+              <text id="3735:456" name="Disassemble" x="289.833984375" y="4573.580139160156" width="115" height="25.319833755493164" />
+              <frame id="3735:457" name="Main" x="237.173828125" y="4670.198791503906" width="219.28384399414062" height="41.27433776855469" />
+              <line id="3735:485" name="Line 1120" x="492.623046875" y="4616.938537597656" width="287.4794082866865" height="144.80410039851267" />
+            </frame>
+            <frame id="3735:486" name="Group 2147229775" x="200.65625" y="4042.564239501953" width="292.3213806152344" height="214.2387237548828">
+              <rounded-rectangle id="3735:487" name="Rectangle 2147225325" x="200.65625" y="4042.564239501953" width="292.32122802734375" height="214.2387237548828" />
+              <line id="3735:488" name="Line 1119" x="200.65625" y="4104.4081382751465" width="292.3213806152344" height="0" />
+              <text id="3735:489" name="Low contrast" x="288.646484375" y="4060.422882080078" width="117" height="25.319833755493164" />
+              <frame id="3735:490" name="Main" x="241.681640625" y="4155.825225830078" width="210.27000427246094" height="34.30564498901367" />
+              <line id="3735:518" name="Line 1120" x="492.2265625" y="4103.486587524414" width="287.4794082866865" height="144.80410039851267" />
+            </frame>
+            <frame id="3735:519" name="Group 2147229776" x="534.046875" y="4042.564239501953" width="292.3213806152344" height="214.2387237548828">
+              <rounded-rectangle id="3735:520" name="Rectangle 2147225325" x="534.046875" y="4042.564239501953" width="292.32122802734375" height="214.2387237548828" />
+              <line id="3735:521" name="Line 1119" x="534.046875" y="4104.4081382751465" width="292.3213806152344" height="0" />
+              <text id="3735:522" name="Gradient" x="642.216796875" y="4060.422882080078" width="76" height="25.319833755493164" />
+              <frame id="3735:523" name="Main" x="575.072265625" y="4155.825225830078" width="210.27000427246094" height="34.30564498901367" />
+              <line id="3735:552" name="Line 1120" x="826.146484375" y="4103.486846923828" width="287.4794082866865" height="144.80410039851267" />
+            </frame>
+            <frame id="3735:553" name="Group 2147229777" x="867.4375" y="4042.564239501953" width="292.3213806152344" height="214.2387237548828">
+              <rounded-rectangle id="3735:554" name="Rectangle 2147225325" x="867.4375" y="4042.564239501953" width="292.32122802734375" height="214.2387237548828" />
+              <line id="3735:555" name="Line 1119" x="867.4375" y="4104.4081382751465" width="292.3213806152344" height="0" />
+              <text id="3735:556" name="Add Effects" x="962.548828125" y="4060.422882080078" width="103" height="25.319833755493164" />
+              <frame id="3735:557" name="Main" x="908.462890625" y="4155.825225830078" width="210.27000427246094" height="34.30564498901367" />
+              <line id="3735:585" name="Line 1120" x="1158.876953125" y="4103.486846923828" width="287.4794082866865" height="144.80410039851267" />
+            </frame>
+            <frame id="3735:586" name="Group 2147229778" x="534.046875" y="4555.721252441406" width="292.3213806152344" height="214.2387237548828">
+              <rounded-rectangle id="3735:587" name="Rectangle 2147225325" x="534.046875" y="4555.721252441406" width="292.32122802734375" height="214.2387237548828" />
+              <line id="3735:588" name="Line 1119" x="534.046875" y="4617.565490722656" width="292.3213806152344" height="0" />
+              <text id="3735:589" name="Stretch" x="646.966796875" y="4573.580139160156" width="67" height="25.319833755493164" />
+              <frame id="3735:590" name="Main" x="602.822265625" y="4668.982482910156" width="154.77125549316406" height="34.30564498901367" />
+              <line id="3735:618" name="Line 1120" x="826.013671875" y="4616.643615722656" width="287.4794082866865" height="144.80410039851267" />
+            </frame>
+            <frame id="3735:619" name="Group 2147229775" x="200.65625" y="4299.142639160156" width="292.3213806152344" height="214.2387237548828">
+              <rounded-rectangle id="3735:620" name="Rectangle 2147225325" x="200.65625" y="4299.142639160156" width="292.32122802734375" height="214.2387237548828" />
+              <line id="3735:621" name="Line 1119" x="200.65625" y="4360.986877441406" width="292.3213806152344" height="0" />
+              <text id="3735:622" name="Outline" x="314.763671875" y="4317.001525878906" width="65" height="25.319833755493164" />
+              <frame id="3735:623" name="Main" x="241.681640625" y="4412.403869628906" width="210.27000427246094" height="34.30564498901367" />
+              <line id="3735:651" name="Line 1120" x="492.2265625" y="4359.770568847656" width="287.4794082866865" height="144.80410039851267" />
+            </frame>
+            <frame id="3735:652" name="Group 2147229776" x="534.046875" y="4299.142639160156" width="292.3213806152344" height="214.2387237548828">
+              <rounded-rectangle id="3735:653" name="Rectangle 2147225325" x="534.046875" y="4299.142639160156" width="292.32122802734375" height="214.2387237548828" />
+              <line id="3735:654" name="Line 1119" x="534.046875" y="4360.986877441406" width="292.3213806152344" height="0" />
+              <text id="3735:655" name="No Extra copy" x="618.474609375" y="4317.001525878906" width="125" height="25.319833755493164" />
+              <text id="3735:656" name="Private Limited" x="613.7265625" y="4436.519104003906" width="133" height="25.319833755493164" />
+              <frame id="3735:657" name="Main" x="575.072265625" y="4393.960021972656" width="210.27000427246094" height="34.30564498901367" />
+              <line id="3735:685" name="Line 1120" x="826.146484375" y="4359.770568847656" width="287.4794082866865" height="144.80410039851267" />
+            </frame>
+            <frame id="3735:686" name="Group 2147229777" x="867.4375" y="4299.142639160156" width="292.3213806152344" height="214.2387237548828">
+              <rounded-rectangle id="3735:687" name="Rectangle 2147225325" x="867.4375" y="4299.142639160156" width="292.32122802734375" height="214.2387237548828" />
+              <line id="3735:688" name="Line 1119" x="867.4375" y="4360.986877441406" width="292.3213806152344" height="0" />
+              <text id="3735:689" name="Blur" x="995.791015625" y="4317.001525878906" width="37" height="25.319833755493164" />
+              <frame id="3735:690" name="Main" x="908.462890625" y="4412.403869628906" width="210.27000427246094" height="34.30564498901367" />
+              <line id="3735:718" name="Line 1120" x="1158.876953125" y="4359.770568847656" width="287.4794082866865" height="144.80410039851267" />
+            </frame>
+            <frame id="3735:719" name="Group 2147229778" x="867.4375" y="4555.721252441406" width="292.3213806152344" height="214.2387237548828">
+              <rounded-rectangle id="3735:720" name="Rectangle 2147225325" x="867.4375" y="4555.721252441406" width="292.32122802734375" height="214.2387237548828" />
+              <line id="3735:721" name="Line 1119" x="867.4375" y="4617.565490722656" width="292.3213806152344" height="0" />
+              <text id="3735:722" name="Rotate" x="983.919921875" y="4573.580139160156" width="60" height="25.319833755493164" />
+              <frame id="3735:723" name="Main" x="907.662109375" y="4697.126525878906" width="211.87091594626736" height="88.25453028259199" />
+              <line id="3735:751" name="Line 1120" x="1159.404296875" y="4616.349182128906" width="287.4794082866865" height="144.80410039851267" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="3735:752" name="Group 2147231769" x="200.20703125" y="4897.606307983398" width="960" height="959.17919921875">
+      <frame id="3735:753" name="Group 2147231746" x="200.20703125" y="4897.606307983398" width="960" height="645.023681640625">
+        <text id="3735:754" name="04 — Cars24 and partner lockups" x="200.20703125" y="4897.606307983398" width="540" height="16" />
+        <text id="3735:755" name="Vehicle info on left and partner logo on right" x="200.20703125" y="4940.606307983398" width="603" height="40" />
+        <frame id="3735:756" name="Container (margin)" x="200.20703125" y="4958.248229980469" width="960" height="450.6930236816406">
+          <frame id="3735:757" name="Container" x="0" y="86.3583984375" width="960" height="381">
+            <frame id="3735:758" name="Container" x="0" y="0" width="960" height="320">
+              <frame id="3735:759" name="Container" x="0" y="0" width="960" height="320">
+                <frame id="3735:760" name="Icon" x="0" y="0" width="960" height="320">
+                  <vector id="3735:761" name="Vector" x="0" y="0" width="960" height="320" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="3735:762" name="Container" x="0" y="320" width="960" height="61">
+              <frame id="3735:763" name="Paragraph" x="32" y="21" width="896" height="20">
+                <text id="3735:764" name="Vehicle info with Cars24 line" x="0" y="0" width="242" height="20" />
+              </frame>
+            </frame>
+            <frame id="3735:765" name="Group 2147231747" x="229.394287109375" y="103.8411865234375" width="501.2139892578125" height="114.322265625">
+              <frame id="3735:766" name="Main" x="229.394287109375" y="103.84111295840557" width="501.2139892578125" height="80.74050903320312">
+                <frame id="3735:767" name="symbol" x="229.394287109375" y="103.84103939337365" width="80.57058715820312" height="80.74050903320312" />
+                <vector id="3735:792" name="Vector" x="326.2822799682617" y="115.9523666968089" width="358.11944580078125" height="53.91044998168945" />
+                <vector id="3735:793" name="Vector" x="688.2500610351562" y="127.49533735415753" width="42.358211517333984" height="42.358211517333984" />
+              </frame>
+              <text id="3735:794" name="a Cars24 company" x="460.91644287109375" y="177.1636199951172" width="269.6908874511719" height="41" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="3735:795" name="Container (margin)" x="200.20703125" y="5408.941268920898" width="960" height="133.688720703125" />
+      </frame>
+      <frame id="3735:796" name="Container" x="200.20703125" y="5475.785507202148" width="960" height="381">
+        <frame id="3735:797" name="Container" x="0" y="320" width="960" height="61">
+          <frame id="3735:798" name="Paragraph" x="32" y="21" width="896" height="20">
+            <text id="3735:799" name="Vehicle info with Partner logo" x="0" y="0" width="254" height="20" />
+          </frame>
+        </frame>
+        <frame id="3735:800" name="Group 2147231749" x="0" y="0" width="960" height="320">
+          <frame id="3735:801" name="Container" x="0" y="0" width="960" height="320">
+            <frame id="3735:802" name="Container" x="0" y="0" width="960" height="320">
+              <frame id="3735:803" name="Icon" x="0" y="0" width="960" height="320">
+                <vector id="3735:804" name="Vector" x="0" y="0" width="960" height="320" />
+              </frame>
+            </frame>
+          </frame>
+          <frame id="3735:805" name="Group 2147231750" x="146.7354736328125" y="137.07449340820312" width="666.528076171875" height="45.85100555419922">
+            <frame id="3735:806" name="Group 2147231748" x="146.7354736328125" y="137.07449340820312" width="284.6305847167969" height="45.85100555419922">
+              <frame id="3735:807" name="symbol" x="146.7354736328125" y="137.07449340820312" width="45.75450897216797" height="45.85100555419922" />
+              <vector id="3735:832" name="Vector" x="201.7569580078125" y="143.95242309570312" width="203.36924743652344" height="30.614723205566406" />
+              <vector id="3735:833" name="Vector" x="407.3116455078125" y="150.50711059570312" width="24.054426193237305" height="24.054426193237305" />
+            </frame>
+            <frame id="3735:834" name="Group 2147229835" x="485.6107177734375" y="137.19705200195312" width="327.6528015136719" height="45.221099853515625">
+              <frame id="3735:835" name="Group 28" x="485.61069814198345" y="137.19705200195312" width="327.6528015136719" height="45.221099853515625">
+                <vector id="3735:836" name="Vector" x="550.734729208878" y="145.02091646194458" width="28.90935707092285" height="29.429906845092773" />
+                <vector id="3735:837" name="Vector" x="580.9860719823155" y="153.0962905883789" width="11.400141716003418" height="20.78499412536621" />
+                <vector id="3735:838" name="Vector" x="591.9402803563389" y="153.02414417266846" width="21.51004409790039" height="21.51004409790039" />
+                <vector id="3735:839" name="Vector" x="614.6082414769444" y="153.03366374969482" width="17.06303596496582" height="21.506328582763672" />
+                <vector id="3735:840" name="Vector" x="633.1017412328038" y="145.59107208251953" width="18.75482177734375" height="28.295841217041016" />
+                <vector id="3735:841" name="Vector" x="651.9319261693272" y="145.58055114746094" width="15.564583778381348" height="28.31072235107422" />
+                <vector id="3735:842" name="Vector" x="667.7540086888584" y="153.0962905883789" width="11.400152206420898" height="20.78499412536621" />
+                <vector id="3735:843" name="Vector" x="679.0388902806553" y="153.1879768371582" width="21.22747802734375" height="21.22747802734375" />
+                <vector id="3735:844" name="Vector" x="701.2880052708897" y="153.1879768371582" width="21.227458953857422" height="21.22747802734375" />
+                <vector id="3735:845" name="Vector" x="739.6337541722569" y="153.0622215270996" width="19.807077407836914" height="20.818470001220703" />
+                <vector id="3735:846" name="Vector" x="760.6704210423741" y="145.58606243133545" width="21.51006317138672" height="28.950254440307617" />
+                <vector id="3735:847" name="Vector" x="784.865458884171" y="146.228364944458" width="5.421186923980713" height="27.69721221923828" />
+                <vector id="3735:848" name="Vector" x="731.7617906712803" y="146.228364944458" width="5.421186923980713" height="27.69721221923828" />
+                <vector id="3735:849" name="Vector" x="791.7534288548741" y="153.02414417266846" width="21.51006317138672" height="21.51004409790039" />
+                <vector id="3735:850" name="Subtract" x="485.6106785105294" y="137.19705200195312" width="50.281864166259766" height="45.221099853515625" />
+              </frame>
+            </frame>
+            <vector id="3735:851" name="Vector 1" x="457.3565673828125" y="142.12136840820312" width="0.0000015580299077555537" height="35.64361572265625" />
+          </frame>
+        </frame>
+        <line id="3735:852" name="Line 1160" x="140.361328125" y="137.197265625" width="718.326171875" height="0" />
+        <line id="3735:853" name="Line 1161" x="140.361328125" y="182.92578125" width="718.326171875" height="0" />
+        <line id="3735:854" name="Line 1162" x="140.361328125" y="174.27040100097656" width="718.326171875" height="0" />
+        <line id="3735:855" name="Line 1163" x="140.361328125" y="145.8507080078125" width="718.326171875" height="0" />
+        <vector id="3735:856" name="Vector" x="457.357177734375" y="145.8505859375" width="28.254159274015024" height="28.688073439618165" />
+        <vector id="3735:857" name="Vector" x="457.357177734375" y="174.53857421875" width="28.254158362121416" height="28.688072541517613" />
+      </frame>
+    </frame>
+    <frame id="3735:858" name="Group 2147231767" x="200" y="1234.8077239990234" width="960.20703125" height="1576.8704833984375">
+      <frame id="3735:859" name="Group 2147231765" x="200.20703125" y="1234.8077239990234" width="183" height="83">
+        <text id="3735:860" name="02 — Logo" x="200.20703125" y="1234.8077239990234" width="183" height="16" />
+        <text id="3735:861" name="Primary Mark" x="200.20703125" y="1277.8077239990234" width="168" height="40" />
+      </frame>
+      <frame id="3735:862" name="Group 2147231766" x="200" y="1381.983139038086" width="960.20703125" height="1429.695068359375">
+        <frame id="3735:863" name="Group 2147231729" x="200.20703125" y="2625.104232788086" width="960" height="186.57391357421875">
+          <frame id="3735:864" name="Container" x="200.20703125" y="2625.104232788086" width="960" height="186.57391357421875">
+            <frame id="3735:865" name="Heading 3" x="0" y="43.650634765625" width="960" height="20">
+              <text id="3735:866" name="Usage Principles" x="0" y="0" width="155" height="20" />
+            </frame>
+            <frame id="3735:867" name="Container" x="0" y="63.650634765625" width="960" height="115">
+              <frame id="3735:868" name="Paragraph" x="0" y="16" width="960" height="25" />
+              <frame id="3735:869" name="Paragraph" x="0" y="41" width="960" height="37">
+                <text id="3735:870" name="Never distort, rotate, or modify the logo proporti" x="0" y="24.5" width="452" height="25" />
+                <text id="3735:871" name="Always maintain adequate clear space around the lo" x="0" y="-12.5" width="740" height="25" />
+              </frame>
+              <frame id="3735:872" name="Paragraph" x="0" y="78" width="960" height="37">
+                <text id="3735:873" name="Minimum display height: 32px for digital applicati" x="0" y="24.5" width="585" height="25" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+        <frame id="3735:874" name="Container" x="200" y="1381.983139038086" width="960" height="806">
+          <frame id="3735:875" name="Container" x="0.20703125" y="-0.1754150390625" width="960" height="381">
+            <frame id="3735:876" name="Container" x="0" y="0" width="960" height="320">
+              <frame id="3735:877" name="Main" x="206.04296875" y="115.8707275390625" width="547.8865356445312" height="88.25896453857422">
+                <frame id="3735:878" name="symbol" x="206.04296875" y="115.8707275390625" width="88.0732192993164" height="88.25896453857422" />
+                <vector id="3735:903" name="Vector" x="311.953125" y="129.109619140625" width="391.4670715332031" height="58.93052291870117" />
+                <vector id="3735:904" name="Vector" x="707.626953125" y="141.72784423828125" width="46.302555084228516" height="46.302555084228516" />
+              </frame>
+            </frame>
+            <frame id="3735:905" name="Container" x="0" y="320" width="960" height="61">
+              <frame id="3735:906" name="Paragraph" x="32" y="21" width="896" height="20">
+                <text id="3735:907" name="Standard configuration on light background" x="0" y="0" width="381" height="20" />
+              </frame>
+            </frame>
+          </frame>
+          <frame id="3735:908" name="Container (margin)" x="0.20703125" y="380.8245849609375" width="960" height="429">
+            <frame id="3735:909" name="Container" x="0" y="48" width="960" height="381">
+              <frame id="3735:910" name="Container" x="0" y="0" width="960" height="320">
+                <frame id="3735:911" name="Main" x="206.04296875" y="115.870849609375" width="547.8865356445312" height="88.25896453857422">
+                  <frame id="3735:912" name="symbol" x="206.04296875" y="115.870849609375" width="88.0732192993164" height="88.25896453857422" />
+                  <vector id="3735:937" name="Vector" x="311.953125" y="129.1097412109375" width="391.4670715332031" height="58.93052291870117" />
+                  <vector id="3735:938" name="Vector" x="707.626953125" y="141.72802734375" width="46.302555084228516" height="46.302555084228516" />
+                </frame>
+              </frame>
+              <frame id="3735:939" name="Container" x="0" y="320" width="960" height="61">
+                <frame id="3735:940" name="Paragraph" x="32" y="21" width="896" height="20">
+                  <text id="3735:941" name="Standard configuration on dark background" x="0" y="0" width="382" height="20" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+        <frame id="3735:942" name="Container (margin)" x="200.20703125" y="2187.726303100586" width="960" height="437.378173828125">
+          <frame id="3735:943" name="Container" x="0" y="52.0286865234375" width="960" height="381">
+            <frame id="3735:944" name="Container" x="0" y="0" width="960" height="320">
+              <frame id="3735:945" name="Main" x="206.04296875" y="115.870849609375" width="547.8865356445312" height="88.25896453857422">
+                <frame id="3735:946" name="symbol" x="206.04296875" y="115.870849609375" width="88.0732192993164" height="88.25896453857422" />
+                <vector id="3735:971" name="Vector" x="311.953125" y="129.1097412109375" width="391.4670715332031" height="58.93052291870117" />
+                <vector id="3735:972" name="Vector" x="707.626953125" y="141.72802734375" width="46.302555084228516" height="46.302555084228516" />
+              </frame>
+            </frame>
+            <frame id="3735:973" name="Container" x="0" y="320" width="960" height="61">
+              <frame id="3735:974" name="Paragraph" x="32" y="21" width="896" height="20">
+                <text id="3735:975" name="Standard configuration on brand blue background" x="0" y="0" width="437" height="20" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="3735:976" name="Group 2147231764" x="200.20703125" y="578.6841278076172" width="960" height="528.4758911132812">
+      <frame id="3735:977" name="Container" x="200.20703125" y="726.1600189208984" width="960" height="381">
+        <frame id="3735:978" name="Container" x="0" y="0" width="960" height="320">
+          <text id="3735:979" name="Vehicle Info" x="213.76171875" y="128.92031860351562" width="532.4765625" height="46.3990478515625" />
+          <frame id="3735:980" name="Group 2147231763" x="215.361328125" y="260.28741455078125" width="530.876953125" height="16.136564254760742">
+            <frame id="3735:981" name="Group 2147231762" x="215.361328125" y="260.28741455078125" width="185.18359375" height="16.136564254760742">
+              <text id="3735:982" name="Vehicleinfo" x="215.361328125" y="260.28741455078125" width="185.18359375" height="16.136564254760742" />
+              <line id="3735:983" name="Line 1170" x="225.94921875" y="268.355712890625" width="168.744140625" height="0" />
+            </frame>
+            <frame id="3735:984" name="Group 2147231761" x="455.89453125" y="260.28741455078125" width="185.18359375" height="16.136564254760742">
+              <text id="3735:985" name="VehicleInfo" x="455.89453125" y="260.28741455078125" width="185.18359375" height="16.136564254760742" />
+              <line id="3735:986" name="Line 1171" x="460.748046875" y="268.355712890625" width="168.744140625" height="0" />
+            </frame>
+            <frame id="3735:987" name="Group 2147231760" x="696.4296875" y="260.28741455078125" width="49.80859375" height="16.136564254760742">
+              <text id="3735:988" name="VI" x="696.4296875" y="260.28741455078125" width="49.80859375" height="16.136564254760742" />
+              <line id="3735:989" name="Line 1172" x="696.4296875" y="267.45416259765625" width="49.80859375" height="0" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="3735:990" name="Container" x="0" y="320" width="960" height="61">
+          <frame id="3735:991" name="Paragraph" x="32" y="21" width="896" height="20">
+            <text id="3735:992" name="Write it the way the logo does: two words, both capitalised." x="0" y="0" width="545.712890625" height="20" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3735:993" name="Group 2147231768" x="200.20703125" y="578.6841278076172" width="753.9296875" height="83">
+        <text id="3735:994" name="How we write the name" x="200.20703125" y="621.6841278076172" width="753.9296875" height="40" />
+        <text id="3735:995" name="01 — Two words" x="200.20703125" y="578.6841278076172" width="299" height="16" />
+      </frame>
+    </frame>
+    <frame id="3735:996" name="Group 2147231759" x="199.38671875" y="7541.042831420898" width="960.228515625" height="1493.61279296875">
+      <frame id="3735:997" name="Container" x="199.615234375" y="7541.042831420898" width="960" height="68.85428619384766">
+        <text id="3735:998" name="06 — Typography" x="0" y="11.548828125" width="316" height="16" />
+        <text id="3735:999" name="Type System" x="0" y="48.548828125" width="177" height="40" />
+      </frame>
+      <frame id="3735:1000" name="Container" x="199.38671875" y="7706.655624389648" width="960" height="1328">
+        <frame id="3735:1001" name="Container" x="0.228515625" y="0.33642578125" width="960" height="116">
+          <frame id="3735:1002" name="Heading 3" x="32" y="32" width="896" height="20">
+            <text id="3735:1003" name="Primary Typeface" x="0" y="0" width="152" height="20" />
+          </frame>
+          <frame id="3735:1004" name="Paragraph" x="32" y="52" width="896" height="31">
+            <text id="3735:1005" name="Metropolis — Geometric sans-serif for all brand co" x="0" y="10" width="372" height="23" />
+          </frame>
+        </frame>
+        <frame id="3735:1006" name="Group 2147231758" x="32.228515625" y="148.33642578125" width="896" height="176">
+          <frame id="3735:1007" name="Container" x="32.228515625" y="148.33642578125" width="896" height="20">
+            <text id="3735:1008" name="Character Set" x="0" y="-2" width="127" height="20" />
+          </frame>
+          <frame id="3735:1009" name="Container" x="32.228515625" y="168.33642578125" width="896" height="52">
+            <text id="3735:1010" name="ABCDEFGHIJKLMNOPQRSTUVWXYZ" x="0" y="12" width="646" height="40" />
+          </frame>
+          <frame id="3735:1011" name="Container" x="32.228515625" y="220.33642578125" width="896" height="52">
+            <text id="3735:1012" name="abcdefghijklmnopqrstuvwxyz" x="0" y="12" width="507" height="40" />
+          </frame>
+          <frame id="3735:1013" name="Container" x="32.228515625" y="272.33642578125" width="896" height="52">
+            <text id="3735:1014" name="1234567890 !@#$%&amp;*()" x="0" y="12" width="404" height="40" />
+          </frame>
+        </frame>
+        <frame id="3735:1015" name="Group 2147231757" x="32" y="414.33642578125" width="896.228515625" height="87.39892578125">
+          <frame id="3735:1016" name="Container" x="32.228515625" y="414.33642578125" width="896" height="16">
+            <text id="3735:1017" name="Display / 60–72px" x="0" y="-2" width="147" height="16" />
+          </frame>
+          <frame id="3735:1018" name="Container" x="32" y="430.7353515625" width="896" height="71">
+            <text id="3735:1019" name="The quick brown fox" x="0" y="11.60107421875" width="698" height="76" />
+          </frame>
+        </frame>
+        <frame id="3735:1020" name="Group 2147231752" x="32" y="591.7353515625" width="741" height="72.23681640625">
+          <frame id="3735:1021" name="Container" x="32" y="591.7353515625" width="246" height="13.133966445922852">
+            <text id="3735:1022" name="Headline / 40–48px" x="0" y="-2" width="161" height="16" />
+          </frame>
+          <frame id="3735:1023" name="Container" x="32" y="604.8693180084229" width="741" height="59.102848052978516">
+            <text id="3735:1024" name="The quick brown fox jumps over" x="0" y="14.8662109375" width="723" height="60" />
+          </frame>
+        </frame>
+        <frame id="3735:1025" name="Group 2147231753" x="32" y="753.97216796875" width="672" height="60.57080078125">
+          <text id="3735:1026" name="Subheadline / 24–32px" x="32" y="753.97216796875" width="189" height="16" />
+          <text id="3735:1027" name="The quick brown fox jumps over the lazy dog" x="32" y="783.97216796875" width="672" height="30.57080078125" />
+        </frame>
+        <frame id="3735:1028" name="Group 2147231754" x="32" y="904.54296875" width="672" height="66.3984375">
+          <frame id="3735:1029" name="Container" x="32" y="904.54296875" width="581" height="16">
+            <text id="3735:1030" name="Body / 15–16px" x="0" y="-2" width="119" height="16" />
+          </frame>
+          <frame id="3735:1031" name="Container (margin)" x="32" y="920.94189453125" width="672" height="50">
+            <frame id="3735:1032" name="Container" x="0" y="11.9375" width="672" height="48.75">
+              <text id="3735:1033" name="The quick brown fox jumps over the lazy dog. This " x="0" y="-2.5" width="773.6549072265625" height="49" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="3735:1034" name="Group 2147231755" x="32" y="1060.94140625" width="312" height="41.3125">
+          <frame id="3735:1035" name="Container" x="32" y="1060.94140625" width="189" height="16">
+            <text id="3735:1036" name="Caption / 12–13px" x="0" y="-2" width="143" height="16" />
+          </frame>
+          <frame id="3735:1037" name="Container" x="32" y="1077.25390625" width="312" height="25">
+            <text id="3735:1038" name="The quick brown fox jumps over the lazy dog" x="0" y="11.6875" width="281" height="20" />
+          </frame>
+        </frame>
+        <frame id="3735:1039" name="Group 2147231756" x="32" y="1192.25390625" width="443" height="90">
+          <text id="3735:1040" name="Monospace / Technical Data" x="32" y="1192.25390625" width="246" height="16" />
+          <text id="3735:1041" name="MH01AB1234 • CH12345678901234" x="32" y="1222.25390625" width="299" height="28" />
+          <text id="3735:1042" name="System monospace · For vehicle numbers and technic" x="32" y="1262.25390625" width="443" height="20" />
+        </frame>
+        <line id="3735:1043" name="Line 1164" x="32" y="546.7353515625" width="886.99609375" height="0" />
+        <line id="3735:1044" name="Line 1169" x="32" y="369.33642578125" width="886.99609375" height="0" />
+        <line id="3735:1045" name="Line 1165" x="32" y="708.97216796875" width="886.99609375" height="0" />
+        <line id="3735:1046" name="Line 1166" x="32" y="859.54296875" width="886.99609375" height="0" />
+        <line id="3735:1047" name="Line 1167" x="32" y="1015.94140625" width="886.99609375" height="0" />
+        <line id="3735:1048" name="Line 1168" x="32" y="1147.25390625" width="886.99609375" height="0" />
+      </frame>
+    </frame>
+  </frame>
+</frame>
+IMPORTANT: The design was too large to fit into context with get_design_context. Instead you have received a sparse metadata response, you MUST call get_design_context on the IDs of the sublayers to get the full code. Split up the calls to ensure the sublayers do not also exceed the context limit.

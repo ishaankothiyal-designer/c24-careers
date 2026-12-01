@@ -1,0 +1,816 @@
+[
+  {
+    "companyHeights": [
+      416.453125,
+      416.453125,
+      416.453125,
+      416.453125,
+      416.453125,
+      416.453125,
+      416.453125,
+      416.453125
+    ],
+    "height": 740,
+    "life": [
+      {
+        "fit": "cover",
+        "height": 200
+      },
+      {
+        "fit": "cover",
+        "height": 200
+      },
+      {
+        "fit": "cover",
+        "height": 200
+      }
+    ],
+    "overflow": 0,
+    "pauseCTA": 0,
+    "portraitsSeparate": true,
+    "problems": {
+      "background": "rgb(250, 250, 250)",
+      "cta": {
+        "bottom": 305.9453125,
+        "height": 56,
+        "left": 20,
+        "right": 184.515625,
+        "top": 249.9453125,
+        "width": 164.515625,
+        "x": 20,
+        "y": 249.9453125
+      },
+      "filterUnderline": "solid",
+      "heading": {
+        "bottom": 225.9453125,
+        "height": 77.75,
+        "left": 20,
+        "right": 300,
+        "top": 148.1953125,
+        "width": 280,
+        "x": 20,
+        "y": 148.1953125
+      }
+    },
+    "width": 320,
+    "note": {
+      "bodySize": "24px",
+      "cue": {
+        "bottom": 0,
+        "height": 0,
+        "left": 0,
+        "right": 0,
+        "top": 0,
+        "width": 0,
+        "x": 0,
+        "y": 0
+      },
+      "gap": 24,
+      "mode": "paper-letter is-paper-short",
+      "paper": {
+        "bottom": 1122.984375,
+        "height": 874.5390625,
+        "left": 20,
+        "right": 300,
+        "top": 248.4453125,
+        "width": 280,
+        "x": 20,
+        "y": 248.4453125
+      },
+      "width": 280
+    }
+  },
+  {
+    "companyHeights": [
+      427.296875,
+      427.296875,
+      427.296875,
+      427.296875,
+      427.296875,
+      427.296875,
+      427.296875,
+      427.296875
+    ],
+    "height": 812,
+    "life": [
+      {
+        "fit": "cover",
+        "height": 200
+      },
+      {
+        "fit": "cover",
+        "height": 200
+      },
+      {
+        "fit": "cover",
+        "height": 200
+      }
+    ],
+    "overflow": 0,
+    "pauseCTA": 0,
+    "portraitsSeparate": true,
+    "problems": {
+      "background": "rgb(250, 250, 250)",
+      "cta": {
+        "bottom": 305.25,
+        "height": 56,
+        "left": 20,
+        "right": 184.515625,
+        "top": 249.25,
+        "width": 164.515625,
+        "x": 20,
+        "y": 249.25
+      },
+      "filterUnderline": "solid",
+      "heading": {
+        "bottom": 225.25,
+        "height": 77.75,
+        "left": 20,
+        "right": 355,
+        "top": 147.5,
+        "width": 335,
+        "x": 20,
+        "y": 147.5
+      }
+    },
+    "width": 375,
+    "note": {
+      "bodySize": "24px",
+      "cue": {
+        "bottom": 0,
+        "height": 0,
+        "left": 0,
+        "right": 0,
+        "top": 0,
+        "width": 0,
+        "x": 0,
+        "y": 0
+      },
+      "gap": 24,
+      "mode": "paper-letter is-paper-short",
+      "paper": {
+        "bottom": 985.875,
+        "height": 772.75,
+        "left": 20,
+        "right": 355,
+        "top": 213.125,
+        "width": 335,
+        "x": 20,
+        "y": 213.125
+      },
+      "width": 335
+    }
+  },
+  {
+    "companyHeights": [
+      436.1875,
+      436.1875,
+      436.1875,
+      436.1875,
+      436.1875,
+      436.1875,
+      436.1875,
+      436.1875
+    ],
+    "height": 844,
+    "life": [
+      {
+        "fit": "cover",
+        "height": 200
+      },
+      {
+        "fit": "cover",
+        "height": 200
+      },
+      {
+        "fit": "cover",
+        "height": 200
+      }
+    ],
+    "overflow": 0,
+    "pauseCTA": 0,
+    "portraitsSeparate": true,
+    "problems": {
+      "background": "rgb(250, 250, 250)",
+      "cta": {
+        "bottom": 306.140625,
+        "height": 56,
+        "left": 20,
+        "right": 184.515625,
+        "top": 250.140625,
+        "width": 164.515625,
+        "x": 20,
+        "y": 250.140625
+      },
+      "filterUnderline": "solid",
+      "heading": {
+        "bottom": 226.140625,
+        "height": 77.75,
+        "left": 20,
+        "right": 370,
+        "top": 148.390625,
+        "width": 350,
+        "x": 20,
+        "y": 148.390625
+      }
+    },
+    "width": 390,
+    "note": {
+      "bodySize": "24px",
+      "cue": {
+        "bottom": 0,
+        "height": 0,
+        "left": 0,
+        "right": 0,
+        "top": 0,
+        "width": 0,
+        "x": 0,
+        "y": 0
+      },
+      "gap": 24,
+      "mode": "paper-letter is-paper-short",
+      "paper": {
+        "bottom": 987.4609375,
+        "height": 774.3125,
+        "left": 20,
+        "right": 370,
+        "top": 213.1484375,
+        "width": 350,
+        "x": 20,
+        "y": 213.1484375
+      },
+      "width": 350
+    }
+  },
+  {
+    "companyHeights": [
+      450.40625,
+      450.40625,
+      450.40625,
+      450.40625,
+      450.40625,
+      450.40625,
+      450.40625,
+      450.40625
+    ],
+    "height": 896,
+    "life": [
+      {
+        "fit": "cover",
+        "height": 200
+      },
+      {
+        "fit": "cover",
+        "height": 200
+      },
+      {
+        "fit": "cover",
+        "height": 200
+      }
+    ],
+    "overflow": 0,
+    "pauseCTA": 0,
+    "portraitsSeparate": true,
+    "problems": {
+      "background": "rgb(250, 250, 250)",
+      "cta": {
+        "bottom": 305.3828125,
+        "height": 56,
+        "left": 20,
+        "right": 184.515625,
+        "top": 249.3828125,
+        "width": 164.515625,
+        "x": 20,
+        "y": 249.3828125
+      },
+      "filterUnderline": "solid",
+      "heading": {
+        "bottom": 225.3828125,
+        "height": 77.75,
+        "left": 20,
+        "right": 394,
+        "top": 147.6328125,
+        "width": 374,
+        "x": 20,
+        "y": 147.6328125
+      }
+    },
+    "width": 414,
+    "note": {
+      "bodySize": "24px",
+      "cue": {
+        "bottom": 0,
+        "height": 0,
+        "left": 0,
+        "right": 0,
+        "top": 0,
+        "width": 0,
+        "x": 0,
+        "y": 0
+      },
+      "gap": 24,
+      "mode": "paper-letter is-paper-short",
+      "paper": {
+        "bottom": 920.0546875,
+        "height": 707.203125,
+        "left": 20,
+        "right": 394,
+        "top": 212.8515625,
+        "width": 374,
+        "x": 20,
+        "y": 212.8515625
+      },
+      "width": 374
+    }
+  },
+  {
+    "companyHeights": [
+      429.1796875,
+      429.1796875,
+      429.1796875,
+      429.1796875,
+      429.1796875,
+      429.1796875,
+      429.1796875,
+      429.1796875
+    ],
+    "height": 1024,
+    "life": [
+      {
+        "fit": "cover",
+        "height": 220
+      },
+      {
+        "fit": "cover",
+        "height": 220
+      },
+      {
+        "fit": "cover",
+        "height": 220
+      }
+    ],
+    "overflow": 0,
+    "pauseCTA": 0,
+    "portraitsSeparate": true,
+    "problems": {
+      "background": "rgb(250, 250, 250)",
+      "cta": {
+        "bottom": 204.359375,
+        "height": 56,
+        "left": 559.21875,
+        "right": 745.734375,
+        "top": 148.359375,
+        "width": 186.515625,
+        "x": 559.21875,
+        "y": 148.359375
+      },
+      "filterUnderline": "solid",
+      "heading": {
+        "bottom": 195.796875,
+        "height": 38.875,
+        "left": 22.265625,
+        "right": 535.21875,
+        "top": 156.921875,
+        "width": 512.953125,
+        "x": 22.265625,
+        "y": 156.921875
+      }
+    },
+    "width": 768,
+    "note": {
+      "bodySize": "24px",
+      "cue": {
+        "bottom": 0,
+        "height": 0,
+        "left": 0,
+        "right": 0,
+        "top": 0,
+        "width": 0,
+        "x": 0,
+        "y": 0
+      },
+      "gap": 24,
+      "mode": "paper-letter is-paper-short",
+      "paper": {
+        "bottom": 714.265625,
+        "height": 501.5703125,
+        "left": 22.265625,
+        "right": 745.734375,
+        "top": 212.6953125,
+        "width": 723.46875,
+        "x": 22.265625,
+        "y": 212.6953125
+      },
+      "width": 723.46875
+    }
+  },
+  {
+    "companyHeights": [
+      429.1796875,
+      429.1796875,
+      429.1796875,
+      429.1796875,
+      429.1796875,
+      429.1796875,
+      429.1796875,
+      429.1796875
+    ],
+    "height": 1112,
+    "life": [
+      {
+        "fit": "cover",
+        "height": 220
+      },
+      {
+        "fit": "cover",
+        "height": 220
+      },
+      {
+        "fit": "cover",
+        "height": 220
+      }
+    ],
+    "overflow": 0,
+    "pauseCTA": 0,
+    "portraitsSeparate": true,
+    "problems": {
+      "background": "rgb(250, 250, 250)",
+      "cta": {
+        "bottom": 208.375,
+        "height": 56,
+        "left": 623.3046875,
+        "right": 809.8203125,
+        "top": 152.375,
+        "width": 186.515625,
+        "x": 623.3046875,
+        "y": 152.375
+      },
+      "filterUnderline": "solid",
+      "heading": {
+        "bottom": 199.8125,
+        "height": 38.875,
+        "left": 24.1796875,
+        "right": 599.3046875,
+        "top": 160.9375,
+        "width": 575.125,
+        "x": 24.1796875,
+        "y": 160.9375
+      }
+    },
+    "width": 834,
+    "note": {
+      "bodySize": "24px",
+      "cue": {
+        "bottom": 0,
+        "height": 0,
+        "left": 0,
+        "right": 0,
+        "top": 0,
+        "width": 0,
+        "x": 0,
+        "y": 0
+      },
+      "gap": 24,
+      "mode": "paper-letter is-paper-short",
+      "paper": {
+        "bottom": 686.375,
+        "height": 473.3671875,
+        "left": 24.1796875,
+        "right": 809.8203125,
+        "top": 213.0078125,
+        "width": 785.640625,
+        "x": 24.1796875,
+        "y": 213.0078125
+      },
+      "width": 785.640625
+    }
+  },
+  {
+    "companyHeights": [
+      429.1796875,
+      429.1796875,
+      429.1796875,
+      429.1796875,
+      429.1796875,
+      429.1796875,
+      429.1796875,
+      429.1796875
+    ],
+    "height": 768,
+    "life": [
+      {
+        "fit": "cover",
+        "height": 220
+      },
+      {
+        "fit": "cover",
+        "height": 220
+      },
+      {
+        "fit": "cover",
+        "height": 220
+      }
+    ],
+    "overflow": 0,
+    "pauseCTA": 0,
+    "portraitsSeparate": true,
+    "problems": {
+      "background": "rgb(250, 250, 250)",
+      "cta": {
+        "bottom": 219.671875,
+        "height": 56,
+        "left": 807.7890625,
+        "right": 994.3046875,
+        "top": 163.671875,
+        "width": 186.515625,
+        "x": 807.7890625,
+        "y": 163.671875
+      },
+      "filterUnderline": "solid",
+      "heading": {
+        "bottom": 212.4609375,
+        "height": 41.578125,
+        "left": 29.6953125,
+        "right": 760.578125,
+        "top": 170.8828125,
+        "width": 730.8828125,
+        "x": 29.6953125,
+        "y": 170.8828125
+      }
+    },
+    "width": 1024,
+    "note": {
+      "bodySize": "25.2518px",
+      "cue": {
+        "bottom": 684.5603637695312,
+        "height": 78.1988525390625,
+        "left": 139.71434020996094,
+        "right": 301.65283203125,
+        "top": 606.3615112304688,
+        "width": 161.93849182128906,
+        "x": 139.71434020996094,
+        "y": 606.3615112304688
+      },
+      "gap": 26.9609375,
+      "mode": "paper-letter is-paper-ready is-paper-readable",
+      "paper": {
+        "bottom": 704.4609375,
+        "height": 526.078125,
+        "left": 117.44140625,
+        "right": 906.55859375,
+        "top": 178.3828125,
+        "width": 789.1171875,
+        "x": 117.44140625,
+        "y": 178.3828125
+      },
+      "scale": "0.948",
+      "width": 789.1171875
+    }
+  },
+  {
+    "companyHeights": [
+      445.578125,
+      445.578125,
+      445.578125,
+      445.578125,
+      445.578125,
+      445.578125,
+      445.578125,
+      445.578125
+    ],
+    "height": 800,
+    "life": [
+      {
+        "fit": "cover",
+        "height": 220
+      },
+      {
+        "fit": "cover",
+        "height": 220
+      },
+      {
+        "fit": "cover",
+        "height": 220
+      }
+    ],
+    "overflow": 0,
+    "pauseCTA": 0,
+    "portraitsSeparate": true,
+    "problems": {
+      "background": "rgb(250, 250, 250)",
+      "cta": {
+        "bottom": 236.328125,
+        "height": 56,
+        "left": 1053.6171875,
+        "right": 1242.8828125,
+        "top": 180.328125,
+        "width": 189.265625,
+        "x": 1053.6171875,
+        "y": 180.328125
+      },
+      "filterUnderline": "solid",
+      "heading": {
+        "bottom": 234.3125,
+        "height": 51.96875,
+        "left": 37.1171875,
+        "right": 950.71875,
+        "top": 182.34375,
+        "width": 913.6015625,
+        "x": 37.1171875,
+        "y": 182.34375
+      }
+    },
+    "width": 1280,
+    "note": {
+      "bodySize": "26.7264px",
+      "cue": {
+        "bottom": 725.7791137695312,
+        "height": 78.1988525390625,
+        "left": 244.67527770996097,
+        "right": 406.61376953125,
+        "top": 647.5802612304688,
+        "width": 161.93849182128906,
+        "x": 244.67527770996097,
+        "y": 647.5802612304688
+      },
+      "gap": 27.6015625,
+      "mode": "paper-letter is-paper-ready is-paper-readable",
+      "paper": {
+        "bottom": 745.671875,
+        "height": 556.796875,
+        "left": 222.40234375,
+        "right": 1057.59765625,
+        "top": 188.875,
+        "width": 835.1953125,
+        "x": 222.40234375,
+        "y": 188.875
+      },
+      "scale": "0.960",
+      "width": 835.1953125
+    }
+  },
+  {
+    "companyHeights": [
+      475.6484375,
+      475.6484375,
+      475.6484375,
+      475.6484375,
+      475.6484375,
+      475.6484375,
+      475.6484375,
+      475.6484375
+    ],
+    "height": 900,
+    "life": [
+      {
+        "fit": "cover",
+        "height": 220
+      },
+      {
+        "fit": "cover",
+        "height": 220
+      },
+      {
+        "fit": "cover",
+        "height": 220
+      }
+    ],
+    "overflow": 0,
+    "pauseCTA": 0,
+    "portraitsSeparate": true,
+    "problems": {
+      "background": "rgb(250, 250, 250)",
+      "cta": {
+        "bottom": 247.234375,
+        "height": 56,
+        "left": 1194.3203125,
+        "right": 1398.2421875,
+        "top": 191.234375,
+        "width": 203.921875,
+        "x": 1194.3203125,
+        "y": 191.234375
+      },
+      "filterUnderline": "solid",
+      "heading": {
+        "bottom": 248.46875,
+        "height": 58.46875,
+        "left": 41.7578125,
+        "right": 1069.546875,
+        "top": 190,
+        "width": 1027.7890625,
+        "x": 41.7578125,
+        "y": 190
+      }
+    },
+    "width": 1440,
+    "note": {
+      "bodySize": "26.8704px",
+      "cue": {
+        "bottom": 739.4353637695312,
+        "height": 78.1988525390625,
+        "left": 322.42529296875,
+        "right": 484.36376953125,
+        "top": 661.2365112304688,
+        "width": 161.9384765625,
+        "x": 322.42529296875,
+        "y": 661.2365112304688
+      },
+      "gap": 32.1015625,
+      "mode": "paper-letter is-paper-ready is-paper-readable",
+      "paper": {
+        "bottom": 759.3359375,
+        "height": 559.796875,
+        "left": 300.15234375,
+        "right": 1139.84765625,
+        "top": 199.5390625,
+        "width": 839.6953125,
+        "x": 300.15234375,
+        "y": 199.5390625
+      },
+      "scale": "0.961",
+      "width": 839.6953125
+    }
+  },
+  {
+    "companyHeights": [
+      429.1796875,
+      429.1796875,
+      429.1796875,
+      429.1796875,
+      429.1796875,
+      429.1796875,
+      429.1796875,
+      429.1796875
+    ],
+    "height": 390,
+    "life": [
+      {
+        "fit": "cover",
+        "height": 220
+      },
+      {
+        "fit": "cover",
+        "height": 220
+      },
+      {
+        "fit": "cover",
+        "height": 220
+      }
+    ],
+    "overflow": 0,
+    "pauseCTA": 0,
+    "portraitsSeparate": true,
+    "problems": {
+      "background": "rgb(250, 250, 250)",
+      "cta": {
+        "bottom": 208.25,
+        "height": 56,
+        "left": 633.015625,
+        "right": 819.53125,
+        "top": 152.25,
+        "width": 186.515625,
+        "x": 633.015625,
+        "y": 152.25
+      },
+      "filterUnderline": "solid",
+      "heading": {
+        "bottom": 199.6875,
+        "height": 38.875,
+        "left": 24.46875,
+        "right": 609.015625,
+        "top": 160.8125,
+        "width": 584.546875,
+        "x": 24.46875,
+        "y": 160.8125
+      }
+    },
+    "width": 844,
+    "note": {
+      "bodySize": "24px",
+      "cue": {
+        "bottom": 0,
+        "height": 0,
+        "left": 0,
+        "right": 0,
+        "top": 0,
+        "width": 0,
+        "x": 0,
+        "y": 0
+      },
+      "gap": 24,
+      "mode": "paper-letter is-paper-readable is-paper-short",
+      "paper": {
+        "bottom": 687.1875,
+        "height": 474.3671875,
+        "left": 24.46875,
+        "right": 819.53125,
+        "top": 212.8203125,
+        "width": 795.0625,
+        "x": 24.46875,
+        "y": 212.8203125
+      },
+      "scale": "1.000",
+      "width": 795.0625
+    }
+  }
+]

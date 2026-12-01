@@ -2,7 +2,7 @@ import {popupShellHtml} from './popup-shell.js';
 import {initializeRoleCarousel} from './role-carousel.js';
 
 // Shared native-dialog lifecycle and carousel behaviour for editorial details.
-export function createContentPopup({label,title,closeLabel,previousLabel,nextLabel,items,onSelect,onClose}) {
+export function createContentPopup({label,title,closeLabel,previousLabel,nextLabel,items,onSelect,onClose,animate=false}) {
   const dialog=document.createElement('dialog');
   dialog.className='role-carousel-dialog content-popup';
   dialog.setAttribute('aria-label',label);dialog.setAttribute('data-lenis-prevent','');
@@ -14,7 +14,7 @@ export function createContentPopup({label,title,closeLabel,previousLabel,nextLab
   const select=index=>{
     active=index;
     // Populate only the selected panel and its neighbors; source links stay intact.
-    for(const i of [index-1,index,index+1]) {
+    for(const i of [...new Set([index-1,index,index+1].map(i=>(i+items.length)%items.length))]) {
       if(!items[i]||entries.has(i))continue;
       const body=track.children[i].firstElementChild;
       body.innerHTML=typeof items[i].html==='function'?items[i].html():items[i].html;
@@ -30,12 +30,12 @@ export function createContentPopup({label,title,closeLabel,previousLabel,nextLab
       }
       entries.set(i,body);
     }
-    previous.disabled=index===0;next.disabled=index===items.length-1;
+    previous.disabled=next.disabled=items.length<=1;
     position.textContent=items[index].label;
     dialog.setAttribute('aria-labelledby',items[index].headingId);
     onSelect?.(items[index]);
   };
-  const carousel=initializeRoleCarousel(track,{onChange:select});
+  const carousel=initializeRoleCarousel(track,{loop:true,onChange:select,animate});
   const open=(id,opener)=>{
     const index=items.findIndex(item=>item.id===id);if(index<0)return;
     if(!dialog.open){

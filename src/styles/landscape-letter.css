@@ -1,0 +1,79 @@
+/* Latest letter direction: landscape cotton paper and the retained opening. */
+html[data-careers-foundation] #letter {
+  height:300svh !important;min-height:0 !important;padding:0 !important;
+  background:var(--cf-quiet);
+}
+html[data-careers-foundation] #letter .paper-letter__pin {
+  position:sticky !important;top:80px;height:calc(100svh - 80px) !important;
+  display:flex;align-items:center;padding:16px 0 !important;
+}
+html[data-careers-foundation] #letter .paper-letter__paper-wrap {
+  width:100%;display:grid;grid-template-columns:minmax(0,1fr);gap:16px;
+  padding-block:0 !important;
+}
+html[data-careers-foundation] #letter .paper-letter__intro {
+  position:static;transform:none;display:flex;align-items:center;
+  justify-content:center;text-align:center;gap:0;padding:0;
+}
+html[data-careers-foundation] #letter .paper-letter__intro h2 {
+  font-size:clamp(32px,3.5vw,52px);line-height:1.1;margin:0;
+}
+html[data-careers-foundation] #letter .paper-letter__intro p {
+  margin:0;font-size:var(--cf-body);
+}
+html[data-careers-foundation] #letter .paper-letter__stage {
+  height:calc(100svh - 210px) !important;min-height:400px !important;
+  max-height:740px !important;padding:0 !important;
+}
+html[data-careers-foundation] #letter .paper-letter__sheet {
+  position:absolute !important;inset:50% auto auto 50% !important;
+  transform:translate(-50%,-50%) !important;
+  width:var(--paper-width,min(90%,840px));height:var(--paper-height,auto) !important;
+  aspect-ratio:3/2;padding:clamp(32px,calc(var(--paper-width,960px) * .075),80px);border:0;
+  display:flex;flex-direction:column;justify-content:center;
+  background:#f6f2e7 url('/img/letter/ivory-paper-higgsfield.webp') center / cover;
+  box-shadow:0 6px 12px rgb(50 39 20 / .04),0 22px 48px rgb(50 39 20 / .09);
+  font-family:"Caveat",cursive;color:#262b36;
+}
+html[data-careers-foundation] #letter .paper-letter__sheet p {
+  font-family:"Caveat",cursive;font-weight:500;font-size:clamp(25px,calc(var(--paper-width,1000px) * .032),35px);
+  line-height:1.4;margin:0 0 20px;
+}
+html[data-careers-foundation] #letter .paper-letter__signature {
+  font-size:clamp(36px,calc(var(--paper-width,1000px) * .05),52px);
+  line-height:1.3;margin-top:16px;flex-shrink:0;
+}
+html[data-careers-foundation] #letter.is-paper-ready .paper-letter__sheet {
+  opacity:0 !important;
+}
+html[data-careers-foundation] #letter.is-paper-ready .paper-letter__canvas {
+  display:block !important;
+}
+html[data-careers-foundation] #letter.is-paper-ready > .paper-letter__scroll-cue {
+  display:flex !important;
+}
+html[data-careers-foundation] #letter:is(.is-paper-reduced,.is-paper-short,[data-paper-state="fallback"]) {
+  height:auto !important;padding-block:64px !important;
+}
+html[data-careers-foundation] #letter:is(.is-paper-reduced,.is-paper-short,[data-paper-state="fallback"]) .paper-letter__pin {
+  position:static !important;height:auto !important;
+}
+html[data-careers-foundation] #letter:is(.is-paper-reduced,.is-paper-short,[data-paper-state="fallback"]) .paper-letter__stage {
+  height:auto !important;min-height:0 !important;max-height:none !important;
+}
+html[data-careers-foundation] #letter:is(.is-paper-reduced,.is-paper-short,[data-paper-state="fallback"]) .paper-letter__sheet {
+  position:relative !important;inset:auto !important;transform:none !important;
+  width:min(100%,840px);height:auto !important;min-height:0;aspect-ratio:3/2;
+  margin:24px auto 0;opacity:1 !important;
+}
+@media(max-width:1023px),(max-height:740px) and (orientation:landscape) {
+  html[data-careers-foundation] #letter .paper-letter__intro {display:block;}
+  html[data-careers-foundation] #letter .paper-letter__intro p {margin-top:12px;}
+  html[data-careers-foundation] #letter .paper-letter__sheet {
+    aspect-ratio:auto !important;padding:40px 28px;
+  }
+  html[data-careers-foundation] #letter .paper-letter__sheet p {font-size:24px;line-height:1.45;}
+  html[data-careers-foundation] #letter .paper-letter__signature {
+    font-size:clamp(28px,8vw,38px);white-space:nowrap;
+  }
+}

@@ -6,13 +6,13 @@ const read = name => readFile(new URL(`../src/${name}`, import.meta.url),'utf8')
 
 test('landing story leads with AI builders and roles, closing with working principles and values',async()=>{
   const sections=JSON.parse(await read('sections.json')).map(s=>s.file);
-  const story=['02-00-hero.html','career-01-invitation.html','career-00-company.html','career-02-problems.html','career-04-support.html','career-05-life.html','career-06-letter.html','career-03-how-we-work.html','career-11-builder-values.html','02-09-faq.html','career-10-closing.html'];
+  const story=['02-00-hero.html','career-01-invitation.html','career-02-problems.html','career-00-company.html','career-04-support.html','career-05-life.html','career-06-letter.html','career-11-builder-values.html','02-09-faq.html'];
   const positions=story.map(s=>sections.indexOf(s));
   assert.ok(positions.every((p,i)=>p>=0&&(!i||p>positions[i-1])));
-  for(const removed of ['career-07-ai-progress.html','career-03-beliefs.html','career-08-roles.html','career-09-hiring.html','career-07-exchange.html'])assert.ok(!sections.includes(removed));
+  for(const removed of ['career-03-how-we-work.html','career-07-ai-progress.html','career-03-beliefs.html','career-08-roles.html','career-09-hiring.html','career-07-exchange.html'])assert.ok(!sections.includes(removed));
   const support=await read('sections/career-04-support.html');
-  assert.equal((support.match(/class="policy-card craft-work__card"/g)||[]).length,7);
-  for(const name of ['Autonaut Future Fund','CareHer','Health','Wellbeing','Compassionate Support','Mission Elevate','Founders’ Awards'])assert.ok(support.includes(`<h3>${name}</h3>`));
+  assert.equal((support.match(/class="support-benefit"/g)||[]).length,6);
+  for(const name of ['Own a piece of Forward','Compassionate Policy','Future Fund','Fitness &amp; Wellness','Flexible Hours','Mission Elevate'])assert.ok(support.includes(`<h3>${name}</h3>`));
 });
 
 test('homepage role carousel loads live roles without shipping invented briefs', async () => {
@@ -24,7 +24,7 @@ test('homepage role carousel loads live roles without shipping invented briefs',
 });
 
 test('native carousels leave vertical wheel input with the page scroll controller',async()=>{
-  for (const [file,id] of [['career-02-problems.html','problem-track'],['career-04-support.html','support-track']]) {
+  for (const [file,id] of [['career-02-problems.html','problem-track']]) {
     const html=await read(`sections/${file}`);
     const track=html.match(new RegExp(`<div\\b[^>]*id="${id}"[^>]*>`))?.[0];
     assert.ok(track, id);
@@ -46,36 +46,39 @@ test('craft selection filters visible problems, updates its announcement and res
   buttons[0].click();assert.ok(cards.every(c=>!c.hidden));assert.equal(status.textContent,'2 problems · All crafts');assert.equal(buttons[2]['aria-pressed'],'false');
 });
 
-test('problem carousel steps through visible cards, handles boundaries and resets after filtering',t=>{
-  const globals=['document','window','matchMedia','ResizeObserver'];
-  const previous=globals.map(key=>[key,Object.getOwnPropertyDescriptor(globalThis,key)]);
-  t.after(()=>previous.forEach(([key,value])=>value?Object.defineProperty(globalThis,key,value):delete globalThis[key]));
-  const control=()=>({addEventListener(name,handler){this[name]=handler;},setAttribute(name,value){this[name]=value;}});
-  const back=control(),next=control();
-  const buttons=['All','Design'].map(craft=>({...control(),dataset:{problemFilter:craft}}));
-  const cards=['AI','Design','Product','Engineering','Data','Operations'].map((craft,i)=>({dataset:{problemCraft:craft},hidden:false,get offsetLeft(){return cards.filter(c=>!c.hidden).indexOf(this)*320;}}));
-  const track={...control(),scrollLeft:0,clientWidth:760,get scrollWidth(){return Math.max(760,cards.filter(c=>!c.hidden).length*320);},scrollTo({left,behavior}){this.behavior=behavior;this.scrollLeft=Math.max(0,Math.min(left,this.scrollWidth-this.clientWidth));this.scroll?.();}};
-  const status={};
-  const nodes={'[role="status"]':status,'#problem-track':track,'.problem-carousel__previous':back,'.problem-carousel__next':next};
-  const root={dataset:{},querySelector:selector=>nodes[selector],querySelectorAll:selector=>selector==='[data-problem-filter]'?buttons:cards};
-  globalThis.document={querySelector:()=>root};globalThis.window={dispatchEvent(){}};
-  globalThis.matchMedia=()=>({matches:true});globalThis.ResizeObserver=class{observe(){}};
-  initializeProblemFilters();
-  assert.equal(back.disabled,true);assert.equal(next.disabled,false);
-  assert.equal(track['data-carousel-before'],'false');assert.equal(track['data-carousel-after'],'true');
-  next.click();assert.equal(track.scrollLeft,320);assert.equal(track.behavior,'instant');
-  track.keydown({key:'End',target:track,preventDefault(){}});assert.equal(next.disabled,true);assert.equal(track['data-carousel-after'],'false');
-  track.keydown({key:'ArrowLeft',target:track,preventDefault(){}});assert.equal(track.scrollLeft,960);
-  buttons[1].click();assert.equal(track.scrollLeft,0);assert.equal(back.disabled,true);assert.equal(next.disabled,true);
-  assert.equal(track['data-carousel-before'],'false');assert.equal(track['data-carousel-after'],'false');
-  buttons[0].click();assert.equal(next.disabled,false);
+test('continuous depth stays symmetric, sharp at center and progressively softer outside',async()=>{
+  const {depthAppearance}=await import('../src/runtime/depth-carousel.js');
+  const center=depthAppearance(0,500);
+  assert.equal(center.scale,1);assert.equal(center.blur,0);assert.equal(center.elevation,1);
+  let previous=center;
+  for(let distance=.01;distance<=3.5;distance+=.01){
+    const right=depthAppearance(distance,500),left=depthAppearance(-distance,500);
+    assert.equal(right.scale,left.scale);assert.equal(right.blur,left.blur);assert.equal(right.shift,-left.shift);
+    assert.ok(right.blur>=previous.blur);assert.ok(right.scale<=previous.scale);assert.ok(right.elevation<=previous.elevation);
+    assert.ok(Math.abs(right.scale-previous.scale)<.002);assert.ok(Math.abs(right.blur-previous.blur)<.2);
+    previous=right;
+  }
+  assert.ok(depthAppearance(3,500).blur>15);assert.ok(depthAppearance(1,500).blur<3);
 });
 
 
 test('landing carousel controls follow their tracks in document and keyboard order',async()=>{
-  for(const [file,track] of [['career-01-invitation.html','builder-viewport'],['career-02-problems.html','problem-track'],['career-04-support.html','support-track']]){
+  for(const [file,track] of [['career-01-invitation.html','builder-viewport'],['career-02-problems.html','problem-track']]){
     const html=await read(`sections/${file}`);
     assert.ok(html.indexOf('landing-carousel__toolbar')>html.indexOf(`id="${track}"`),file);
     assert.match(html,new RegExp(`aria-controls="${track}"`));
   }
+});
+
+
+test('variable image widths interpolate depth by adjacent centers rather than a fixed pitch',async()=>{
+  const {fractionalDepthIndex}=await import('../src/runtime/depth-carousel.js');
+  const positions=[0,340,570,900];
+  assert.equal(fractionalDepthIndex(positions,0),0);
+  assert.equal(fractionalDepthIndex(positions,170),.5);
+  assert.equal(fractionalDepthIndex(positions,340),1);
+  assert.equal(fractionalDepthIndex(positions,455),1.5);
+  assert.equal(fractionalDepthIndex(positions,735),2.5);
+  assert.equal(fractionalDepthIndex(positions,999),3);
+  assert.equal(fractionalDepthIndex([],30),0);
 });

@@ -1,0 +1,102 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/77e6e629-f4a7-4dc2-b758-08b0cfc788c4";
+const imgTeamBhpLogoBlack1 = `${assetPathPrefix}/b9d1f.png`;
+const imgImage84 = `${assetPathPrefix}/00714.png`;
+const imgGroup27840 = `${assetPathPrefix}/3f8b3.svg`;
+const imgGroup27841 = `${assetPathPrefix}/7b7d9.svg`;
+const imgGroup = `${assetPathPrefix}/36c0b.svg`;
+const imgLine42 = `${assetPathPrefix}/649c4.svg`;
+const imgGroup1 = `${assetPathPrefix}/3d578.svg`;
+const imgLine43 = `${assetPathPrefix}/cb17b.svg`;
+const imgGroup2147229421 = `${assetPathPrefix}/05527.svg`;
+
+export default function P03() {
+  return (
+    <div className="bg-white relative size-full" data-node-id="1969:533" data-name="P03">
+      <div className="absolute contents left-[52px] top-[417.89px]" data-node-id="1969:534">
+        <div className="[word-break:break-word] absolute contents left-[52px] not-italic top-[417.89px]" data-node-id="1969:535">
+          <div className="absolute font-['Geist:Medium'] leading-[0] left-[52px] text-[#0e091c] text-[62px] top-[417.89px] tracking-[-1.24px] w-[488.868px]" data-node-id="1969:536">
+            <p className="leading-[1.1] mb-0">Logo Lockups:</p>
+            <p className="leading-[1.1]">Partners</p>
+          </div>
+          <p className="absolute font-['Geist:Regular'] h-[68.326px] leading-[1.4] left-[56px] text-[18px] text-[rgba(28,28,28,0.8)] top-[593.79px] w-[465.745px]" data-node-id="1969:537">
+            Logo lockups for Cars24 have been created and can be provided in EPS and PNG formats. Each lockup is set with the Cars24 logo and our Partners.
+          </p>
+        </div>
+      </div>
+      <div className="absolute h-[1080px] left-[583px] top-0 w-px" data-node-id="1969:538">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgGroup27840} />
+      </div>
+      <div className="absolute h-px left-0 top-[113px] w-[584px]" data-node-id="1969:546">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgGroup27841} />
+      </div>
+      <div className="-translate-y-full [word-break:break-word] absolute flex flex-col font-['Geist:Regular'] justify-end leading-[0] left-[56px] not-italic text-[#767676] text-[18.54px] top-[65.68px] tracking-[2.9664px] whitespace-nowrap" data-node-id="1969:554">
+        <p className="leading-[17px]">LOGO - LOCKUP PARTNERS</p>
+      </div>
+      <div className="-translate-y-1/2 absolute contents left-[831.96px] top-1/2" data-node-id="1969:555">
+        <div className="absolute contents left-[831.96px] top-[210.52px]" data-node-id="1969:556">
+          <div className="absolute contents left-[831.96px] top-[210.52px]" data-node-id="1969:557">
+            <div className="absolute bg-[#fcfcfc] border-[#d1cece] border-[1.033px] border-solid h-[179.635px] left-[831.96px] rounded-[24px] top-[210.52px] w-[803.292px]" data-node-id="1969:558" />
+          </div>
+          <div className="absolute contents left-[964.3px] top-[257.45px]" data-node-id="1969:559">
+            <div className="absolute inset-[25.4%_36.53%_69.78%_50.22%]" data-node-id="1969:560" data-name="Group">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgGroup} />
+            </div>
+            <div className="absolute h-[85.765px] left-[1262.35px] top-[257.45px] w-[240.559px]" data-node-id="1969:568" data-name="TEAM BHP LOGO black 1">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgTeamBhpLogoBlack1} />
+            </div>
+            <div className="absolute flex h-[36.063px] items-center justify-center left-[1243.56px] top-[282.3px] w-0" data-node-id="1969:569">
+              <div className="flex-none rotate-90">
+                <div className="h-0 relative w-[36.063px]">
+                  <div className="absolute inset-[-0.87px_0_0_0]">
+                    <img alt="" className="block max-w-none size-full" src={imgLine42} />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="absolute contents left-[831.96px] top-[450.18px]" data-node-id="1969:570">
+          <div className="absolute contents left-[831.96px] top-[450.18px]" data-node-id="1969:571">
+            <div className="absolute bg-[#fcfcfc] border-[#d1cece] border-[1.033px] border-solid h-[179.635px] left-[831.96px] rounded-[24px] top-[450.18px] w-[803.292px]" data-node-id="1969:572" />
+          </div>
+          <div className="absolute contents left-[954.82px] top-[511.73px]" data-node-id="1969:573">
+            <div className="absolute inset-[47.59%_37.03%_47.59%_49.73%]" data-node-id="1969:574" data-name="Group">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgGroup1} />
+            </div>
+            <div className="absolute flex h-[36.063px] items-center justify-center left-[1234.08px] top-[521.97px] w-0" data-node-id="1969:582">
+              <div className="flex-none rotate-90">
+                <div className="h-0 relative w-[36.063px]">
+                  <div className="absolute inset-[-0.87px_0_0_0]">
+                    <img alt="" className="block max-w-none size-full" src={imgLine43} />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="absolute h-[56.538px] left-[1257.3px] top-[511.73px] w-[255.091px]" data-node-id="1969:583" data-name="image 84">
+              <div className="absolute inset-0 overflow-hidden pointer-events-none">
+                <img alt="" className="absolute h-[313.95%] left-[-3.25%] max-w-none top-[-106.97%] w-[106.51%]" src={imgImage84} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="absolute contents left-[831.96px] top-[689.85px]" data-node-id="1969:584">
+          <div className="absolute contents left-[831.96px] top-[689.85px]" data-node-id="1969:585">
+            <div className="absolute bg-[#fcfcfc] border-[#d1cece] border-[1.033px] border-solid h-[179.635px] left-[831.96px] rounded-[24px] top-[689.85px] w-[803.292px]" data-node-id="1969:586" />
+          </div>
+          <div className="absolute h-[56.539px] left-[906.87px] top-[751.4px] w-[653.463px]" data-node-id="1969:587">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgGroup2147229421} />
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

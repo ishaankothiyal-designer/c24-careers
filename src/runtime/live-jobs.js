@@ -63,23 +63,15 @@ export function liveJobCard(job, listing = false) {
   const href = `/careers/roles/${encodeURIComponent(job.id)}/`;
   const title = escape(job.title), department = escape(job.department);
   const heading = listing ? 'h2' : 'h3';
-  return `<a class="${listing ? 'careers-card' : 'problem-card'} role-card" href="${href}" data-transition-prevent aria-label="View role: ${escape(roleProblem(job))}. ${title}" data-job-id="${escape(job.id)}" ${listing ? 'data-department' : 'data-problem-craft'}="${department}"><${heading} class="role-card__title" data-no-roll>${escape(roleProblem(job))}</${heading}><p class="role-card__official-title">${title}</p><p class="role-card__summary">${escape(roleSummary(job))}</p><span class="role-card__link" aria-hidden="true"><span class="role-card__link-label">View role details <span>↗</span></span></span></a>`;
+  const actionLabel = listing ? 'View role details' : 'View problem';
+  return `<a class="${listing ? 'careers-card' : 'problem-card'} role-card" href="${href}" data-transition-prevent aria-label="${actionLabel}: ${escape(roleProblem(job))}. ${title}" data-job-id="${escape(job.id)}" ${listing ? 'data-department' : 'data-problem-craft'}="${department}"><${heading} class="role-card__title" data-no-roll>${escape(roleProblem(job))}</${heading}>${listing ? `<p class="role-card__official-title">${title}</p>` : ''}<p class="role-card__summary">${escape(roleSummary(job))}</p><span class="role-card__link" aria-hidden="true"><span class="role-card__link-label">${actionLabel} <span>↗</span></span></span></a>`;
 }
 
-export function jobsEmptyStateHtml() {
+export function jobsEmptyStateHtml(listing = true) {
   return `<section class="jobs-empty" data-job-empty hidden aria-labelledby="jobs-empty-title">
-    <svg class="jobs-empty__illustration" viewBox="0 0 240 176" fill="none" aria-hidden="true" focusable="false">
-      <path class="jobs-empty__paper" d="M48 16h96v8h8v8h8v112H48z"/>
-      <path class="jobs-empty__outline" d="M64 8h80v8h-80v-8ZM56 16h8v8h-8v-8ZM48 24h8v112h-8V24ZM56 136h72v8H56v-8ZM144 16h8v8h-8v-8ZM152 24h8v64h-8V24Z"/>
-      <path class="jobs-empty__lines" d="M72 40h56v8H72zM72 60h40v8H72zM72 80h24v8H72z"/>
-      <path class="jobs-empty__accent" d="M128 80h40v8h16v16h8v32h-8v16h-16v8h-40v-8h-16v-16h-8v-32h8V88h16z"/>
-      <path class="jobs-empty__lens" d="M132 96h32v8h12v28h-12v12h-32v-8h-12v-32h12z"/>
-      <path class="jobs-empty__outline" d="M176 144h16v8h8v8h8v8h-16v-8h-8v-8h-8z"/>
-      <path class="jobs-empty__spark" d="M192 32h8v8h8v8h-8v8h-8v-8h-8v-8h8zM24 96h8v8h-8z"/>
-    </svg>
-    <h2 id="jobs-empty-title" data-job-empty-title data-no-roll>No matching roles yet</h2>
-    <p data-job-empty-copy>Try a different keyword, location or department. Your next role might be one filter away.</p>
-    <button class="craft-button btn-bubble-arrow btn-bubble-arrow--black" type="button" data-job-reset><span class="craft-button-label">View all open roles ↗</span></button>
+    <h2 id="jobs-empty-title" data-job-empty-title data-no-roll>No matching roles</h2>
+    <p data-job-empty-copy>${listing ? 'Try a different keyword, location or department. Your next role might be one filter away.' : 'Try another category, or view all open roles.'}</p>
+    <button class="craft-button btn-bubble-arrow btn-bubble-arrow--black" type="button" data-job-reset><span class="craft-button-label">${listing ? 'View all open roles ↗' : 'View problems ↗'}</span></button>
   </section>`;
 }
 
@@ -91,7 +83,7 @@ export function initializeLiveJobs() {
     const results = root.querySelector('[data-job-results]'), status = root.querySelector('[data-job-status]');
     const filters = root.querySelector('[data-job-filters]'), search = root.querySelector('[data-job-search]'), location = root.querySelector('[data-job-location]');
     const retry = root.querySelector('[data-job-retry]'), clear = root.querySelector('[data-job-clear]');
-    results.insertAdjacentHTML('afterend', jobsEmptyStateHtml());
+    results.insertAdjacentHTML('afterend', jobsEmptyStateHtml(listing));
     const empty = root.querySelector('[data-job-empty]');
     // IDs must remain unique if more than one role feed is mounted.
     const emptyTitle = `jobs-empty-title-${root.dataset.liveJobs}`;
@@ -106,10 +98,10 @@ export function initializeLiveJobs() {
       status.textContent = visible.length ? `${visible.length} ${visible.length === 1 ? 'open role' : 'open roles'} · ${selected === 'All' ? 'All departments' : selected}` : all.length ? 'No open roles match these filters.' : 'There are no public openings right now. Please check back soon.';
       results.hidden = visible.length === 0;
       empty.hidden = visible.length > 0;
-      empty.querySelector('[data-job-empty-title]').textContent = all.length ? 'No matching roles yet' : 'More opportunities ahead';
-      empty.querySelector('[data-job-empty-copy]').textContent = all.length ? 'Try a different keyword, location or department. Your next role might be one filter away.' : 'There are no open roles right now. Check back soon to find the work you’d like to own.';
+      empty.querySelector('[data-job-empty-title]').textContent = all.length ? 'No matching roles' : 'No open roles right now';
+      empty.querySelector('[data-job-empty-copy]').textContent = all.length ? (listing ? 'Try a different keyword, location or department. Your next role might be one filter away.' : 'Try another category, or view all open roles.') : 'There are no open roles right now. Check back soon to find the work you’d like to own.';
       empty.querySelector('[data-job-reset]').hidden = !all.length;
-      const controls = root.querySelector('.problem-carousel__controls');
+      const controls = root.querySelector('.carousel-side-controls, .problem-carousel__controls');
       if (controls) controls.hidden = visible.length === 0;
       filters.querySelectorAll('button').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.jobDepartment === selected)));
       clear.hidden = selected === 'All' && !query && !city;
@@ -130,6 +122,7 @@ export function initializeLiveJobs() {
         filters.hidden = false;
         const departments = ROLE_CATEGORIES;
         filters.innerHTML = ['All', ...departments].map(department => `<button type="button" class="careers-filter" data-job-department="${escape(department)}" aria-pressed="${department === 'All'}">${escape(department)}</button>`).join('');
+        carousel?.destroy();carousel=undefined;
         results.innerHTML = all.map(job => liveJobCard(job, listing)).join('');
         initializeCraftButtons(results);
         if (location) {
@@ -142,7 +135,16 @@ export function initializeLiveJobs() {
         }
         if (!listing && !carousel) carousel = initializeProblemCarousel(root, [...results.children]);
         render();
-      } catch (error) { root.dataset.jobState='error'; results.hidden = true; filters.hidden = true; clear.hidden = true; const controls = root.querySelector('.problem-carousel__controls'); if (controls) controls.hidden = true; status.textContent = error.message; retry.hidden = false; }
+      } catch (error) {
+        root.dataset.jobState='error'; results.hidden = true; filters.hidden = true; clear.hidden = true;
+        const controls = root.querySelector('.carousel-side-controls, .problem-carousel__controls');
+        if (controls) controls.hidden = true;
+        empty.hidden = false;
+        empty.querySelector('[data-job-empty-title]').textContent = listing ? 'We couldn’t load the open roles' : 'We couldn’t load the problems';
+        empty.querySelector('[data-job-empty-copy]').textContent = 'The recruitment service is temporarily unavailable. Please try again.';
+        empty.querySelector('[data-job-reset]').hidden = true;
+        status.textContent = error.message; retry.hidden = false;
+      }
       finally { results.setAttribute('aria-busy', 'false'); }
     };
     filters.addEventListener('click', event => { const button = event.target.closest('[data-job-department]'); if (button) { selected = button.dataset.jobDepartment; render(true); } });

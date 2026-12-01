@@ -25,33 +25,41 @@ export function initializeProblemCarousel(root, cards, prefix = 'problem') {
   if (!track) return;
   const previous = root.querySelector(`.${prefix}-carousel__previous`);
   const next = root.querySelector(`.${prefix}-carousel__next`);
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const visible = () => cards.filter(card => !card.hidden);
+  const maximum = () => Math.max(0, track.scrollWidth - track.clientWidth);
+  const stops = () => {
+    const items = visible(), start = items[0]?.offsetLeft || 0;
+    return [...new Set([0, ...items.map(card => Math.min(card.offsetLeft - start, maximum())), maximum()])].sort((a,b) => a-b);
+  };
   const update = () => {
-    previous.disabled = track.scrollLeft <= 1;
-    next.disabled = track.scrollLeft >= track.scrollWidth - track.clientWidth - 1;
-    track.setAttribute('data-carousel-before', String(!previous.disabled));
-    track.setAttribute('data-carousel-after', String(!next.disabled));
+    const focusedControl = document.activeElement === previous || document.activeElement === next;
+    previous.hidden = previous.disabled = track.scrollLeft <= 2 || maximum() <= 2;
+    next.hidden = next.disabled = track.scrollLeft >= maximum()-2 || maximum() <= 2;
+    if (document.activeElement === previous && previous.hidden && !next.hidden) next.focus({preventScroll:true});
+    if (document.activeElement === next && next.hidden && !previous.hidden) previous.focus({preventScroll:true});
+    if (focusedControl && previous.hidden && next.hidden) track.focus({preventScroll:true});
   };
-  const go = direction => {
-    const visible = cards.filter(card => !card.hidden);
-    const start = visible[0]?.offsetLeft || 0;
-    const positions = visible.map(card => card.offsetLeft - start);
-    const left = direction > 0
-      ? positions.find(position => position > track.scrollLeft + 1) ?? track.scrollWidth
-      : positions.findLast(position => position < track.scrollLeft - 1) ?? 0;
-    track.scrollTo({ left, behavior: reduce.matches ? 'instant' : 'smooth' });
+  const go = (left, instant = false) => {
+    track.scrollTo({left, behavior:instant || motion.matches ? 'instant' : 'smooth'});
+    update();
   };
-  previous.addEventListener('click', () => go(-1));
-  next.addEventListener('click', () => go(1));
-  track.addEventListener('scroll', update, { passive: true });
+  const step = direction => go(direction > 0
+    ? stops().find(left => left > track.scrollLeft+2) ?? maximum()
+    : stops().findLast(left => left < track.scrollLeft-2) ?? 0);
+  previous.addEventListener('click', () => step(-1));
+  next.addEventListener('click', () => step(1));
+  track.addEventListener('scroll', update, {passive:true});
   track.addEventListener('keydown', event => {
-    if (event.target !== track) return;
-    if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+    if (event.target !== track || !['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return;
     event.preventDefault();
-    if (event.key.startsWith('Arrow')) go(event.key === 'ArrowRight' ? 1 : -1);
-    else track.scrollTo({ left: event.key === 'Home' ? 0 : track.scrollWidth, behavior: reduce.matches ? 'instant' : 'smooth' });
+    if (event.key === 'Home') go(0);
+    else if (event.key === 'End') go(maximum());
+    else step(event.key === 'ArrowRight' ? 1 : -1);
   });
-  new ResizeObserver(update).observe(track);
+  const observer = new ResizeObserver(update);
+  observer.observe(track);
+  root.dataset.carouselLoop = 'false';
   update();
-  return { reset() { track.scrollTo({ left: 0, behavior: 'instant' }); update(); } };
+  return {reset(){go(0,true);}, destroy(){observer.disconnect();}};
 }

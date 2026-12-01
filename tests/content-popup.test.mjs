@@ -48,9 +48,18 @@ test('shared content popup opens selected panel, lazily loads neighbors and pres
 });
 
 test('shared popup navigates a visible inert neighbor and closes only on a true backdrop gap',t=>{
-  const f=setup(t);f.popup.open('item0',f.opener);assert.equal(f.previous.disabled,true);
+  const f=setup(t);f.popup.open('item0',f.opener);assert.equal(f.previous.disabled,false);
   const click=(x,y)=>{const event=new Event('click');Object.defineProperties(event,{target:{value:f.track},clientX:{value:x},clientY:{value:y}});f.dialog.dispatchEvent(event);};
   click(350,200);assert.equal(f.selected.at(-1),'item1');assert.equal(f.dialog.open,true);
-  f.popup.open('item4');assert.equal(f.next.disabled,true);assert.equal(f.lenis.stops,1);
+  f.popup.open('item4');assert.equal(f.next.disabled,false);assert.equal(f.lenis.stops,1);
   click(330,200);assert.equal(f.dialog.open,false);assert.equal(f.doc.activeElement,f.opener);
+});
+
+ test('shared popup wraps both endpoints and keeps exactly one slide accessible',t=>{
+  const f=setup(t);f.popup.open('item0',f.opener);
+  f.previous.dispatchEvent(new Event('click'));assert.equal(f.selected.at(-1),'item4');
+  assert.equal(f.track.children[4].inert,false);assert.equal(f.track.children[0].inert,true);
+  f.next.dispatchEvent(new Event('click'));assert.equal(f.selected.at(-1),'item0');
+  assert.equal(f.track.children[0].inert,false);assert.equal(f.track.children[4].inert,true);
+  f.close.dispatchEvent(new Event('click'));assert.equal(f.doc.activeElement,f.opener);
 });

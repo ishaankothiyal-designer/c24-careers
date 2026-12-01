@@ -1,0 +1,52 @@
+/* Exact @cspl/theme IcoMoon glyphs; no external icon library or redrawn paths. */
+@font-face{font-family:Cars24TurboIcons;src:url('/fonts/turbo-ui/icomoon.ttf') format('truetype');font-style:normal;font-weight:normal;font-display:block}
+.turbo-icon{display:inline-block;font-family:Cars24TurboIcons!important;font-style:normal;font-weight:normal;font-variant:normal;text-transform:none;line-height:1;-webkit-font-smoothing:antialiased;speak:never}
+.chevron-left-small-outline::before{content:'\ec56'}
+.chevron-small-right-outline::before{content:'\ec5f'}
+html[data-careers-foundation] :is(.company-arrow,.builder-arrow,.craft-work__arrow,.role-carousel__arrow){clip-path:none!important;border-radius:0!important;display:inline-flex;align-items:center;justify-content:center;min-width:var(--cf-space-480);min-height:var(--cf-space-480);padding:var(--cf-space-80);border:var(--cf-rule) solid var(--cf-line);background:var(--cf-paper);color:var(--cf-ink);cursor:pointer}
+html[data-careers-foundation] :is(.company-arrow,.builder-arrow,.craft-work__arrow,.role-carousel__arrow) .turbo-icon{font-size:var(--cf-card-title)}
+html[data-careers-foundation] :is(.company-arrow,.builder-arrow,.craft-work__arrow,.role-carousel__arrow):hover:not(:disabled){background:var(--cf-brand);border-color:var(--cf-brand);color:var(--cf-paper)}
+html[data-careers-foundation] :is(.company-arrow,.builder-arrow,.craft-work__arrow,.role-carousel__arrow):disabled{opacity:.35;cursor:default}
+html[data-careers-foundation] .role-carousel__navigation>.role-carousel__arrow{display:flex;opacity:1}
+/* Restore native manual carousel layout, retaining the sharp editorial cards. */
+html[data-careers-foundation] #builder.forward-builders .dc{max-width:none;padding-inline:0}
+html[data-careers-foundation] #builder.forward-builders .dc-stage{display:flex;align-items:stretch;gap:var(--cf-space-240);width:100%;padding:var(--cf-space-80) var(--cf-gutter);overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-padding-inline:var(--cf-gutter);overscroll-behavior-x:contain;touch-action:pan-x pan-y;scrollbar-width:none}
+#builder .dc-stage::-webkit-scrollbar{display:none}
+html[data-careers-foundation] #builder.forward-builders .dc-card{flex:0 0 calc((100vw - 2 * var(--cf-gutter) - 2 * var(--cf-space-240)) / 3.15);min-width:0;scroll-snap-align:start;pointer-events:auto}
+html[data-careers-foundation] #builder.forward-builders .dc-card h3{font-size:var(--cf-card-title);font-weight:var(--type-weight-heading)}
+html[data-careers-foundation] #builder.forward-builders .dc-card .ph{width:100%;flex:none;margin-top:auto}
+html[data-careers-foundation] #builder.forward-builders .dc-card:hover{border-color:var(--cf-brand)}
+html[data-careers-foundation] #builder.forward-builders .forward-builders__controls{display:flex!important;justify-content:center;gap:var(--cf-space-160);padding-inline:var(--cf-gutter)}
+html[data-careers-foundation] #builder.forward-builders .dc-stage.dragging{scroll-snap-type:none;cursor:grabbing;user-select:none}
+@media(max-width:1024px){html[data-careers-foundation] #builder.forward-builders .dc-card{flex-basis:calc((100vw - 2 * var(--cf-gutter) - var(--cf-space-240)) / 2.15)}}
+@media(max-width:600px){html[data-careers-foundation] #builder.forward-builders .dc-card{flex-basis:82vw}}
+/* The requested photo-to-logo interaction is an explicit exception to the static
+   foundation reset. Keep logos sharp and proportional; blur only the photograph. */
+html[data-careers-foundation] #company .company-card__media .company-card__image{transition:transform .7s ease,filter .6s ease,opacity .4s ease!important}
+html[data-careers-foundation] #company .company-card__media .company-card__logo{transition:opacity .4s ease!important}
+html[data-careers-foundation] #company .company-card__media:has(.company-card__logo--brand){background:var(--cf-paper)}
+html[data-careers-foundation] #company .company-card:focus-within .company-card__image{opacity:0;transform:scale(2.8);filter:blur(16px)}
+html[data-careers-foundation] #company .company-card:focus-within .company-card__logo{opacity:1}
+@media(hover:hover){
+ html[data-careers-foundation] #company .company-card:hover .company-card__image{opacity:0;transform:scale(2.8);filter:blur(16px)}
+ html[data-careers-foundation] #company .company-card:hover .company-card__logo{opacity:1}
+}
+@media(prefers-reduced-motion:reduce){html[data-careers-foundation] #company .company-card__media :is(.company-card__image,.company-card__logo){transition:none!important;transform:none!important;filter:none!important}}
+/* These controls override inherited per-section button paints only. */
+html[data-careers-foundation] :is(.company-arrow,.builder-arrow,.craft-work__arrow,.role-carousel__arrow){background:var(--cf-paper)!important;color:var(--cf-ink)!important;border:var(--cf-rule) solid var(--cf-line)!important}
+html[data-careers-foundation] :is(.company-arrow,.builder-arrow,.craft-work__arrow,.role-carousel__arrow):hover:not(:disabled){background:var(--cf-brand)!important;color:var(--cf-paper)!important;border-color:var(--cf-brand)!important}
+/* Removing the paragraph leaves a single heading/action row. */
+@media(min-width:768px){#problems .problem-section__head>.craft-button{grid-row:1;align-self:center}}
+@media(max-width:767px){#problems .problem-section__head>.craft-button{grid-row:2}}
+html[data-careers-foundation] :is(.company-arrow,.builder-arrow,.craft-work__arrow,.role-carousel__arrow){box-sizing:border-box!important;width:var(--cf-space-480)!important;height:var(--cf-space-480)!important;min-width:var(--cf-space-480)!important;min-height:var(--cf-space-480)!important;padding:0!important}
+
+/* Overall UAT: remove remaining retired pixel chip silhouettes and rounded
+   portrait masks while preserving manual rails and exact Turbo chevrons. */
+html[data-careers-foundation] :is(.careers-filter,.problem-filters button,.craft-experiments__tags>span){clip-path:none!important;border-radius:0!important}
+html[data-careers-foundation] #builder .dc-card .ph{border-radius:0!important}
+html[data-careers-foundation] #builder-values .value-drawing{display:block!important;min-height:180px}
+html[data-careers-foundation] #builder-values .value-story{min-height:calc(var(--cf-space-1200) * 2.5)}
+html[data-careers-foundation] .builder-detail .cs-hero__grid:not(:has(.cs-hero__media)){grid-template-columns:minmax(0,1fr)}
+
+html[data-careers-foundation] #letter .paper-letter__intro{color:var(--cf-ink)}
+html[data-careers-foundation] #letter .paper-letter__intro p{color:var(--cf-muted)}

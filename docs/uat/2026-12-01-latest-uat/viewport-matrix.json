@@ -1,0 +1,402 @@
+[
+  {
+    "width": 320,
+    "height": 740,
+    "actualHeight": 740,
+    "actualWidth": 320,
+    "overflow": false,
+    "paper": {
+      "bottom": 1122.984375,
+      "height": 874.5390625,
+      "left": 20,
+      "right": 300,
+      "top": 248.4453125,
+      "width": 280,
+      "x": 20,
+      "y": 248.4453125
+    },
+    "paperState": {
+      "paperCrumple": "1.000",
+      "paperInitialized": "true",
+      "paperInkBottom": "834.1",
+      "paperInkHeight": "874.5",
+      "paperLetter": "",
+      "paperProgress": "0.444",
+      "paperSignature": "1.000",
+      "paperState": "ready",
+      "paperTextScale": "1.000",
+      "paperVisible": "true",
+      "paperWriting": "0.000"
+    },
+    "title": {
+      "bottom": 224.4453125,
+      "height": 70.390625,
+      "left": 20,
+      "right": 300,
+      "top": 154.0546875,
+      "width": 280,
+      "x": 20,
+      "y": 154.0546875
+    }
+  },
+  {
+    "width": 375,
+    "height": 812,
+    "actualHeight": 812,
+    "actualWidth": 375,
+    "overflow": false,
+    "paper": {
+      "bottom": 985.875,
+      "height": 772.75,
+      "left": 20,
+      "right": 355,
+      "top": 213.125,
+      "width": 335,
+      "x": 20,
+      "y": 213.125
+    },
+    "paperState": {
+      "paperCrumple": "1.000",
+      "paperInitialized": "true",
+      "paperInkBottom": "732.3",
+      "paperInkHeight": "772.8",
+      "paperLetter": "",
+      "paperProgress": "0.444",
+      "paperSignature": "1.000",
+      "paperState": "ready",
+      "paperTextScale": "1.000",
+      "paperVisible": "true",
+      "paperWriting": "0.000"
+    },
+    "title": {
+      "bottom": 189.125,
+      "height": 35.1953125,
+      "left": 20,
+      "right": 355,
+      "top": 153.9296875,
+      "width": 335,
+      "x": 20,
+      "y": 153.9296875
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "actualHeight": 844,
+    "actualWidth": 390,
+    "overflow": false,
+    "paper": {
+      "bottom": 987.4609375,
+      "height": 774.3125,
+      "left": 20,
+      "right": 370,
+      "top": 213.1484375,
+      "width": 350,
+      "x": 20,
+      "y": 213.1484375
+    },
+    "paperState": {
+      "paperCrumple": "1.000",
+      "paperInitialized": "true",
+      "paperInkBottom": "733.8",
+      "paperInkHeight": "774.3",
+      "paperLetter": "",
+      "paperProgress": "0.444",
+      "paperSignature": "1.000",
+      "paperState": "ready",
+      "paperTextScale": "1.000",
+      "paperVisible": "true",
+      "paperWriting": "0.000"
+    },
+    "title": {
+      "bottom": 189.1484375,
+      "height": 35.1953125,
+      "left": 20,
+      "right": 370,
+      "top": 153.953125,
+      "width": 350,
+      "x": 20,
+      "y": 153.953125
+    }
+  },
+  {
+    "width": 414,
+    "height": 896,
+    "actualHeight": 896,
+    "actualWidth": 414,
+    "overflow": false,
+    "paper": {
+      "bottom": 920.0546875,
+      "height": 707.203125,
+      "left": 20,
+      "right": 394,
+      "top": 212.8515625,
+      "width": 374,
+      "x": 20,
+      "y": 212.8515625
+    },
+    "paperState": {
+      "paperCrumple": "1.000",
+      "paperInitialized": "true",
+      "paperInkBottom": "666.7",
+      "paperInkHeight": "707.2",
+      "paperLetter": "",
+      "paperProgress": "0.444",
+      "paperSignature": "1.000",
+      "paperState": "ready",
+      "paperTextScale": "1.000",
+      "paperVisible": "true",
+      "paperWriting": "0.000"
+    },
+    "title": {
+      "bottom": 188.8515625,
+      "height": 35.1953125,
+      "left": 20,
+      "right": 394,
+      "top": 153.65625,
+      "width": 374,
+      "x": 20,
+      "y": 153.65625
+    }
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "actualHeight": 1024,
+    "actualWidth": 768,
+    "overflow": false,
+    "paper": {
+      "bottom": 714.265625,
+      "height": 501.5703125,
+      "left": 22.265625,
+      "right": 745.734375,
+      "top": 212.6953125,
+      "width": 723.46875,
+      "x": 22.265625,
+      "y": 212.6953125
+    },
+    "paperState": {
+      "paperCrumple": "1.000",
+      "paperInitialized": "true",
+      "paperInkBottom": "462.7",
+      "paperInkHeight": "501.6",
+      "paperLetter": "",
+      "paperProgress": "0.444",
+      "paperSignature": "1.000",
+      "paperState": "ready",
+      "paperTextScale": "1.000",
+      "paperVisible": "false",
+      "paperWriting": "0.000"
+    },
+    "title": {
+      "bottom": 188.6953125,
+      "height": 35.1953125,
+      "left": 22.265625,
+      "right": 745.734375,
+      "top": 153.5,
+      "width": 723.46875,
+      "x": 22.265625,
+      "y": 153.5
+    }
+  },
+  {
+    "width": 834,
+    "height": 1112,
+    "actualHeight": 1112,
+    "actualWidth": 834,
+    "overflow": false,
+    "paper": {
+      "bottom": 686.375,
+      "height": 473.3671875,
+      "left": 24.1796875,
+      "right": 809.8203125,
+      "top": 213.0078125,
+      "width": 785.640625,
+      "x": 24.1796875,
+      "y": 213.0078125
+    },
+    "paperState": {
+      "paperCrumple": "1.000",
+      "paperInitialized": "true",
+      "paperInkBottom": "431.2",
+      "paperInkHeight": "473.4",
+      "paperLetter": "",
+      "paperProgress": "0.444",
+      "paperSignature": "1.000",
+      "paperState": "ready",
+      "paperTextScale": "1.000",
+      "paperVisible": "false",
+      "paperWriting": "0.000"
+    },
+    "title": {
+      "bottom": 189.0078125,
+      "height": 35.1953125,
+      "left": 24.1796875,
+      "right": 809.8203125,
+      "top": 153.8125,
+      "width": 785.640625,
+      "x": 24.1796875,
+      "y": 153.8125
+    }
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "actualHeight": 768,
+    "actualWidth": 1024,
+    "overflow": false,
+    "paper": {
+      "bottom": 704.4609375,
+      "height": 526.078125,
+      "left": 117.44140625,
+      "right": 906.55859375,
+      "top": 178.3828125,
+      "width": 789.1171875,
+      "x": 117.44140625,
+      "y": 178.3828125
+    },
+    "paperState": {
+      "paperCrumple": "0.547",
+      "paperInitialized": "true",
+      "paperInkBottom": "466.8",
+      "paperInkHeight": "526.1",
+      "paperLetter": "",
+      "paperProgress": "0.478",
+      "paperSignature": "1.000",
+      "paperState": "ready",
+      "paperTextScale": "0.948",
+      "paperVisible": "true",
+      "paperWriting": "1.000"
+    },
+    "title": {
+      "bottom": 151.421875,
+      "height": 39.421875,
+      "left": 327.6796875,
+      "right": 696.3203125,
+      "top": 112,
+      "width": 368.640625,
+      "x": 327.6796875,
+      "y": 112
+    }
+  },
+  {
+    "width": 1280,
+    "height": 800,
+    "actualHeight": 800,
+    "actualWidth": 1280,
+    "overflow": false,
+    "paper": {
+      "bottom": 745.671875,
+      "height": 556.796875,
+      "left": 222.40234375,
+      "right": 1057.59765625,
+      "top": 188.875,
+      "width": 835.1953125,
+      "x": 222.40234375,
+      "y": 188.875
+    },
+    "paperState": {
+      "paperCrumple": "0.636",
+      "paperInitialized": "true",
+      "paperInkBottom": "494.1",
+      "paperInkHeight": "556.8",
+      "paperLetter": "",
+      "paperProgress": "0.469",
+      "paperSignature": "1.000",
+      "paperState": "ready",
+      "paperTextScale": "0.960",
+      "paperVisible": "true",
+      "paperWriting": "1.000"
+    },
+    "title": {
+      "bottom": 161.2734375,
+      "height": 49.2734375,
+      "left": 409.6015625,
+      "right": 870.3984375,
+      "top": 112,
+      "width": 460.796875,
+      "x": 409.6015625,
+      "y": 112
+    }
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "actualHeight": 900,
+    "actualWidth": 1440,
+    "overflow": false,
+    "paper": {
+      "bottom": 759.3359375,
+      "height": 559.796875,
+      "left": 300.15234375,
+      "right": 1139.84765625,
+      "top": 199.5390625,
+      "width": 839.6953125,
+      "x": 300.15234375,
+      "y": 199.5390625
+    },
+    "paperState": {
+      "paperCrumple": "0.636",
+      "paperInitialized": "true",
+      "paperInkBottom": "496.8",
+      "paperInkHeight": "559.8",
+      "paperLetter": "",
+      "paperProgress": "0.444",
+      "paperSignature": "0.915",
+      "paperState": "ready",
+      "paperTextScale": "0.961",
+      "paperVisible": "true",
+      "paperWriting": "0.988"
+    },
+    "title": {
+      "bottom": 167.4375,
+      "height": 55.4375,
+      "left": 460.796875,
+      "right": 979.1953125,
+      "top": 112,
+      "width": 518.3984375,
+      "x": 460.796875,
+      "y": 112
+    }
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "actualHeight": 390,
+    "actualWidth": 844,
+    "overflow": false,
+    "paper": {
+      "bottom": 687.1875,
+      "height": 474.3671875,
+      "left": 24.46875,
+      "right": 819.53125,
+      "top": 212.8203125,
+      "width": 795.0625,
+      "x": 24.46875,
+      "y": 212.8203125
+    },
+    "paperState": {
+      "paperCrumple": "0.636",
+      "paperInitialized": "true",
+      "paperInkBottom": "431.7",
+      "paperInkHeight": "474.4",
+      "paperLetter": "",
+      "paperProgress": "0.444",
+      "paperSignature": "0.915",
+      "paperState": "ready",
+      "paperTextScale": "1.000",
+      "paperVisible": "false",
+      "paperWriting": "0.988"
+    },
+    "title": {
+      "bottom": 188.8203125,
+      "height": 35.1953125,
+      "left": 24.46875,
+      "right": 819.53125,
+      "top": 153.625,
+      "width": 795.0625,
+      "x": 24.46875,
+      "y": 153.625
+    }
+  }
+]

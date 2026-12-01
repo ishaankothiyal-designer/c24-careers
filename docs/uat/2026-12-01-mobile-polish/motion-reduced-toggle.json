@@ -1,0 +1,12 @@
+{
+  "motionBefore": {
+    "body": "translate: none; rotate: none; scale: none; opacity: 0.9087; transform: translate3d(0px, 9.1267px, 0px);",
+    "heading": "translate: none; rotate: none; scale: none; opacity: 0.8631; transform: translate3d(0px, 10.9521px, 0px);"
+  },
+  "motionAfter": {
+    "body": "",
+    "header": "box-shadow: rgba(10, 10, 10, 0.07) 0px 4px 20px;",
+    "heading": "",
+    "reduced": true
+  }
+}

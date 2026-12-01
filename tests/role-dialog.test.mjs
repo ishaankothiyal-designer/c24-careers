@@ -76,11 +76,13 @@ test('browsing live roles replaces the current role URL instead of adding back-s
   const f=setup(t,{loadJobs:async()=>jobs,loadRole:async()=>undefined});
   f.click('https://example.test/careers/roles/a1111111111111/');
   await Promise.resolve();await Promise.resolve();
-  assert.equal(f.track.children.length,3);assert.equal(f.prev.disabled,true);assert.equal(f.next.disabled,false);
+  assert.equal(f.track.children.length,3);assert.equal(f.prev.disabled,false);assert.equal(f.next.disabled,false);
   f.next.dispatchEvent(new Event('click'));
   assert.equal(f.history.pushes.length,1);assert.equal(f.history.replacements.at(-1),'/careers/roles/a2222222222222/');
   assert.equal(f.position.textContent,'Role details');assert.equal(f.track.children[0].inert,true);assert.equal(f.track.children[1].inert,false);
-  f.next.dispatchEvent(new Event('click'));assert.equal(f.next.disabled,true);
+  f.next.dispatchEvent(new Event('click'));assert.equal(f.next.disabled,false);
+  f.next.dispatchEvent(new Event('click'));assert.equal(f.history.replacements.at(-1),'/careers/roles/a1111111111111/');
+  f.prev.dispatchEvent(new Event('click'));assert.equal(f.history.replacements.at(-1),'/careers/roles/a3333333333333/');
   f.close.dispatchEvent(new Event('click'));assert.equal(f.history.backs,1);
 });
 

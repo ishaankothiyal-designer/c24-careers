@@ -1,0 +1,532 @@
+[
+  {
+    "document": 320,
+    "headings": [],
+    "height": 740,
+    "hero": {
+      "font": "32px",
+      "height": 294.3984375,
+      "weight": "850"
+    },
+    "sections": [
+      {
+        "height": 294,
+        "id": "hero"
+      },
+      {
+        "height": 571,
+        "id": "builder"
+      },
+      {
+        "height": 989,
+        "id": "problems"
+      },
+      {
+        "height": 726,
+        "id": "company"
+      },
+      {
+        "height": 1228,
+        "id": "support"
+      },
+      {
+        "height": 704,
+        "id": "life"
+      },
+      {
+        "height": 1035,
+        "id": "letter"
+      },
+      {
+        "height": 1837,
+        "id": "builder-values"
+      },
+      {
+        "height": 1042,
+        "id": "enterprise-faq"
+      },
+      {
+        "height": 379,
+        "id": "next-chapter"
+      }
+    ],
+    "width": 320
+  },
+  {
+    "document": 375,
+    "headings": [],
+    "height": 812,
+    "hero": {
+      "font": "37.5px",
+      "height": 311.25,
+      "weight": "850"
+    },
+    "sections": [
+      {
+        "height": 311,
+        "id": "hero"
+      },
+      {
+        "height": 641,
+        "id": "builder"
+      },
+      {
+        "height": 950,
+        "id": "problems"
+      },
+      {
+        "height": 759,
+        "id": "company"
+      },
+      {
+        "height": 1163,
+        "id": "support"
+      },
+      {
+        "height": 723,
+        "id": "life"
+      },
+      {
+        "height": 894,
+        "id": "letter"
+      },
+      {
+        "height": 1806,
+        "id": "builder-values"
+      },
+      {
+        "height": 904,
+        "id": "enterprise-faq"
+      },
+      {
+        "height": 314,
+        "id": "next-chapter"
+      }
+    ],
+    "width": 375
+  },
+  {
+    "document": 390,
+    "headings": [],
+    "height": 844,
+    "hero": {
+      "font": "39px",
+      "height": 315.8203125,
+      "weight": "850"
+    },
+    "sections": [
+      {
+        "height": 316,
+        "id": "hero"
+      },
+      {
+        "height": 659,
+        "id": "builder"
+      },
+      {
+        "height": 950,
+        "id": "problems"
+      },
+      {
+        "height": 746,
+        "id": "company"
+      },
+      {
+        "height": 1141,
+        "id": "support"
+      },
+      {
+        "height": 736,
+        "id": "life"
+      },
+      {
+        "height": 894,
+        "id": "letter"
+      },
+      {
+        "height": 1806,
+        "id": "builder-values"
+      },
+      {
+        "height": 904,
+        "id": "enterprise-faq"
+      },
+      {
+        "height": 314,
+        "id": "next-chapter"
+      }
+    ],
+    "width": 390
+  },
+  {
+    "document": 414,
+    "headings": [],
+    "height": 896,
+    "hero": {
+      "font": "41.4px",
+      "height": 323.15625,
+      "weight": "850"
+    },
+    "sections": [
+      {
+        "height": 323,
+        "id": "hero"
+      },
+      {
+        "height": 690,
+        "id": "builder"
+      },
+      {
+        "height": 950,
+        "id": "problems"
+      },
+      {
+        "height": 760,
+        "id": "company"
+      },
+      {
+        "height": 1119,
+        "id": "support"
+      },
+      {
+        "height": 755,
+        "id": "life"
+      },
+      {
+        "height": 867,
+        "id": "letter"
+      },
+      {
+        "height": 1806,
+        "id": "builder-values"
+      },
+      {
+        "height": 879,
+        "id": "enterprise-faq"
+      },
+      {
+        "height": 314,
+        "id": "next-chapter"
+      }
+    ],
+    "width": 414
+  },
+  {
+    "document": 768,
+    "headings": [],
+    "height": 1024,
+    "hero": {
+      "font": "64.512px",
+      "height": 367.4375,
+      "weight": "850"
+    },
+    "sections": [
+      {
+        "height": 367,
+        "id": "hero"
+      },
+      {
+        "height": 762,
+        "id": "builder"
+      },
+      {
+        "height": 891,
+        "id": "problems"
+      },
+      {
+        "height": 739,
+        "id": "company"
+      },
+      {
+        "height": 792,
+        "id": "support"
+      },
+      {
+        "height": 666,
+        "id": "life"
+      },
+      {
+        "height": 758,
+        "id": "letter"
+      },
+      {
+        "height": 1116,
+        "id": "builder-values"
+      },
+      {
+        "height": 779,
+        "id": "enterprise-faq"
+      },
+      {
+        "height": 289,
+        "id": "next-chapter"
+      }
+    ],
+    "width": 768
+  },
+  {
+    "document": 834,
+    "headings": [],
+    "height": 1112,
+    "hero": {
+      "font": "70.056px",
+      "height": 378.296875,
+      "weight": "850"
+    },
+    "sections": [
+      {
+        "height": 378,
+        "id": "hero"
+      },
+      {
+        "height": 770,
+        "id": "builder"
+      },
+      {
+        "height": 900,
+        "id": "problems"
+      },
+      {
+        "height": 744,
+        "id": "company"
+      },
+      {
+        "height": 758,
+        "id": "support"
+      },
+      {
+        "height": 675,
+        "id": "life"
+      },
+      {
+        "height": 731,
+        "id": "letter"
+      },
+      {
+        "height": 1126,
+        "id": "builder-values"
+      },
+      {
+        "height": 788,
+        "id": "enterprise-faq"
+      },
+      {
+        "height": 300,
+        "id": "next-chapter"
+      }
+    ],
+    "width": 834
+  },
+  {
+    "document": 1024,
+    "headings": [],
+    "height": 768,
+    "hero": {
+      "font": "86.016px",
+      "height": 410.53125,
+      "weight": "850"
+    },
+    "sections": [
+      {
+        "height": 411,
+        "id": "hero"
+      },
+      {
+        "height": 808,
+        "id": "builder"
+      },
+      {
+        "height": 880,
+        "id": "problems"
+      },
+      {
+        "height": 767,
+        "id": "company"
+      },
+      {
+        "height": 768,
+        "id": "support"
+      },
+      {
+        "height": 670,
+        "id": "life"
+      },
+      {
+        "height": 650,
+        "id": "letter"
+      },
+      {
+        "height": 833,
+        "id": "builder-values"
+      },
+      {
+        "height": 669,
+        "id": "enterprise-faq"
+      },
+      {
+        "height": 337,
+        "id": "next-chapter"
+      }
+    ],
+    "width": 1024
+  },
+  {
+    "document": 1280,
+    "headings": [],
+    "height": 900,
+    "hero": {
+      "font": "107.52px",
+      "height": 462.9296875,
+      "weight": "850"
+    },
+    "sections": [
+      {
+        "height": 463,
+        "id": "hero"
+      },
+      {
+        "height": 986,
+        "id": "builder"
+      },
+      {
+        "height": 930,
+        "id": "problems"
+      },
+      {
+        "height": 828,
+        "id": "company"
+      },
+      {
+        "height": 644,
+        "id": "support"
+      },
+      {
+        "height": 781,
+        "id": "life"
+      },
+      {
+        "height": 569,
+        "id": "letter"
+      },
+      {
+        "height": 889,
+        "id": "builder-values"
+      },
+      {
+        "height": 652,
+        "id": "enterprise-faq"
+      },
+      {
+        "height": 395,
+        "id": "next-chapter"
+      }
+    ],
+    "width": 1280
+  },
+  {
+    "document": 1440,
+    "headings": [],
+    "height": 1000,
+    "hero": {
+      "font": "112px",
+      "height": 476.515625,
+      "weight": "850"
+    },
+    "sections": [
+      {
+        "height": 477,
+        "id": "hero"
+      },
+      {
+        "height": 1026,
+        "id": "builder"
+      },
+      {
+        "height": 958,
+        "id": "problems"
+      },
+      {
+        "height": 883,
+        "id": "company"
+      },
+      {
+        "height": 672,
+        "id": "support"
+      },
+      {
+        "height": 836,
+        "id": "life"
+      },
+      {
+        "height": 542,
+        "id": "letter"
+      },
+      {
+        "height": 918,
+        "id": "builder-values"
+      },
+      {
+        "height": 672,
+        "id": "enterprise-faq"
+      },
+      {
+        "height": 427,
+        "id": "next-chapter"
+      }
+    ],
+    "width": 1440
+  },
+  {
+    "document": 844,
+    "headings": [],
+    "height": 390,
+    "hero": {
+      "font": "70.896px",
+      "height": 379.953125,
+      "weight": "850"
+    },
+    "sections": [
+      {
+        "height": 380,
+        "id": "hero"
+      },
+      {
+        "height": 772,
+        "id": "builder"
+      },
+      {
+        "height": 850,
+        "id": "problems"
+      },
+      {
+        "height": 745,
+        "id": "company"
+      },
+      {
+        "height": 760,
+        "id": "support"
+      },
+      {
+        "height": 676,
+        "id": "life"
+      },
+      {
+        "height": 731,
+        "id": "letter"
+      },
+      {
+        "height": 1127,
+        "id": "builder-values"
+      },
+      {
+        "height": 790,
+        "id": "enterprise-faq"
+      },
+      {
+        "height": 301,
+        "id": "next-chapter"
+      }
+    ],
+    "width": 844
+  }
+]

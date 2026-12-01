@@ -1,0 +1,45 @@
+[
+  {
+    "step": "direct builder",
+    "url": "http://localhost:5174/builders/manvi-mehrotra/",
+    "dialog": "Builder projects"
+  },
+  {
+    "step": "builder refresh",
+    "url": "http://localhost:5174/builders/manvi-mehrotra/"
+  },
+  {
+    "step": "builder next",
+    "url": "http://localhost:5174/builders/nishant-arora/"
+  },
+  {
+    "step": "builder close",
+    "url": "http://localhost:5174/builders/nishant-arora/"
+  },
+  {
+    "step": "listing",
+    "url": "http://localhost:5174/careers/",
+    "roles": 7
+  },
+  {
+    "step": "role details",
+    "url": "http://localhost:5174/careers/roles/a6a425523b4d48/",
+    "text": "Find a problem to own\n\nImprove the quality of cars through reliable inspections\n\nBuilder - Evaluation Engineer\n\n140 locations · Permanent\n\nIndia ▪ Home Inspection\n\nDepartment\nHome Inspection\nEmployment\nPermanent\nExperience\n0–14 Years\nCountry\nIndia\nJob reference\nJOB148\nDriving Innovation: Join Us as an Evaluation Engineer at Cars24!\nWhat drives us?\n\nImagine: a single tap on your phone unlocks a world that transforms your entire car ownership journey, covering every milestone - from finding your perfect match to keeping it running smoothly, to selling it later. That's the future we're building at Cars24. Our mission is to ensure car ownership is stress-free. We want our customers to focus on the open road, not roadside worries. We're building a one-stop shop - a Super App for all their car needs, powered by technology, data science, and deep customer insights. We are already one of the lar"
+  },
+  {
+    "step": "role refresh",
+    "url": "http://localhost:5174/careers/roles/a6a425523b4d48/"
+  },
+  {
+    "step": "role dismiss",
+    "url": "http://localhost:5174/careers/"
+  },
+  {
+    "step": "filters cleared",
+    "roles": 7
+  },
+  {
+    "step": "builder settled dismiss",
+    "url": "http://localhost:5174/builders/manvi-mehrotra/"
+  }
+]
